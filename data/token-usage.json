@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。",
  "sources": [
   "ZCode 本地会话库（~/.zcode/cli/db/db.sqlite）",
@@ -2384,6 +2384,32 @@
      "inFresh": 199864,
      "out": 2516,
      "total": 951180
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "models": [
+    {
+     "id": "glm-5.4",
+     "inCache": 98154880,
+     "inFresh": 426990,
+     "out": 155746,
+     "total": 98737616
+    },
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 56697049,
+     "inFresh": 2070726,
+     "out": 289786,
+     "total": 59057561
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 24785472,
+     "inFresh": 574025,
+     "out": 190559,
+     "total": 25550056
     }
    ]
   }
