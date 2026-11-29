@@ -8,7 +8,6 @@
     "绘图工具",
     "工具合集",
     "资源",
-    "教程网站",
     "学习"
   ],
   "links": [
@@ -65,7 +64,7 @@
       "title": "西风阁",
       "url": "https://www.slzxf.cn/",
       "description": "一个个人博客页面。Python、Markdown、Linux、机器学习等学习教程的集合。",
-      "category": "教程网站",
+      "category": "学习",
       "icon": "🖼️"
     },
     {
@@ -97,18 +96,12 @@
       "icon": "🛠️"
     },
     {
-      "title": "软仓",
-      "url": "https://www.ruancang.net/",
-      "description": "专业软件导航网站，收录385+专业生产力软件免费下载，包括Adobe全家桶、CAD、达芬奇等，纯净无广告。",
-      "category": "常用软件下载",
-      "icon": "📦"
-    },
-    {
       "title": "QQ",
       "url": "https://im.qq.com",
       "description": "腾讯QQ NT官方下载页面，全新NT架构，支持Windows、Mac、Linux、Android、iOS等全平台。",
       "category": "常用软件下载",
       "icon": "💬",
+      "iconUrl": "assets/link-icons/qq.ico",
       "winget": "Tencent.QQ.NT"
     },
     {
@@ -117,6 +110,7 @@
       "description": "微信官方下载页面，支持Windows、Mac、Linux等桌面平台。",
       "category": "常用软件下载",
       "icon": "💚",
+      "iconUrl": "assets/link-icons/wechat.png",
       "winget": "Tencent.WeChat.Universal"
     },
     {
@@ -125,6 +119,7 @@
       "description": "腾讯会议官方下载中心，支持Windows、Mac、Linux、iOS、Android等平台。",
       "category": "常用软件下载",
       "icon": "📹",
+      "iconUrl": "assets/link-icons/tencent-meeting.ico",
       "winget": "Tencent.TencentMeeting"
     },
     {
@@ -133,6 +128,7 @@
       "description": "WPS Office官方网站，全平台免费下载，支持多人在线协作编辑文档。",
       "category": "常用软件下载",
       "icon": "📝",
+      "iconUrl": "assets/link-icons/wps.ico",
       "winget": "Kingsoft.WPSOffice.CN"
     },
     {
@@ -141,7 +137,17 @@
       "description": "开源免费的高压缩比文件压缩工具，支持7z、ZIP、RAR等多种格式。",
       "category": "常用软件下载",
       "icon": "📦",
+      "iconUrl": "assets/link-icons/7zip.ico",
       "winget": "7zip.7zip"
+    },
+    {
+      "title": "Inkscape",
+      "url": "https://inkscape.org/",
+      "description": "开源免费的矢量图形编辑器，原生支持 SVG，可替代 Adobe Illustrator 做绘图与排版。",
+      "category": "常用软件下载",
+      "icon": "🖌️",
+      "iconUrl": "assets/link-icons/inkscape.ico",
+      "winget": "Inkscape.Inkscape"
     },
     {
       "title": "PotPlayer",
@@ -149,6 +155,7 @@
       "description": "功能强大的多媒体播放器，支持几乎所有视频格式，硬件加速，界面简洁。",
       "category": "常用软件下载",
       "icon": "▶️",
+      "iconUrl": "assets/link-icons/potplayer.png",
       "winget": "Daum.PotPlayer"
     },
     {
@@ -157,6 +164,7 @@
       "description": "微软出品的免费开源代码编辑器，支持丰富的扩展生态系统。",
       "category": "常用软件下载",
       "icon": "💻",
+      "iconUrl": "assets/link-icons/vscode.ico",
       "winget": "Microsoft.VisualStudioCode"
     },
     {
@@ -165,6 +173,7 @@
       "description": "基于 Tauri 的 Clash GUI 客户端，支持 Windows、Mac、Linux，开源免费。",
       "category": "常用软件下载",
       "icon": "🌐",
+      "iconUrl": "assets/link-icons/clash-verge-rev.png",
       "winget": "ClashVergeRev.ClashVergeRev"
     },
     {
@@ -172,7 +181,8 @@
       "url": "https://github.com/farion1231/cc-switch/releases",
       "description": "Claude Code 和 Codex 供应商配置管理工具，开源免费。",
       "category": "常用软件下载",
-      "icon": "⚙️"
+      "icon": "⚙️",
+      "iconUrl": "assets/link-icons/cc-switch.png"
     },
     {
       "title": "Node.js",
@@ -180,6 +190,7 @@
       "description": "Node.js 官方下载页面，JavaScript 运行时环境，支持多平台。",
       "category": "常用软件下载",
       "icon": "💚",
+      "iconUrl": "assets/link-icons/nodejs.png",
       "winget": "OpenJS.NodeJS.LTS"
     },
     {
@@ -188,6 +199,7 @@
       "description": "微软官方新一代跨平台命令行 Shell 与自动化脚本环境，可与 winget 配合一键装机。",
       "category": "常用软件下载",
       "icon": "⌨️",
+      "iconUrl": "assets/link-icons/powershell.png",
       "winget": "Microsoft.PowerShell"
     },
     {
@@ -196,6 +208,7 @@
       "description": "Astral 用 Rust 编写的极速 Python 包与环境管理器，自带 uvx 命令可直接运行 PyPI 上的命令行工具，无需预先安装。",
       "category": "常用软件下载",
       "icon": "⚡",
+      "iconUrl": "assets/link-icons/uv.ico",
       "winget": "astral-sh.uv"
     },
     {
@@ -203,7 +216,8 @@
       "url": "https://steampp.net/",
       "description": "Steam++ 瓦特工具箱，Steam 辅助工具，支持网络加速、账号切换、库存管理等。",
       "category": "常用软件下载",
-      "icon": "🎮"
+      "icon": "🎮",
+      "iconUrl": "assets/link-icons/watt-toolkit.ico"
     },
     {
       "title": "Obsidian",
@@ -211,6 +225,7 @@
       "description": "强大的知识管理和笔记应用，支持双向链接、本地存储、插件扩展。",
       "category": "常用软件下载",
       "icon": "💎",
+      "iconUrl": "assets/link-icons/obsidian.ico",
       "winget": "Obsidian.Obsidian"
     },
     {
@@ -219,6 +234,7 @@
       "description": "网易UU远程控制软件，真4K真免费，支持远程桌面、文件传输、远程游戏。",
       "category": "常用软件下载",
       "icon": "🖥️",
+      "iconUrl": "assets/link-icons/uu-remote.ico",
       "winget": "NetEase.UURemote"
     },
     {
@@ -226,7 +242,8 @@
       "url": "https://sunlogin.oray.com/download/",
       "description": "贝锐向日葵远程控制软件，支持远程办公、远程游戏、远程协助。",
       "category": "常用软件下载",
-      "icon": "🌻"
+      "icon": "🌻",
+      "iconUrl": "assets/link-icons/sunlogin.ico"
     },
     {
       "title": "Zotero",
@@ -234,6 +251,7 @@
       "description": "免费开源的文献管理工具，支持浏览器插件、多端同步、论文引用管理。",
       "category": "常用软件下载",
       "icon": "📚",
+      "iconUrl": "assets/link-icons/zotero.ico",
       "winget": "DigitalScholar.Zotero"
     },
     {
@@ -241,42 +259,48 @@
       "url": "https://huorong.cn/",
       "description": "火绒安全软件，纯净无广告的杀毒防护软件，精准查杀病毒木马。",
       "category": "常用软件下载",
-      "icon": "🛡️"
+      "icon": "🛡️",
+      "iconUrl": "assets/link-icons/huorong.ico"
     },
     {
       "title": "网易云音乐",
       "url": "https://music.163.com/st/download",
       "description": "网易云音乐官方下载页面，支持 PC、Mac、Android、iOS 等全平台。",
       "category": "常用软件下载",
-      "icon": "🎵"
+      "icon": "🎵",
+      "iconUrl": "assets/link-icons/netease-music.ico"
     },
     {
       "title": "小米互联服务",
       "url": "https://hyperos.mi.com/continuity/abilities/ab0019",
       "description": "小米跨端智联服务，实现小米手机与 Windows、Mac、iPhone 互联互通。",
       "category": "常用软件下载",
-      "icon": "📱"
+      "icon": "📱",
+      "iconUrl": "assets/link-icons/mi-interconnect.png"
     },
     {
       "title": "Qoder",
       "url": "https://qoder.com.cn/download",
       "description": "阿里巴巴智能编程平台，AI 驱动的 Agentic 编程工具，支持 IDE、插件、CLI。",
       "category": "常用软件下载",
-      "icon": "🤖"
+      "icon": "🤖",
+      "iconUrl": "assets/link-icons/qoder.png"
     },
     {
       "title": "ZCode",
       "url": "https://zcode.z.ai/cn",
       "description": "智谱 ZCode 官网，AI 编程助手，支持多平台下载。",
       "category": "常用软件下载",
-      "icon": "🤖"
+      "icon": "🤖",
+      "iconUrl": "assets/link-icons/zcode.ico"
     },
     {
       "title": "ChatGPT",
       "url": "https://openai.com/chatgpt/download/",
       "description": "OpenAI 官方 ChatGPT 桌面客户端，支持 Windows 与 macOS。",
       "category": "常用软件下载",
-      "icon": "💬"
+      "icon": "💬",
+      "iconUrl": "assets/link-icons/chatgpt.svg"
     },
     {
       "title": "一方工具箱",
@@ -333,6 +357,13 @@
       "description": "开源多功能在线工具箱，覆盖文本、图片、开发者常用小工具，可自行搭建。",
       "category": "工具合集",
       "icon": "🆓"
+    },
+    {
+      "title": "软仓",
+      "url": "https://www.ruancang.net/",
+      "description": "专业软件导航网站，收录385+专业生产力软件免费下载，包括Adobe全家桶、CAD、达芬奇等，纯净无广告。",
+      "category": "资源",
+      "icon": "📦"
     },
     {
       "title": "KissSub",

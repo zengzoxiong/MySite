@@ -3,7 +3,7 @@
     "total": 56,
     "ok": 51,
     "suspect": 4,
-    "dead": 1
+    "dead": 0
   },
   "results": {
     "https://tools.video/zh-CN": {
@@ -131,13 +131,6 @@
       "state": "ok",
       "finalUrl": "",
       "checkedAt": "2026-09-25"
-    },
-    "https://potplayer.daum.net/": {
-      "status": 0,
-      "reason": "dns",
-      "state": "dead",
-      "finalUrl": "",
-      "checkedAt": "2026-10-06"
     },
     "https://code.visualstudio.com/": {
       "status": 200,

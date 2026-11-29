@@ -3880,9 +3880,13 @@ function buildLinkCard(link, i, pickMode = false) {
             ? ' <span class="link-winget off" title="每日体检发现 winget 包已失效">winget 失效</span>'
             : ' <span class="link-winget" title="可用 winget 命令行安装">winget</span>')
         : '';
-    const iconHtml = domain
-        ? `<img src="https://favicon.im/${domain}" data-fav-domain="${escapeHtml(domain)}" alt="" width="32" height="32" loading="lazy"><span class="fav-fallback" hidden>${fallbackHtml}</span>`
-        : `<span class="fav-fallback">${fallbackHtml}</span>`;
+    // 本地官方图标（iconUrl）优先：在线 favicon 服务在国内常被 DNS 污染两级全失败，
+    // 只能露 emoji 兜底；iconUrl 交给下方 error 委托的 data-fav-icon 分支兜底
+    const iconHtml = link.iconUrl
+        ? `<img src="${escapeHtml(link.iconUrl)}" data-fav-icon="1" alt="" width="32" height="32" loading="lazy"><span class="fav-fallback" hidden>${fallbackHtml}</span>`
+        : domain
+            ? `<img src="https://favicon.im/${domain}" data-fav-domain="${escapeHtml(domain)}" alt="" width="32" height="32" loading="lazy"><span class="fav-fallback" hidden>${fallbackHtml}</span>`
+            : `<span class="fav-fallback">${fallbackHtml}</span>`;
     // 批量安装模式的卡片是勾选器：点击切换选中而不是打开链接；
     // class 属性保持 "link-card" 开头，renderLinks 的动画类注入 replace 依赖这个前缀
     if (pickMode) {
@@ -4350,6 +4354,10 @@ function initEventListeners() {
                 img.hidden = true;
                 if (img.nextElementSibling) img.nextElementSibling.hidden = false;
             }
+        } else if (img.dataset.favIcon === '1') {
+            // 本地官方图标加载失败（理论上不发生）：露出 emoji/SVG 兜底
+            img.hidden = true;
+            if (img.nextElementSibling) img.nextElementSibling.hidden = false;
         } else if (img.dataset.mediaCover === '1') {
             img.remove();
         }
