@@ -22,7 +22,6 @@ let currentToolCategory = '';
 let currentMediaType = '番剧';
 let currentSort = 'rating-desc'; // 六向排序，见 SORT_OPTIONS
 let currentView = 'home'; // 'home' | 'links' | 'tools' | 'media' | 'plugin' | 'ghstars' | 'fx' | 'daily' | 'stats' | 'tokens' | 'search'
-let currentPluginCat = '';
 let currentStatusFilter = ''; // '' = 全部
 let searchFrom = 'home'; // 全域搜索前所在视图，清空搜索后恢复
 const SORT_OPTIONS = [
@@ -2435,7 +2434,6 @@ function goHome() {
     currentToolCategory = '';
     currentMediaType = '';
     currentStatusFilter = '';
-    currentPluginCat = '';
     sidebarCategories.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
     sidebarTools.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
     sidebarMedia.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
@@ -2452,7 +2450,7 @@ function goHome() {
 function renderCurrentView(animate = false) {
     if (currentView === 'tools') renderTools(animate);
     else if (currentView === 'media') renderMedia(animate);
-    else if (currentView === 'plugin') renderPluginCat(currentPluginCat);
+    else if (currentView === 'plugin') renderPlugin();
     else if (currentView === 'ghstars') renderGhStars(animate);
     else if (currentView === 'fx') renderFx(animate);
     else if (currentView === 'daily') renderDailyReport(animate);
@@ -3784,27 +3782,72 @@ function mcpCardHtml(m) {
 
 
 // 渲染 Agent Plugin 视图（skills 全量平铺 / mcps 配置卡片）
-function renderPluginCat(cat) {
+// Agent Plugin 视图：Skills 与 MCP 两个注册表区块合并展示，各自可折叠收起
+// 折叠状态存 localStorage.pluginSec（{skills,mcps}，默认展开），grid 0fr/1fr 高度自适应（坑位 10）
+function pluginSecOpen() {
+    // 手风琴：同时最多展开一个，默认展开 Skills
+    let open = { skills: true, mcps: false };
+    try {
+        const saved = JSON.parse(lsGet('pluginSec') || '{}');
+        if (typeof saved.skills === 'boolean' || typeof saved.mcps === 'boolean') {
+            open.skills = saved.skills === true;
+            open.mcps = saved.mcps === true;
+        }
+        if (open.skills && open.mcps) open.mcps = false;
+    } catch { /* 损坏的存储串按默认展开 */ }
+    return open;
+}
+
+function renderPlugin() {
     dashboard.classList.add('hidden');
     linksGrid.style.display = 'none';
     emptyState.style.display = 'none';
     mediaGrid.style.display = 'block';
-    setViewHead(cat === 'mcps' ? 'Agent MCP' : 'Agent Skills', 'Agent Plugin · 本页注册表内容来自各自上游仓库');
+    setViewHead('Agent Plugin', '本页注册表内容来自各自上游仓库');
 
-    let cards;
-    let countLabel;
-    if (cat === 'mcps') {
-        cards = (pluginsData.mcps || []).map(mcpCardHtml);
-        countLabel = `共 ${(pluginsData.mcps || []).length} 个 MCP 服务器`;
-    } else {
-        cards = ((pluginsData.skills || {}).groups || []).flatMap(g =>
-            g.items.map(s => skillCardHtml({ ...s, group: g.group })));
-        countLabel = `共 ${cards.length} 个技能`;
-    }
+    const skillCards = ((pluginsData.skills || {}).groups || []).flatMap(g =>
+        g.items.map(s => skillCardHtml({ ...s, group: g.group })));
+    const mcpCards = (pluginsData.mcps || []).map(mcpCardHtml);
+    const open = pluginSecOpen();
+
+    const chevron = '<svg class="plugin-sec-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+    const sec = (key, title, count, cards) => `
+        <div class="plugin-sec${open[key] ? '' : ' closed'}" data-sec="${key}">
+            <button class="plugin-sec-head" type="button" aria-expanded="${open[key]}" aria-controls="pluginSecBody-${key}">
+                <span class="plugin-sec-title">${title}</span>
+                <span class="plugin-sec-count">${count}</span>
+                ${chevron}
+            </button>
+            <div class="plugin-sec-body" id="pluginSecBody-${key}">
+                <div class="plugin-sec-inner"><div class="skills-cards">${cards.join('')}</div></div>
+            </div>
+        </div>`;
+
     mediaGrid.innerHTML = `
-        <div class="media-count" style="margin-bottom:14px">${countLabel}</div>
-        <div class="skills-cards">${cards.join('')}</div>
+        ${sec('skills', 'Agent Skills', `共 ${skillCards.length} 个技能`, skillCards)}
+        ${sec('mcps', 'Agent MCP', `共 ${mcpCards.length} 个 MCP 服务器`, mcpCards)}
     `;
+
+    // 折叠头点击：手风琴切换（展开自身时收另一块，允许全收起），状态持久化
+    mediaGrid.querySelectorAll('.plugin-sec-head').forEach(head => {
+        head.addEventListener('click', () => {
+            const secEl = head.closest('.plugin-sec');
+            const key = secEl.dataset.sec;
+            const nowOpen = secEl.classList.toggle('closed') === false;
+            if (nowOpen) {
+                mediaGrid.querySelectorAll('.plugin-sec').forEach(other => {
+                    if (other !== secEl) {
+                        other.classList.add('closed');
+                        other.querySelector('.plugin-sec-head').setAttribute('aria-expanded', 'false');
+                    }
+                });
+            }
+            head.setAttribute('aria-expanded', String(nowOpen));
+            const state = { skills: false, mcps: false };
+            state[key] = nowOpen;
+            lsSet('pluginSec', JSON.stringify(state));
+        });
+    });
     bindCopyButtons();
 }
 
@@ -4281,7 +4324,7 @@ function restoreSidebarActive() {
         stats: () => sidebarData.querySelector('[data-stats]'),
         tokens: () => sidebarData.querySelector('[data-token]'),
         fx: () => sidebarData.querySelector('[data-fx]'),
-        plugin: () => sidebarData.querySelector(`[data-plugin-cat="${CSS.escape(currentPluginCat)}"]`)
+        plugin: () => sidebarData.querySelector('[data-plugin]')
     };
     const item = pickers[searchFrom] && pickers[searchFrom]();
     if (item) item.classList.add('active');
@@ -4462,12 +4505,11 @@ function initEventListeners() {
             currentView = 'tokens';
             searchFrom = 'tokens';
             renderTokenUsage(true);
-        } else {
-            // Agent Skills / Agent MCP：注册表视图
-            currentPluginCat = item.dataset.pluginCat;
+        } else if (item.dataset.plugin) {
+            // Agent Plugin：Skills 与 MCP 注册表合并视图
             currentView = 'plugin';
             searchFrom = 'plugin';
-            renderPluginCat(currentPluginCat);
+            renderPlugin();
         }
         if (window.innerWidth <= 768) {
             closeMobileMenu();

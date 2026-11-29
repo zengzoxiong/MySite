@@ -88,11 +88,8 @@ function buildCmdkCommands() {
         { icon: IC.star, label: '数据看板：我的 Stars', run: () => {
             document.querySelector('#sidebarData [data-ghstars]')?.click();
         } },
-        { icon: IC.plug, label: '数据看板：Agent Skills', run: () => {
-            document.querySelector('#sidebarData [data-plugin-cat="skills"]')?.click();
-        } },
-        { icon: IC.plug, label: '数据看板：Agent MCP', run: () => {
-            document.querySelector('#sidebarData [data-plugin-cat="mcps"]')?.click();
+        { icon: IC.plug, label: '数据看板：Agent Plugin', run: () => {
+            document.querySelector('#sidebarData [data-plugin]')?.click();
         } },
         { icon: IC.chart, label: '数据看板：Token 用量', run: () => {
             document.querySelector('#sidebarData [data-token]')?.click();

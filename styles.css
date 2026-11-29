@@ -2831,6 +2831,71 @@ body.no-anim .music-wrap.fs .music-player { animation: none; }
     gap: 14px;
 }
 
+/* Agent Plugin 视图：Skills / MCP 两个可折叠区块（高度自适应 0fr/1fr，内层 overflow hidden） */
+.plugin-sec {
+    margin-bottom: 22px;
+}
+
+.plugin-sec-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    /* 展开浏览卡片时头部粘在视口顶，随时可收起（主区滚动走 body，参照视口） */
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    background-color: var(--card-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    color: var(--text-primary);
+    font: inherit;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.plugin-sec-head:hover {
+    border-color: var(--accent-color);
+}
+
+.plugin-sec-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.plugin-sec-count {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.plugin-sec-arrow {
+    margin-left: auto;
+    transition: transform 0.2s;
+}
+
+.plugin-sec.closed .plugin-sec-arrow {
+    transform: rotate(-90deg);
+}
+
+.plugin-sec-body {
+    display: grid;
+    grid-template-rows: 1fr;
+    transition: grid-template-rows 0.25s ease;
+}
+
+.plugin-sec.closed .plugin-sec-body {
+    grid-template-rows: 0fr;
+}
+
+.plugin-sec-inner {
+    overflow: hidden;
+    min-height: 0;
+}
+
 .skill-card {
     background-color: var(--card-bg);
     border: 1px solid var(--glass-border);
