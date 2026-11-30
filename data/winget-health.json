@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-11-30",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -21,6 +21,11 @@
       "ok": true,
       "checkedAt": "2026-11-07",
       "latest": "10.0.8"
+    },
+    "Inkscape.Inkscape": {
+      "ok": true,
+      "checkedAt": "2026-11-30",
+      "latest": "1.4.4"
     },
     "Kingsoft.WPSOffice.CN": {
       "ok": true,
@@ -59,8 +64,8 @@
     },
     "Tencent.TencentMeeting": {
       "ok": true,
-      "checkedAt": "2026-11-27",
-      "latest": "3.49.1.410"
+      "checkedAt": "2026-11-30",
+      "latest": "3.49.2.408"
     },
     "Tencent.WeChat.Universal": {
       "ok": true,
