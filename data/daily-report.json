@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "sections": {
     "trending": [
-      {
-        "name": "Marvisak/VIctory",
-        "url": "https://github.com/Marvisak/VIctory",
-        "desc": "An attempt at running GTA VI on PC",
-        "stars": 14173,
-        "language": "Rust"
-      },
       {
         "name": "trustno1-coder/VIctory-NVIDIA",
         "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
         "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-",
-        "stars": 6946,
+        "stars": 9462,
         "language": "Rust"
-      },
-      {
-        "name": "fxceless/victory-fork",
-        "url": "https://github.com/fxceless/victory-fork",
-        "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-        "stars": 3384,
-        "language": "Rust"
-      },
-      {
-        "name": "ProjectLeonida/mandy",
-        "url": "https://github.com/ProjectLeonida/mandy",
-        "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-        "stars": 3266,
-        "language": "Python"
       },
       {
         "name": "alesha-pro/llm.asm",
         "url": "https://github.com/alesha-pro/llm.asm",
         "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.",
-        "stars": 2977,
-        "language": "Assembly"
+        "stars": 3721,
+        "language": "Python"
       },
       {
         "name": "nexu-io/opengame",
         "url": "https://github.com/nexu-io/opengame",
         "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full",
-        "stars": 2973,
+        "stars": 3587,
         "language": "TypeScript"
+      },
+      {
+        "name": "fxceless/victory-fork",
+        "url": "https://github.com/fxceless/victory-fork",
+        "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+        "stars": 3399,
+        "language": "Rust"
       },
       {
         "name": "Reukix/Reloc",
         "url": "https://github.com/Reukix/Reloc",
-        "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-        "stars": 2627,
+        "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 3364,
         "language": "Swift"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 1990,
+        "language": "Python"
       },
       {
         "name": "Leaf82770/windows-mica-backdrop-customizer",
         "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
         "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-        "stars": 1800,
+        "stars": 1842,
         "language": "C#"
-      },
-      {
-        "name": "DeadInternetStudios/100x-engineer-skill",
-        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-        "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-        "stars": 1776,
-        "language": "JavaScript"
       },
       {
         "name": "quartzdev666/windows-pdf-editor",
         "url": "https://github.com/quartzdev666/windows-pdf-editor",
         "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-        "stars": 1772,
+        "stars": 1808,
         "language": "Python"
+      },
+      {
+        "name": "Codelab781/windows-clipboard-sync-manager",
+        "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+        "desc": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+        "stars": 1774,
+        "language": "C#"
+      },
+      {
+        "name": "ZigZagBoi1/ScarlettPort",
+        "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+        "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your ",
+        "stars": 1728,
+        "language": "Rust"
       }
     ],
     "hn": [
       {
-        "id": 50682659,
-        "title": "PocketBase has moved off GitHub",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "hn": "https://news.ycombinator.com/item?id=50682659",
-        "score": 116,
-        "comments": 47
+        "id": 50693649,
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "hn": "https://news.ycombinator.com/item?id=50693649",
+        "score": 89,
+        "comments": 43
       },
       {
-        "id": 50681616,
-        "title": "Show HN: I made a tiny live replica of SFO",
-        "url": "https://tinysfo.com/",
-        "hn": "https://news.ycombinator.com/item?id=50681616",
-        "score": 245,
-        "comments": 93
-      },
-      {
-        "id": 50676723,
-        "title": "Audible removes download option for purchased audiobooks",
-        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "hn": "https://news.ycombinator.com/item?id=50676723",
-        "score": 1046,
-        "comments": 414
-      },
-      {
-        "id": 50676390,
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "hn": "https://news.ycombinator.com/item?id=50676390",
-        "score": 899,
-        "comments": 343
-      },
-      {
-        "id": 50679708,
-        "title": "Computer Disease (2020)",
-        "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-        "hn": "https://news.ycombinator.com/item?id=50679708",
-        "score": 193,
-        "comments": 71
-      },
-      {
-        "id": 50681509,
-        "title": "Gmail \"Send as\" ends January 2027",
-        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "hn": "https://news.ycombinator.com/item?id=50681509",
-        "score": 248,
-        "comments": 167
-      },
-      {
-        "id": 50678901,
-        "title": "Silently degrading the model's capabilities is sabotage",
-        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "hn": "https://news.ycombinator.com/item?id=50678901",
-        "score": 606,
-        "comments": 247
-      },
-      {
-        "id": 50680175,
-        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-        "hn": "https://news.ycombinator.com/item?id=50680175",
-        "score": 150,
-        "comments": 88
-      },
-      {
-        "id": 50682897,
-        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-        "url": "https://github.com/Zabaca/peat",
-        "hn": "https://news.ycombinator.com/item?id=50682897",
-        "score": 18,
+        "id": 50693623,
+        "title": "Cyanobacterium can adapt to simulated Martian conditions",
+        "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+        "hn": "https://news.ycombinator.com/item?id=50693623",
+        "score": 36,
         "comments": 4
       },
       {
-        "id": 50681878,
-        "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-        "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-        "hn": "https://news.ycombinator.com/item?id=50681878",
-        "score": 30,
+        "id": 50693569,
+        "title": "Post-Quantum Encryption Adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "hn": "https://news.ycombinator.com/item?id=50693569",
+        "score": 47,
+        "comments": 5
+      },
+      {
+        "id": 50689816,
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "hn": "https://news.ycombinator.com/item?id=50689816",
+        "score": 291,
+        "comments": 74
+      },
+      {
+        "id": 50693315,
+        "title": "Banned from Google?",
+        "url": "https://bannedfromgoogle.com/",
+        "hn": "https://news.ycombinator.com/item?id=50693315",
+        "score": 225,
+        "comments": 102
+      },
+      {
+        "id": 50671342,
+        "title": "So, I rewrote my game in C3",
+        "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+        "hn": "https://news.ycombinator.com/item?id=50671342",
+        "score": 45,
+        "comments": 4
+      },
+      {
+        "id": 50691466,
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "hn": "https://news.ycombinator.com/item?id=50691466",
+        "score": 171,
+        "comments": 96
+      },
+      {
+        "id": 50693812,
+        "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+        "url": "https://ache.one/notes/the-us-lock-of-the-web",
+        "hn": "https://news.ycombinator.com/item?id=50693812",
+        "score": 34,
         "comments": 17
+      },
+      {
+        "id": 50693390,
+        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+        "url": "https://github.com/oxydizer/rediwm",
+        "hn": "https://news.ycombinator.com/item?id=50693390",
+        "score": 33,
+        "comments": 7
+      },
+      {
+        "id": 50689903,
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "hn": "https://news.ycombinator.com/item?id=50689903",
+        "score": 191,
+        "comments": 68
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "thinkingmachines/Inkling-2-Mini",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "task": "image-text-to-text",
-        "downloads": 177012,
-        "likes": 6610
-      },
-      {
-        "id": "unsloth/Inkling-2-Mini-GGUF",
-        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-        "task": "image-text-to-text",
-        "downloads": 3621301,
-        "likes": 1691
+        "downloads": 211843,
+        "likes": 6770
       },
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "task": "text-generation",
-        "downloads": 473980,
-        "likes": 736
+        "downloads": 554366,
+        "likes": 867
+      },
+      {
+        "id": "unsloth/Inkling-2-Mini-GGUF",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 3926671,
+        "likes": 1754
       },
       {
         "id": "SulphurAI/Sulphur-3",
         "url": "https://huggingface.co/SulphurAI/Sulphur-3",
         "task": "",
-        "downloads": 759937,
-        "likes": 1453
-      },
-      {
-        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "task": "image-text-to-text",
-        "downloads": 1297386,
-        "likes": 1105
-      },
-      {
-        "id": "inworld/voice-isolator",
-        "url": "https://huggingface.co/inworld/voice-isolator",
-        "task": "audio-to-audio",
-        "downloads": 22810,
-        "likes": 1053
+        "downloads": 888085,
+        "likes": 1520
       },
       {
         "id": "Lightricks/LTX-2.5",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "task": "image-to-video",
-        "downloads": 3088512,
-        "likes": 13854
-      },
-      {
-        "id": "llamaindex/OCRia-nano-1",
-        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-        "task": "image-to-text",
-        "downloads": 9982,
-        "likes": 409
+        "downloads": 3063511,
+        "likes": 13979
       },
       {
         "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "task": "text-generation",
-        "downloads": 97896,
-        "likes": 364
+        "downloads": 139677,
+        "likes": 429
+      },
+      {
+        "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "task": "image-to-image",
+        "downloads": 1744,
+        "likes": 404
+      },
+      {
+        "id": "llamaindex/OCRia-nano-1",
+        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "task": "image-to-text",
+        "downloads": 12632,
+        "likes": 458
+      },
+      {
+        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 1470331,
+        "likes": 1161
       },
       {
         "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
         "task": "text-to-image",
-        "downloads": 2042,
-        "likes": 389
+        "downloads": 2331,
+        "likes": 449
       }
     ],
     "weibo": [
       {
-        "word": "司机送还遗失手机收100元乘客报警",
-        "num": 1159087,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23"
-      },
-      {
-        "word": "户籍工作人员把刘招男改成刘照嫣",
-        "num": 855836,
+        "word": "今年是暖冬前冬冷后冬暖",
+        "num": 1360334,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96%23"
       },
       {
-        "word": "神23神24在轨交接",
-        "num": 650263,
+        "word": "巴基斯坦航天员出舱了",
+        "num": 1106774,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E7%A5%9E24%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%BA%86%23"
       },
       {
-        "word": "霍启山娜然宣布恋情",
-        "num": 645956,
+        "word": "服务消费上新解锁美好生活新体验",
+        "num": 934878,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E4%B8%8A%E6%96%B0%E8%A7%A3%E9%94%81%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%E6%96%B0%E4%BD%93%E9%AA%8C%23"
+      },
+      {
+        "word": "白小纯 青稚",
+        "num": 932262,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E9%9D%92%E7%A8%9A%23"
       },
       {
-        "word": "国考",
-        "num": 611172,
+        "word": "金正恩将访华",
+        "num": 475854,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E%23"
       },
       {
-        "word": "iPhoneDuo在人直播的时候坏了",
-        "num": 490105,
+        "word": "黄金涨破3700美元大关",
+        "num": 423344,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E5%9C%A8%E4%BA%BA%E7%9B%B4%E6%92%AD%E7%9A%84%E6%97%B6%E5%80%99%E5%9D%8F%E4%BA%86%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43700%E7%BE%8E%E5%85%83%E5%A4%A7%E5%85%B3%23"
       },
       {
-        "word": "宇树机器人杀进美国达人秀总决赛",
-        "num": 331637,
+        "word": "花2800万元建饮水工程却没水喝",
+        "num": 363582,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B12800%E4%B8%87%E5%85%83%E5%BB%BA%E9%A5%AE%E6%B0%B4%E5%B7%A5%E7%A8%8B%E5%8D%B4%E6%B2%A1%E6%B0%B4%E5%96%9D%23"
       },
       {
-        "word": "许飞演唱会大屏剪影疑似厉娜",
-        "num": 320298,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%A4%A7%E5%B1%8F%E5%89%AA%E5%BD%B1%E7%96%91%E4%BC%BC%E5%8E%89%E5%A8%9C%23"
-      },
-      {
-        "word": "雷军说给小米1签字时非常感动",
-        "num": 311482,
+        "word": "马斯克怒不可遏",
+        "num": 351245,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E8%AF%B4%E7%BB%99%E5%B0%8F%E7%B1%B31%E7%AD%BE%E5%AD%97%E6%97%B6%E9%9D%9E%E5%B8%B8%E6%84%9F%E5%8A%A8%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E6%80%92%E4%B8%8D%E5%8F%AF%E9%81%8F%23"
       },
       {
-        "word": "两京十五日史冠",
-        "num": 306679,
+        "word": "神23返回火流星轨迹太帅了",
+        "num": 314726,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%8F%B2%E5%86%A0%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E8%BF%94%E5%9B%9E%E7%81%AB%E6%B5%81%E6%98%9F%E8%BD%A8%E8%BF%B9%E5%A4%AA%E5%B8%85%E4%BA%86%23"
+      },
+      {
+        "word": "柯淳首部男主长剧",
+        "num": 276608,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9F%AF%E6%B7%B3%E9%A6%96%E9%83%A8%E7%94%B7%E4%B8%BB%E9%95%BF%E5%89%A7%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2016,
-        "text": "巴西甲组足球联赛球会查比高恩斯在玻利维亚乘坐客机前往哥伦比亚备战2016年南美球会杯决赛首回合途中发生空难，造成最少71人死亡、6人受伤。",
-        "title": "巴西足球甲級聯賽",
-        "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E8%B6%B3%E7%90%83%E7%94%B2%E7%B4%9A%E8%81%AF%E8%B3%BD"
+        "year": 2022,
+        "text": "前任中华人民共和国最高领导人江泽民在上海逝世。",
+        "title": "中華人民共和國最高領導人",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA"
+      },
+      {
+        "year": 2021,
+        "text": "加勒比海岛国巴巴多斯正式结束英联邦王国身份并成为共和国，现任总督桑德拉·梅森出任首任总统。",
+        "title": "巴巴多斯",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B7%B4%E5%A4%9A%E6%96%AF"
+      },
+      {
+        "year": 2020,
+        "text": "香港首间有效期终止模拟电视广播年代并踏入香港全面数字电视广播时代。",
+        "title": "香港",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF"
+      },
+      {
+        "year": 2018,
+        "text": "美国阿拉斯加州安克拉治发生里氏震级7.1地震，造成117人受伤。",
+        "title": "阿拉斯加州",
+        "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%96%AF%E5%8A%A0%E5%B7%9E"
+      },
+      {
+        "year": 2018,
+        "text": "第41任美国总统乔治·赫伯特·沃克·布什逝世。",
+        "title": "美国总统列表",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%88%97%E8%A1%A8"
       },
       {
         "year": 2014,
-        "text": "中国国民党在2014年中华民国地方公职人员选举中惨败，仅赢得6个县市长席次（但维持对17个县市议会的控制权）。",
-        "title": "中國國民黨",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E5%9C%8B%E6%B0%91%E9%BB%A8"
-      },
-      {
-        "year": 2012,
-        "text": "联合国大会投票通过第67/19号决议，将巴勒斯坦由观察员实体提升为观察员国。",
-        "title": "联合国大会",
-        "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A"
-      },
-      {
-        "year": 1999,
-        "text": "马来西亚举办第10届选举，投票结果以马哈蒂尔·穆罕默德领导的国民阵线获胜。",
-        "title": "马来西亚",
-        "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A"
-      },
-      {
-        "year": 1999,
-        "text": "世界贸易组织第三次部长级会议在西雅图举行，众多非政府组织及反全球化人士在场外发动多次示威游行，造成严重冲突。",
-        "title": "世界貿易組織第三次部長級會議",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E8%B2%BF%E6%98%93%E7%B5%84%E7%B9%94%E7%AC%AC%E4%B8%89%E6%AC%A1%E9%83%A8%E9%95%B7%E7%B4%9A%E6%9C%83%E8%AD%B0"
-      },
-      {
-        "year": 1998,
-        "text": "瑞士公民投票，反对海洛因等毒品合法化。",
-        "title": "瑞士",
-        "url": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%A3%AB"
+        "text": "荷兰城市祖特尔乌德的一座养鸡场爆发高致病性H5N8禽流感，自11月16日以来已属第5起，共有2.8万只鸡已经被处理。",
+        "title": "荷兰",
+        "url": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0"
       }
     ]
   }
