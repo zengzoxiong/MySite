@@ -1,9 +1,9 @@
 {
   "counts": {
-    "total": 56,
-    "ok": 51,
+    "total": 62,
+    "ok": 56,
     "suspect": 4,
-    "dead": 0
+    "dead": 2
   },
   "results": {
     "https://tools.video/zh-CN": {
@@ -90,13 +90,6 @@
       "finalUrl": "",
       "checkedAt": "2026-09-25"
     },
-    "https://www.ruancang.net/": {
-      "status": 403,
-      "reason": "http",
-      "state": "suspect",
-      "finalUrl": "",
-      "checkedAt": "2026-10-06"
-    },
     "https://im.qq.com": {
       "status": 200,
       "reason": "http",
@@ -131,6 +124,20 @@
       "state": "ok",
       "finalUrl": "",
       "checkedAt": "2026-09-25"
+    },
+    "https://inkscape.org/": {
+      "status": 200,
+      "reason": "http",
+      "state": "ok",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
+    },
+    "https://potplayer.daum.net/": {
+      "status": 0,
+      "reason": "dns",
+      "state": "dead",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
     },
     "https://code.visualstudio.com/": {
       "status": 200,
@@ -307,6 +314,13 @@
       "finalUrl": "https://xdxsb.top/FreeTool/",
       "checkedAt": "2026-09-25"
     },
+    "https://www.ruancang.net/": {
+      "status": 403,
+      "reason": "http",
+      "state": "suspect",
+      "finalUrl": "",
+      "checkedAt": "2026-10-06"
+    },
     "https://www.kisssub.org/": {
       "status": 200,
       "reason": "http",
@@ -390,6 +404,41 @@
       "state": "ok",
       "finalUrl": "",
       "checkedAt": "2026-10-26"
+    },
+    "https://chokcoco.github.io/CSS-Inspiration/#/": {
+      "status": 200,
+      "reason": "http",
+      "state": "ok",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
+    },
+    "https://lhammer.cn/You-need-to-know-css/#/": {
+      "status": 200,
+      "reason": "http",
+      "state": "ok",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
+    },
+    "https://lulu.ui.yuewen.com/theme/edge/": {
+      "status": 0,
+      "reason": "dns",
+      "state": "dead",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
+    },
+    "https://layui.dev/docs/2/": {
+      "status": 200,
+      "reason": "http",
+      "state": "ok",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
+    },
+    "https://www.jztheme.com/": {
+      "status": 200,
+      "reason": "http",
+      "state": "ok",
+      "finalUrl": "",
+      "checkedAt": "2026-12-01"
     }
   }
 }
