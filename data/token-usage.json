@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30",
- "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。",
+ "updated": "2026-12-02",
+ "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。CC-Switch 中与 ZCode 库重复的 zcode_session 源不计入。",
  "sources": [
   "ZCode 本地会话库（~/.zcode/cli/db/db.sqlite）",
   "CC-Switch 本地数据库（~/.cc-switch/cc-switch.db）",
@@ -2469,6 +2469,51 @@
      "inFresh": 229447,
      "out": 25983,
      "total": 3752311
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "models": [
+    {
+     "id": "deepseek-v4.1-flash",
+     "inCache": 256829056,
+     "inFresh": 1515822,
+     "out": 688742,
+     "total": 259033620
+    },
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 63219463,
+     "inFresh": 2256706,
+     "out": 350350,
+     "total": 65826519
+    },
+    {
+     "id": "Gemini 4 Hydrogen",
+     "inCache": 23729,
+     "inFresh": 28931,
+     "out": 7872,
+     "total": 60532
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 72771783,
+     "inFresh": 1365544,
+     "out": 500761,
+     "total": 74638088
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "inCache": 610176,
+     "inFresh": 101910,
+     "out": 6231,
+     "total": 718317
     }
    ]
   }
