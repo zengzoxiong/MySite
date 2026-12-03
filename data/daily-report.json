@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "sections": {
     "trending": [
       {
         "name": "QuixiAI/nvdriver",
         "url": "https://github.com/QuixiAI/nvdriver",
         "desc": "",
-        "stars": 5219,
+        "stars": 6233,
         "language": "Rust"
       },
       {
-        "name": "gary23w/f-ck_data_brokers",
-        "url": "https://github.com/gary23w/f-ck_data_brokers",
-        "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-        "stars": 3948,
-        "language": "Python"
-      },
-      {
-        "name": "readmet3xt-lab/foxhound",
-        "url": "https://github.com/readmet3xt-lab/foxhound",
-        "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the consol",
-        "stars": 3151,
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 4384,
         "language": "Rust"
       },
       {
-        "name": "sol1560/Captae",
-        "url": "https://github.com/sol1560/Captae",
-        "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-        "stars": 1757,
-        "language": "Rust"
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 2063,
+        "language": "C++"
       },
       {
         "name": "Nwflower/Reims-Go",
         "url": "https://github.com/Nwflower/Reims-Go",
         "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-        "stars": 1720,
+        "stars": 2009,
         "language": "Go"
-      },
-      {
-        "name": "beautifulrem/tdl-next",
-        "url": "https://github.com/beautifulrem/tdl-next",
-        "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-        "stars": 1692,
-        "language": "Rust"
       },
       {
         "name": "lobomfz/VIctory-xmem",
         "url": "https://github.com/lobomfz/VIctory-xmem",
         "desc": "",
-        "stars": 1356,
-        "language": "Rust"
-      },
-      {
-        "name": "DoubleGhosty/cool_fox",
-        "url": "https://github.com/DoubleGhosty/cool_fox",
-        "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-        "stars": 1263,
+        "stars": 1803,
         "language": "Rust"
       },
       {
         "name": "Wangdev0/ebti",
         "url": "https://github.com/Wangdev0/ebti",
         "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-        "stars": 1161,
+        "stars": 1160,
         "language": "TypeScript"
       },
       {
         "name": "gokayfem/glsl-studies",
         "url": "https://github.com/gokayfem/glsl-studies",
         "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shade",
-        "stars": 1098,
+        "stars": 1155,
         "language": "GLSL"
+      },
+      {
+        "name": "ZiZc3/VI-Patch",
+        "url": "https://github.com/ZiZc3/VI-Patch",
+        "desc": "VI patches for PS5",
+        "stars": 1149,
+        "language": "C"
+      },
+      {
+        "name": "eikkapine/jaxe",
+        "url": "https://github.com/eikkapine/jaxe",
+        "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+        "stars": 1095,
+        "language": "Rust"
+      },
+      {
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "stars": 1076,
+        "language": "HTML"
       }
     ],
     "hn": [
       {
-        "id": 50729675,
-        "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-        "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-        "hn": "https://news.ycombinator.com/item?id=50729675",
-        "score": 52,
-        "comments": 27
+        "id": 50749376,
+        "title": "Prelude 9B open European model",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "hn": "https://news.ycombinator.com/item?id=50749376",
+        "score": 411,
+        "comments": 78
       },
       {
-        "id": 50726701,
-        "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-        "url": "https://deepmind.google/models/gemma/cellgemma/",
-        "hn": "https://news.ycombinator.com/item?id=50726701",
-        "score": 405,
-        "comments": 87
+        "id": 50751083,
+        "title": "NixOS 26.11 Released",
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "hn": "https://news.ycombinator.com/item?id=50751083",
+        "score": 71,
+        "comments": 5
       },
       {
-        "id": 50728302,
-        "title": "Don't Trust People Who Talk Like This",
-        "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-        "hn": "https://news.ycombinator.com/item?id=50728302",
-        "score": 415,
-        "comments": 178
+        "id": 50748168,
+        "title": "How Far Behind Are Open-Weight Models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "hn": "https://news.ycombinator.com/item?id=50748168",
+        "score": 307,
+        "comments": 248
       },
       {
-        "id": 50729515,
-        "title": "Objections to \"AI\"",
-        "url": "https://eugenrochko.com/robots",
-        "hn": "https://news.ycombinator.com/item?id=50729515",
-        "score": 229,
-        "comments": 262
+        "id": 50750276,
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "hn": "https://news.ycombinator.com/item?id=50750276",
+        "score": 116,
+        "comments": 22
       },
       {
-        "id": 50718402,
-        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "hn": "https://news.ycombinator.com/item?id=50718402",
-        "score": 1666,
-        "comments": 652
+        "id": 50748433,
+        "title": "Laravel for COBOL",
+        "url": "https://github.com/pihedy/laravel-cobol",
+        "hn": "https://news.ycombinator.com/item?id=50748433",
+        "score": 276,
+        "comments": 96
       },
       {
-        "id": 50728799,
-        "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
-        "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-        "hn": "https://news.ycombinator.com/item?id=50728799",
-        "score": 77,
-        "comments": 33
+        "id": 50747624,
+        "title": "Introducing MiniMax M4",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "hn": "https://news.ycombinator.com/item?id=50747624",
+        "score": 296,
+        "comments": 96
       },
       {
-        "id": 50727922,
-        "title": "The Bitter Lesson Ate Your AI Factory",
-        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-        "hn": "https://news.ycombinator.com/item?id=50727922",
-        "score": 212,
-        "comments": 191
+        "id": 50749139,
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "hn": "https://news.ycombinator.com/item?id=50749139",
+        "score": 320,
+        "comments": 131
       },
       {
-        "id": 50724771,
-        "title": "TinyGo 0.45.0",
-        "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-        "hn": "https://news.ycombinator.com/item?id=50724771",
-        "score": 262,
-        "comments": 36
+        "id": 50744609,
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "hn": "https://news.ycombinator.com/item?id=50744609",
+        "score": 639,
+        "comments": 347
       },
       {
-        "id": 50698717,
-        "title": "Advent of Code 2026",
-        "url": "https://adventofcode.com/",
-        "hn": "https://news.ycombinator.com/item?id=50698717",
-        "score": 636,
-        "comments": 634
+        "id": 50736151,
+        "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+        "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+        "hn": "https://news.ycombinator.com/item?id=50736151",
+        "score": 59,
+        "comments": 41
       },
       {
-        "id": 50724017,
-        "title": "Code-driven AI illustrations are more useful than images from image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "hn": "https://news.ycombinator.com/item?id=50724017",
-        "score": 356,
-        "comments": 173
+        "id": 50736311,
+        "title": "Launching S3 Wormhole",
+        "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+        "hn": "https://news.ycombinator.com/item?id=50736311",
+        "score": 104,
+        "comments": 28
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "Amazon-FMR/Ergo",
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "task": "text-generation",
-        "downloads": 3035,
-        "likes": 1269
+        "downloads": 10312,
+        "likes": 1972
       },
       {
         "id": "baidu/Unlimited-SVG",
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "task": "image-text-to-text",
-        "downloads": 5610,
-        "likes": 1134
+        "downloads": 20060,
+        "likes": 1557
       },
       {
         "id": "thinkingmachines/Inkling-2-Mini",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "task": "image-text-to-text",
-        "downloads": 286752,
-        "likes": 3819
+        "downloads": 300528,
+        "likes": 4008
       },
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "task": "text-generation",
-        "downloads": 881090,
-        "likes": 1019
+        "downloads": 962541,
+        "likes": 1156
       },
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0",
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
         "task": "image-to-image",
-        "downloads": 5452,
-        "likes": 517
-      },
-      {
-        "id": "SulphurAI/Sulphur-3",
-        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-        "task": "",
-        "downloads": 1105896,
-        "likes": 1295
-      },
-      {
-        "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "task": "text-generation",
-        "downloads": 230289,
-        "likes": 408
-      },
-      {
-        "id": "unsloth/Inkling-2-Mini-GGUF",
-        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-        "task": "image-text-to-text",
-        "downloads": 4862336,
-        "likes": 1659
+        "downloads": 7870,
+        "likes": 639
       },
       {
         "id": "Lightricks/LTX-2.5",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "task": "image-to-video",
-        "downloads": 3059203,
-        "likes": 13709
+        "downloads": 3030400,
+        "likes": 13915
       },
       {
-        "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-        "task": "text-to-image",
-        "downloads": 3488,
-        "likes": 407
+        "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "task": "text-generation",
+        "downloads": 261617,
+        "likes": 500
+      },
+      {
+        "id": "ibm-granite/granite-docling-v2-2b",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "task": "image-text-to-text",
+        "downloads": 6054,
+        "likes": 403
+      },
+      {
+        "id": "google/cellgemma-e4b",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "task": "text-generation",
+        "downloads": 6108,
+        "likes": 408
+      },
+      {
+        "id": "SulphurAI/Sulphur-3",
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "task": "",
+        "downloads": 1189108,
+        "likes": 1386
       }
     ],
     "weibo": [
       {
-        "word": "华为6万员工工资升一等",
-        "num": 1184308,
+        "word": "后会友期 变质",
+        "num": 83113,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E5%8F%98%E8%B4%A8%23"
       },
       {
-        "word": "篮协被质疑选择性发声",
-        "num": 860790,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%AF%AE%E5%8D%8F%E8%A2%AB%E8%B4%A8%E7%96%91%E9%80%89%E6%8B%A9%E6%80%A7%E5%8F%91%E5%A3%B0%23"
-      },
-      {
-        "word": "从世界范围和历史纵深看中国经济",
-        "num": 694404,
+        "word": "顾居居晒青稚白小纯夏决数据",
+        "num": 67573,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%BB%8E%E4%B8%96%E7%95%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%8E%86%E5%8F%B2%E7%BA%B5%E6%B7%B1%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE%23"
       },
       {
-        "word": "王一博新歌歌词是否越界",
-        "num": 483830,
+        "word": "法润青春宪在启程",
+        "num": 60856,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%AD%8C%E8%AF%8D%E6%98%AF%E5%90%A6%E8%B6%8A%E7%95%8C%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%B6%A6%E9%9D%92%E6%98%A5%E5%AE%AA%E5%9C%A8%E5%90%AF%E7%A8%8B%23"
       },
       {
-        "word": "沈晓明被查",
-        "num": 463534,
+        "word": "红楼梦的小戏骨们就这样暴力长开",
+        "num": 57400,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23"
       },
       {
-        "word": "WB老板回应一笙回KSG",
-        "num": 445505,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23WB%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E4%B8%80%E7%AC%99%E5%9B%9EKSG%23"
-      },
-      {
-        "word": "白小纯被粉丝催直播的反应",
-        "num": 435316,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%A2%AB%E7%B2%89%E4%B8%9D%E5%82%AC%E7%9B%B4%E6%92%AD%E7%9A%84%E5%8F%8D%E5%BA%94%23"
-      },
-      {
-        "word": "张雪峰公司现状曝光",
-        "num": 388755,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23"
-      },
-      {
-        "word": "曝后会友期回门宴变动",
-        "num": 378190,
+        "word": "爱情公寓AI短片作者向娄艺潇道歉",
+        "num": 52577,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%8F%98%E5%8A%A8%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23"
       },
       {
-        "word": "曝腾讯阿里字节转国产芯片",
-        "num": 279081,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%85%BE%E8%AE%AF%E9%98%BF%E9%87%8C%E5%AD%97%E8%8A%82%E8%BD%AC%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%23"
+        "word": "中戏演员说600一天没法接",
+        "num": 52193,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5%23"
+      },
+      {
+        "word": "Viper与BLG的约定",
+        "num": 51447,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23Viper%E4%B8%8EBLG%E7%9A%84%E7%BA%A6%E5%AE%9A%23"
+      },
+      {
+        "word": "奶茶大战又要来了吗",
+        "num": 45518,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97%23"
+      },
+      {
+        "word": "GTA6被曝涉台错误标识后仍未修改",
+        "num": 45290,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23GTA6%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86%E5%90%8E%E4%BB%8D%E6%9C%AA%E4%BF%AE%E6%94%B9%23"
+      },
+      {
+        "word": "张展硕回应破世界纪录",
+        "num": 41369,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%B1%95%E7%A1%95%E5%9B%9E%E5%BA%94%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2022,
-        "text": "诺斯洛普·格鲁门公布新一代远程轰炸机B-21突袭者，为美军30年来首款轰炸机。",
-        "title": "诺斯洛普·格鲁门",
-        "url": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E6%96%AF%E6%B4%9B%E6%99%AE%C2%B7%E6%A0%BC%E9%B2%81%E9%97%A8"
+        "year": 2024,
+        "text": "韩国国会投票以190票同意、无人反对通过取消戒严令。",
+        "title": "韩国国会",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9F%A9%E5%9B%BD%E5%9B%BD%E4%BC%9A"
       },
       {
-        "year": 2019,
-        "text": "《联合国气候变化纲要公约》第25届缔约方会议召开。",
-        "title": "2019年",
-        "url": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4"
+        "year": 2024,
+        "text": "著有《窗外》、《还珠格格》等作品的台湾爱情小说作家琼瑶于家中自杀，终年86岁。",
+        "title": "窗外",
+        "url": "https://zh.wikipedia.org/wiki/%E7%AA%97%E5%A4%96"
       },
       {
-        "year": 2018,
-        "text": "《联合国气候变化纲要公约》第24届缔约方会议召开。",
-        "title": "联合国气候变化框架公约",
-        "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E6%A1%86%E6%9E%B6%E5%85%AC%E7%BA%A6"
+        "year": 2021,
+        "text": "印度尼西亚爪哇岛东南部的塞梅鲁火山猛烈喷发，造成至少34人死亡和160多人受伤。",
+        "title": "印度尼西亚",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A"
       },
       {
-        "year": 2015,
-        "text": "在美国加利福尼亚州圣贝纳迪诺，一对已婚夫妇于圣诞派对上发动大规模枪击案，随后逃离现场，最终在与警方的枪战中丧生。",
-        "title": "加利福尼亚州",
-        "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E"
+        "year": 2017,
+        "text": "意大利共和国在成立70年后，正式将《意大利人之歌》制定为国歌。",
+        "title": "意大利",
+        "url": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9"
       },
       {
-        "year": 2013,
-        "text": "嫦娥三号登月探测器于西昌卫星发射中心发射。",
-        "title": "嫦娥三号",
-        "url": "https://zh.wikipedia.org/wiki/%E5%AB%A6%E5%A8%A5%E4%B8%89%E5%8F%B7"
+        "year": 2006,
+        "text": "六名黑人青少年在美国路易斯安那州耶拿袭击了一名白人学生；随后的法庭案件成为美国种族不公的先锋。",
+        "title": "耶拿六人",
+        "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E6%8B%BF%E5%85%AD%E4%BA%BA"
       },
       {
-        "year": 2010,
-        "text": "陈水扁因龙潭购地案和陈敏薰人事案被判三审定谳而从台北看守所发监至桃园龟山的台北监狱服刑。",
-        "title": "陳水扁",
-        "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81"
+        "year": 2005,
+        "text": "香港有数以万计市民上街游行争取香港政府特首及立法会普选。",
+        "title": "香港",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF"
       }
     ]
   }
