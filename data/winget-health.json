@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -39,8 +39,8 @@
     },
     "Microsoft.VisualStudioCode": {
       "ok": true,
-      "checkedAt": "2026-11-27",
-      "latest": "1.148.0"
+      "checkedAt": "2026-12-03",
+      "latest": "1.149.0"
     },
     "NetEase.UURemote": {
       "ok": true,
@@ -59,8 +59,8 @@
     },
     "Tencent.QQ.NT": {
       "ok": true,
-      "checkedAt": "2026-11-24",
-      "latest": "9.9.37.54395"
+      "checkedAt": "2026-12-03",
+      "latest": "9.9.38.55173"
     },
     "Tencent.TencentMeeting": {
       "ok": true,
