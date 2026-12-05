@@ -3,10 +3,17 @@
   "source": {
     "provider": "网易云音乐",
     "board": "云音乐飙升榜",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 50
   },
   "tracks": [
+    {
+      "title": "成全",
+      "artist": "江辰",
+      "src": "https://music.163.com/song/media/outer/url?id=3462903358.mp3",
+      "cover": "https://p3.music.126.net/KEyTobXu64eE_5XKe1Wtsw==/109951174306188045.jpg?param=400y400",
+      "dur": 221
+    },
     {
       "title": "冬天又来临",
       "artist": "罗言",
@@ -22,13 +29,6 @@
       "dur": 233
     },
     {
-      "title": "成全",
-      "artist": "江辰",
-      "src": "https://music.163.com/song/media/outer/url?id=3462903358.mp3",
-      "cover": "https://p4.music.126.net/KEyTobXu64eE_5XKe1Wtsw==/109951174306188045.jpg?param=400y400",
-      "dur": 221
-    },
-    {
       "title": "慌啥子嘛",
       "artist": "赵本山",
       "src": "https://music.163.com/song/media/outer/url?id=3461001565.mp3",
@@ -39,8 +39,22 @@
       "title": "25°C",
       "artist": "万妮达Vinida Weng",
       "src": "https://music.163.com/song/media/outer/url?id=3463348970.mp3",
-      "cover": "https://p3.music.126.net/k-KDP3flnuAwHJdsIIV-Vw==/109951174311873351.jpg?param=400y400",
+      "cover": "https://p4.music.126.net/k-KDP3flnuAwHJdsIIV-Vw==/109951174311873351.jpg?param=400y400",
       "dur": 187
+    },
+    {
+      "title": "燕子",
+      "artist": "徐佳莹",
+      "src": "https://music.163.com/song/media/outer/url?id=3468651009.mp3",
+      "cover": "https://p4.music.126.net/vJEfAUNvznQsfRAWR10HXQ==/109951174391145268.jpg?param=400y400",
+      "dur": 251
+    },
+    {
+      "title": "声音的隐喻",
+      "artist": "徐佳莹",
+      "src": "https://music.163.com/song/media/outer/url?id=3468651010.mp3",
+      "cover": "https://p4.music.126.net/vJEfAUNvznQsfRAWR10HXQ==/109951174391145268.jpg?param=400y400",
+      "dur": 267
     },
     {
       "title": "DEPENDS",
@@ -50,11 +64,11 @@
       "dur": 185
     },
     {
-      "title": "Pale Moonlight",
-      "artist": "宋骏宇 / S1ent",
-      "src": "https://music.163.com/song/media/outer/url?id=3463691189.mp3",
-      "cover": "https://p3.music.126.net/PljGIWHoYG6wZmtlaeg0UQ==/109951174317525441.jpg?param=400y400",
-      "dur": 137
+      "title": "Light the night",
+      "artist": "小恐龙",
+      "src": "https://music.163.com/song/media/outer/url?id=3459859021.mp3",
+      "cover": "https://p4.music.126.net/hs4PgYqdz3CNIUe-Dn2FhA==/109951174261551299.jpg?param=400y400",
+      "dur": 170
     },
     {
       "title": "燃 (Live)",
@@ -64,11 +78,11 @@
       "dur": 245
     },
     {
-      "title": "Light the night",
-      "artist": "小恐龙",
-      "src": "https://music.163.com/song/media/outer/url?id=3459859021.mp3",
-      "cover": "https://p3.music.126.net/hs4PgYqdz3CNIUe-Dn2FhA==/109951174261551299.jpg?param=400y400",
-      "dur": 170
+      "title": "百年好合",
+      "artist": "徐佳莹",
+      "src": "https://music.163.com/song/media/outer/url?id=3468651011.mp3",
+      "cover": "https://p3.music.126.net/vJEfAUNvznQsfRAWR10HXQ==/109951174391145268.jpg?param=400y400",
+      "dur": 267
     },
     {
       "title": "烂奇迹(不小心惹了上帝)",
@@ -81,15 +95,8 @@
       "title": "Kiss My Soul (I want you kiss kiss)",
       "artist": "Viik潘唯奇",
       "src": "https://music.163.com/song/media/outer/url?id=3459354604.mp3",
-      "cover": "https://p4.music.126.net/W_flOjzE2YRRHr-GDenpKQ==/109951174255247103.jpg?param=400y400",
+      "cover": "https://p3.music.126.net/W_flOjzE2YRRHr-GDenpKQ==/109951174255247103.jpg?param=400y400",
       "dur": 138
-    },
-    {
-      "title": "污点证人 (Live)",
-      "artist": "薛之谦",
-      "src": "https://music.163.com/song/media/outer/url?id=3463213367.mp3",
-      "cover": "https://p3.music.126.net/oYj7YvZmoqIvjSuEA_0q7Q==/109951174310441223.jpg?param=400y400",
-      "dur": 260
     },
     {
       "title": "譬如我 (枕头下发霉的梦)",
@@ -97,6 +104,34 @@
       "src": "https://music.163.com/song/media/outer/url?id=3460564497.mp3",
       "cover": "https://p4.music.126.net/Ybu2XCDs-TqRq7Q9CB0gEA==/109951174300586244.jpg?param=400y400",
       "dur": 154
+    },
+    {
+      "title": "污点证人 (Live)",
+      "artist": "薛之谦",
+      "src": "https://music.163.com/song/media/outer/url?id=3463213367.mp3",
+      "cover": "https://p4.music.126.net/oYj7YvZmoqIvjSuEA_0q7Q==/109951174310441223.jpg?param=400y400",
+      "dur": 260
+    },
+    {
+      "title": "Pale Moonlight",
+      "artist": "宋骏宇 / S1ent",
+      "src": "https://music.163.com/song/media/outer/url?id=3463691189.mp3",
+      "cover": "https://p4.music.126.net/PljGIWHoYG6wZmtlaeg0UQ==/109951174317525441.jpg?param=400y400",
+      "dur": 137
+    },
+    {
+      "title": "纯友谊",
+      "artist": "徐佳莹",
+      "src": "https://music.163.com/song/media/outer/url?id=3468651013.mp3",
+      "cover": "https://p3.music.126.net/vJEfAUNvznQsfRAWR10HXQ==/109951174391145268.jpg?param=400y400",
+      "dur": 217
+    },
+    {
+      "title": "MR.SAYLESS",
+      "artist": "THOME / 黄格雷",
+      "src": "https://music.163.com/song/media/outer/url?id=3459350102.mp3",
+      "cover": "https://p3.music.126.net/RcX7rPxi9gtMbrAOR4hZlw==/109951174255162100.jpg?param=400y400",
+      "dur": 174
     },
     {
       "title": "1000 winters",
@@ -109,35 +144,63 @@
       "title": "Letting Go",
       "artist": "那英 / 蔡健雅",
       "src": "https://music.163.com/song/media/outer/url?id=3460509141.mp3",
-      "cover": "https://p4.music.126.net/GkpI4uuv3Z5zhj45OE3Zow==/109951174270061124.jpg?param=400y400",
+      "cover": "https://p3.music.126.net/GkpI4uuv3Z5zhj45OE3Zow==/109951174270061124.jpg?param=400y400",
       "dur": 337
     },
     {
-      "title": "MR.SAYLESS",
-      "artist": "THOME / 黄格雷",
-      "src": "https://music.163.com/song/media/outer/url?id=3459350102.mp3",
-      "cover": "https://p4.music.126.net/RcX7rPxi9gtMbrAOR4hZlw==/109951174255162100.jpg?param=400y400",
-      "dur": 174
+      "title": "小熊",
+      "artist": "金志文",
+      "src": "https://music.163.com/song/media/outer/url?id=3459498739.mp3",
+      "cover": "https://p4.music.126.net/oVzAwLO_rt1dpg0PVJGeKg==/109951174257598135.jpg?param=400y400",
+      "dur": 229
+    },
+    {
+      "title": "锱铢人",
+      "artist": "徐佳莹",
+      "src": "https://music.163.com/song/media/outer/url?id=3468651826.mp3",
+      "cover": "https://p3.music.126.net/vJEfAUNvznQsfRAWR10HXQ==/109951174391145268.jpg?param=400y400",
+      "dur": 188
+    },
+    {
+      "title": "装置艺术",
+      "artist": "徐佳莹",
+      "src": "https://music.163.com/song/media/outer/url?id=3468651015.mp3",
+      "cover": "https://p3.music.126.net/vJEfAUNvznQsfRAWR10HXQ==/109951174391145268.jpg?param=400y400",
+      "dur": 220
+    },
+    {
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artist": "Code Kunst / Jung Kook",
+      "src": "https://music.163.com/song/media/outer/url?id=3467756677.mp3",
+      "cover": "https://p4.music.126.net/eMsN0pyx9CHjZmb_-eQsgw==/109951174380233450.jpg?param=400y400",
+      "dur": 198
     },
     {
       "title": "白日梦醒",
       "artist": "周太初",
       "src": "https://music.163.com/song/media/outer/url?id=3464770835.mp3",
-      "cover": "https://p3.music.126.net/ZyG1dXyKU_q1fGsQe_3BZg==/109951174335481445.jpg?param=400y400",
+      "cover": "https://p4.music.126.net/ZyG1dXyKU_q1fGsQe_3BZg==/109951174335481445.jpg?param=400y400",
       "dur": 212
     },
     {
       "title": "Enjoy the trip",
       "artist": "谢帝 / 艾志恒Asen",
       "src": "https://music.163.com/song/media/outer/url?id=3457059994.mp3",
-      "cover": "https://p4.music.126.net/mp2dipDN2BIQ9_MQ-HUfXg==/109951174220484984.jpg?param=400y400",
+      "cover": "https://p3.music.126.net/mp2dipDN2BIQ9_MQ-HUfXg==/109951174220484984.jpg?param=400y400",
       "dur": 193
+    },
+    {
+      "title": "走你",
+      "artist": "肖白_",
+      "src": "https://music.163.com/song/media/outer/url?id=3463698206.mp3",
+      "cover": "https://p4.music.126.net/YGPEyez_L2M7H8a-4juOZw==/109951174317589385.jpg?param=400y400",
+      "dur": 204
     },
     {
       "title": "无中生有 Ex Nihilo",
       "artist": "HOYO-MiX / 當山みれい",
       "src": "https://music.163.com/song/media/outer/url?id=3458373098.mp3",
-      "cover": "https://p3.music.126.net/pvktHNC7hTN_2dKL7Is0kw==/109951174237859282.jpg?param=400y400",
+      "cover": "https://p4.music.126.net/pvktHNC7hTN_2dKL7Is0kw==/109951174237859282.jpg?param=400y400",
       "dur": 217
     },
     {
@@ -148,6 +211,20 @@
       "dur": 215
     },
     {
+      "title": "生如歌",
+      "artist": "周深",
+      "src": "https://music.163.com/song/media/outer/url?id=3466457818.mp3",
+      "cover": "https://p3.music.126.net/ODCtj5-rZM-tfejLutCl5Q==/109951174358179854.jpg?param=400y400",
+      "dur": 264
+    },
+    {
+      "title": "回到你身边 (不插电)",
+      "artist": "h3R3",
+      "src": "https://music.163.com/song/media/outer/url?id=3461007770.mp3",
+      "cover": "https://p3.music.126.net/NATCr9m970rbX0FHJEbScw==/109951174276609108.jpg?param=400y400",
+      "dur": 183
+    },
+    {
       "title": "你猜",
       "artist": "刘回",
       "src": "https://music.163.com/song/media/outer/url?id=3462231723.mp3",
@@ -155,32 +232,25 @@
       "dur": 180
     },
     {
-      "title": "回到你身边 (不插电)",
-      "artist": "h3R3",
-      "src": "https://music.163.com/song/media/outer/url?id=3461007770.mp3",
-      "cover": "https://p4.music.126.net/NATCr9m970rbX0FHJEbScw==/109951174276609108.jpg?param=400y400",
-      "dur": 183
+      "title": "无人知晓的我",
+      "artist": "周兴哲",
+      "src": "https://music.163.com/song/media/outer/url?id=3464724982.mp3",
+      "cover": "https://p3.music.126.net/8gKnFrcRpPJd08RVfd1_Ag==/109951174339429334.jpg?param=400y400",
+      "dur": 214
     },
     {
-      "title": "开口前 (Live)",
-      "artist": "容祖儿 / 薛之谦 / 周深 / 刘宇宁 / 黄子弘凡 / 希林娜依高 / 陈立农 / 喻言 / 蒋敦豪 / 王一珩OneSD / R.E.D",
-      "src": "https://music.163.com/song/media/outer/url?id=3465152292.mp3",
-      "cover": "https://p3.music.126.net/icpR4BFq9rVu23OxOGrp1Q==/109951174340515605.jpg?param=400y400",
-      "dur": 287
+      "title": "二十几",
+      "artist": "L13",
+      "src": "https://music.163.com/song/media/outer/url?id=3460136668.mp3",
+      "cover": "https://p3.music.126.net/jGg9rXeGuMJMi-WUW2dUoQ==/109951174265458952.jpg?param=400y400",
+      "dur": 222
     },
     {
-      "title": "回声 (live)",
-      "artist": "曾沛慈",
-      "src": "https://music.163.com/song/media/outer/url?id=3463595689.mp3",
-      "cover": "https://p3.music.126.net/DZMvbet176lJwYxBW8xYkA==/109951174311276563.jpg?param=400y400",
-      "dur": 269
-    },
-    {
-      "title": "晚风",
-      "artist": "鹿晗",
-      "src": "https://music.163.com/song/media/outer/url?id=3464778163.mp3",
-      "cover": "https://p3.music.126.net/rfIkd9tZ5CWuZAa96RO0Vg==/109951174335618128.jpg?param=400y400",
-      "dur": 185
+      "title": "Light the night（点亮夜晚）",
+      "artist": "小恐龙",
+      "src": "https://music.163.com/song/media/outer/url?id=3462115230.mp3",
+      "cover": "https://p3.music.126.net/hs4PgYqdz3CNIUe-Dn2FhA==/109951174261551299.jpg?param=400y400",
+      "dur": 172
     },
     {
       "title": "day after day",
@@ -190,18 +260,11 @@
       "dur": 133
     },
     {
-      "title": "Light the night（点亮夜晚）",
-      "artist": "小恐龙",
-      "src": "https://music.163.com/song/media/outer/url?id=3462115230.mp3",
-      "cover": "https://p4.music.126.net/hs4PgYqdz3CNIUe-Dn2FhA==/109951174261551299.jpg?param=400y400",
-      "dur": 172
-    },
-    {
-      "title": "小熊",
-      "artist": "金志文",
-      "src": "https://music.163.com/song/media/outer/url?id=3459498739.mp3",
-      "cover": "https://p4.music.126.net/oVzAwLO_rt1dpg0PVJGeKg==/109951174257598135.jpg?param=400y400",
-      "dur": 229
+      "title": "番茄花",
+      "artist": "呆呆破",
+      "src": "https://music.163.com/song/media/outer/url?id=3460151405.mp3",
+      "cover": "https://p3.music.126.net/H-k_PIndyh0QswSCfMFQmw==/109951174265293629.jpg?param=400y400",
+      "dur": 201
     },
     {
       "title": "燃 (Live)",
@@ -211,39 +274,60 @@
       "dur": 202
     },
     {
-      "title": "The Moment You Saw Me",
-      "artist": "米卡",
-      "src": "https://music.163.com/song/media/outer/url?id=3459147602.mp3",
-      "cover": "https://p3.music.126.net/o74jl5jQSvZXsZ-McHxMXA==/109951174294959076.jpg?param=400y400",
-      "dur": 183
+      "title": "回声 (live)",
+      "artist": "曾沛慈",
+      "src": "https://music.163.com/song/media/outer/url?id=3463595689.mp3",
+      "cover": "https://p3.music.126.net/DZMvbet176lJwYxBW8xYkA==/109951174311276563.jpg?param=400y400",
+      "dur": 269
     },
     {
-      "title": "番茄花",
-      "artist": "呆呆破",
-      "src": "https://music.163.com/song/media/outer/url?id=3460151405.mp3",
-      "cover": "https://p4.music.126.net/H-k_PIndyh0QswSCfMFQmw==/109951174265293629.jpg?param=400y400",
-      "dur": 201
-    },
-    {
-      "title": "Crazy For You",
-      "artist": "Lana Del Rey",
-      "src": "https://music.163.com/song/media/outer/url?id=3463216379.mp3",
-      "cover": "https://p3.music.126.net/FTZmj4amJfxC9wUtdwOqrw==/109951174361706084.jpg?param=400y400",
-      "dur": 224
-    },
-    {
-      "title": "无人知晓的我",
-      "artist": "周兴哲",
-      "src": "https://music.163.com/song/media/outer/url?id=3464724982.mp3",
-      "cover": "https://p4.music.126.net/8gKnFrcRpPJd08RVfd1_Ag==/109951174339429334.jpg?param=400y400",
-      "dur": 214
+      "title": "季候风1997",
+      "artist": "曾舜晞",
+      "src": "https://music.163.com/song/media/outer/url?id=3463361754.mp3",
+      "cover": "https://p3.music.126.net/BEOCJfI9uiEkhEtVEv_kwg==/109951174318142472.jpg?param=400y400",
+      "dur": 228
     },
     {
       "title": "爱而不得 (Live)",
       "artist": "薛之谦 / 黄子弘凡",
       "src": "https://music.163.com/song/media/outer/url?id=3457799633.mp3",
-      "cover": "https://p4.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg?param=400y400",
+      "cover": "https://p3.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg?param=400y400",
       "dur": 187
+    },
+    {
+      "title": "好不容易 (live)",
+      "artist": "毛不易 / 曾沛慈",
+      "src": "https://music.163.com/song/media/outer/url?id=3469151660.mp3",
+      "cover": "https://p3.music.126.net/8uWeDexuH0Ec6Xv4rFb3MA==/109951174397773561.jpg?param=400y400",
+      "dur": 286
+    },
+    {
+      "title": "晚风",
+      "artist": "鹿晗",
+      "src": "https://music.163.com/song/media/outer/url?id=3464778163.mp3",
+      "cover": "https://p3.music.126.net/rfIkd9tZ5CWuZAa96RO0Vg==/109951174335618128.jpg?param=400y400",
+      "dur": 185
+    },
+    {
+      "title": "VOGUE",
+      "artist": "Don Toliver",
+      "src": "https://music.163.com/song/media/outer/url?id=3469184327.mp3",
+      "cover": "https://p4.music.126.net/JEx9t9rOxYPZEMsYg0k1pw==/109951174398183304.jpg?param=400y400",
+      "dur": 188
+    },
+    {
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "src": "https://music.163.com/song/media/outer/url?id=3463218072.mp3",
+      "cover": "https://p3.music.126.net/FTZmj4amJfxC9wUtdwOqrw==/109951174361706084.jpg?param=400y400",
+      "dur": 192
+    },
+    {
+      "title": "开口前 (Live)",
+      "artist": "容祖儿 / 薛之谦 / 周深 / 刘宇宁 / 黄子弘凡 / 希林娜依高 / 陈立农 / 喻言 / 蒋敦豪 / 王一珩OneSD / R.E.D",
+      "src": "https://music.163.com/song/media/outer/url?id=3465152292.mp3",
+      "cover": "https://p4.music.126.net/icpR4BFq9rVu23OxOGrp1Q==/109951174340515605.jpg?param=400y400",
+      "dur": 287
     },
     {
       "title": "Broken Melody",
@@ -253,25 +337,18 @@
       "dur": 182
     },
     {
-      "title": "没你的冬天",
-      "artist": "芒尼夯 / Lazylord / cookie",
-      "src": "https://music.163.com/song/media/outer/url?id=3455641500.mp3",
-      "cover": "https://p4.music.126.net/Vzq4phpsx7VbzHvA_YV5sA==/109951174196679998.jpg?param=400y400",
-      "dur": 167
+      "title": "花见",
+      "artist": "黄丽玲",
+      "src": "https://music.163.com/song/media/outer/url?id=3467208076.mp3",
+      "cover": "https://p4.music.126.net/8QjMIpXTgYmSKiV3eb7CzA==/109951174372506124.jpg?param=400y400",
+      "dur": 215
     },
     {
-      "title": "生如歌",
-      "artist": "周深",
-      "src": "https://music.163.com/song/media/outer/url?id=3466457818.mp3",
-      "cover": "https://p4.music.126.net/ODCtj5-rZM-tfejLutCl5Q==/109951174358179854.jpg?param=400y400",
-      "dur": 264
-    },
-    {
-      "title": "季候风1997",
-      "artist": "曾舜晞",
-      "src": "https://music.163.com/song/media/outer/url?id=3463361754.mp3",
-      "cover": "https://p4.music.126.net/BEOCJfI9uiEkhEtVEv_kwg==/109951174318142472.jpg?param=400y400",
-      "dur": 228
+      "title": "这个冬天慢点冷吧",
+      "artist": "Zzh / 李毅恩Lye",
+      "src": "https://music.163.com/song/media/outer/url?id=3462918937.mp3",
+      "cover": "https://p3.music.126.net/e8UGc45mh8Y4fd-JjRGpBA==/109951174399412889.jpg?param=400y400",
+      "dur": 217
     },
     {
       "title": "City Blue",
@@ -279,83 +356,6 @@
       "src": "https://music.163.com/song/media/outer/url?id=3457169400.mp3",
       "cover": "https://p3.music.126.net/8NxvvQOfIeDGVcisIqNGAQ==/109951174221541968.jpg?param=400y400",
       "dur": 179
-    },
-    {
-      "title": "浪漫集结体",
-      "artist": "Ghost (王琳凯)",
-      "src": "https://music.163.com/song/media/outer/url?id=3466277156.mp3",
-      "cover": "https://p4.music.126.net/wG2PV94YxZTqFD8C4GAEvA==/109951174355945869.jpg?param=400y400",
-      "dur": 150
-    },
-    {
-      "title": "后会友期 (综艺《后会友期》片尾曲)",
-      "artist": "许飞",
-      "src": "https://music.163.com/song/media/outer/url?id=3455592377.mp3",
-      "cover": "https://p4.music.126.net/LaM56ialqlXN7_HwL0Zt2Q==/109951174196108267.jpg?param=400y400",
-      "dur": 217
-    },
-    {
-      "title": "Love Love Love (live)",
-      "artist": "刘耀文",
-      "src": "https://music.163.com/song/media/outer/url?id=3463596854.mp3",
-      "cover": "https://p4.music.126.net/DZMvbet176lJwYxBW8xYkA==/109951174311276563.jpg?param=400y400",
-      "dur": 187
-    },
-    {
-      "title": "情绪河流",
-      "artist": "金石",
-      "src": "https://music.163.com/song/media/outer/url?id=3461965046.mp3",
-      "cover": "https://p3.music.126.net/f-16sz1uOjtl3D94462Z3A==/109951174293938401.jpg?param=400y400",
-      "dur": 147
-    },
-    {
-      "title": "Go Easy",
-      "artist": "Dua Lipa",
-      "src": "https://music.163.com/song/media/outer/url?id=3463218072.mp3",
-      "cover": "https://p4.music.126.net/FTZmj4amJfxC9wUtdwOqrw==/109951174361706084.jpg?param=400y400",
-      "dur": 192
-    },
-    {
-      "title": "这个冬天慢点冷吧",
-      "artist": "Zzh / 李毅恩Lye",
-      "src": "https://music.163.com/song/media/outer/url?id=3462918937.mp3",
-      "cover": "https://p4.music.126.net/wQrrNcwHptUrMilD_O_VmA==/109951174306342397.jpg?param=400y400",
-      "dur": 217
-    },
-    {
-      "title": "救救我吧上帝",
-      "artist": "杨羊烊",
-      "src": "https://music.163.com/song/media/outer/url?id=3466409379.mp3",
-      "cover": "https://p3.music.126.net/X1xNl7rEkhglRVejMatH8Q==/109951174357545867.jpg?param=400y400",
-      "dur": 187
-    },
-    {
-      "title": "小诗",
-      "artist": "魏晨",
-      "src": "https://music.163.com/song/media/outer/url?id=3467337071.mp3",
-      "cover": "https://p3.music.126.net/VQA1q8KF2Z12dwd3OOoyWg==/109951174236799150.jpg?param=400y400",
-      "dur": 208
-    },
-    {
-      "title": "K21 Cypher: 饶舌歌",
-      "artist": "蛋堡 / 国蛋 / 葛仲珊 / 李英宏 / Leo王 / 春艳 / 李权哲 / PUZZLEMAN / DJ MR.GIN / 陳嫺靜 / 赵翊帆 / 方品融",
-      "src": "https://music.163.com/song/media/outer/url?id=3464739759.mp3",
-      "cover": "https://p4.music.126.net/f9SKtbP1C0ovXmzoRywt8w==/109951174335249749.jpg?param=400y400",
-      "dur": 372
-    },
-    {
-      "title": "花见",
-      "artist": "黄丽玲",
-      "src": "https://music.163.com/song/media/outer/url?id=3467208076.mp3",
-      "cover": "https://p3.music.126.net/8QjMIpXTgYmSKiV3eb7CzA==/109951174372506124.jpg?param=400y400",
-      "dur": 215
-    },
-    {
-      "title": "任天堂",
-      "artist": "G.E.M.邓紫棋",
-      "src": "https://music.163.com/song/media/outer/url?id=3461983295.mp3",
-      "cover": "https://p4.music.126.net/2pTiu2UgleLAA5r3J0H3XA==/109951174293999594.jpg?param=400y400",
-      "dur": 214
     }
   ]
 }
