@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -19,8 +19,8 @@
     },
     "DigitalScholar.Zotero": {
       "ok": true,
-      "checkedAt": "2026-11-07",
-      "latest": "10.0.8"
+      "checkedAt": "2026-12-05",
+      "latest": "10.0.10"
     },
     "Inkscape.Inkscape": {
       "ok": true,
@@ -74,8 +74,8 @@
     },
     "astral-sh.uv": {
       "ok": true,
-      "checkedAt": "2026-12-02",
-      "latest": "0.13.12"
+      "checkedAt": "2026-12-05",
+      "latest": "0.13.13"
     }
   }
 }
