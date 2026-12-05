@@ -1,331 +1,331 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sections": {
     "trending": [
-      {
-        "name": "QuixiAI/nvdriver",
-        "url": "https://github.com/QuixiAI/nvdriver",
-        "desc": "",
-        "stars": 6233,
-        "language": "Rust"
-      },
       {
         "name": "wrong-nebula/forma",
         "url": "https://github.com/wrong-nebula/forma",
         "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "stars": 4384,
+        "stars": 7802,
         "language": "Rust"
       },
       {
         "name": "mxhm11cr/WSM",
         "url": "https://github.com/mxhm11cr/WSM",
         "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "stars": 2063,
+        "stars": 3217,
         "language": "C++"
       },
       {
-        "name": "Nwflower/Reims-Go",
-        "url": "https://github.com/Nwflower/Reims-Go",
-        "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-        "stars": 2009,
-        "language": "Go"
-      },
-      {
-        "name": "lobomfz/VIctory-xmem",
-        "url": "https://github.com/lobomfz/VIctory-xmem",
-        "desc": "",
-        "stars": 1803,
-        "language": "Rust"
-      },
-      {
-        "name": "Wangdev0/ebti",
-        "url": "https://github.com/Wangdev0/ebti",
-        "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-        "stars": 1160,
-        "language": "TypeScript"
-      },
-      {
-        "name": "gokayfem/glsl-studies",
-        "url": "https://github.com/gokayfem/glsl-studies",
-        "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shade",
-        "stars": 1155,
-        "language": "GLSL"
-      },
-      {
-        "name": "ZiZc3/VI-Patch",
-        "url": "https://github.com/ZiZc3/VI-Patch",
-        "desc": "VI patches for PS5",
-        "stars": 1149,
-        "language": "C"
-      },
-      {
-        "name": "eikkapine/jaxe",
-        "url": "https://github.com/eikkapine/jaxe",
-        "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-        "stars": 1095,
-        "language": "Rust"
+        "name": "luka0x12/Lyra",
+        "url": "https://github.com/luka0x12/Lyra",
+        "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
+        "stars": 1421,
+        "language": "Python"
       },
       {
         "name": "paipiange/uncensored-nsfw-ai-zh",
         "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
         "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-        "stars": 1076,
+        "stars": 1218,
         "language": "HTML"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "stars": 1161,
+        "language": "TypeScript"
+      },
+      {
+        "name": "EchoStretch/kstuff-ng",
+        "url": "https://github.com/EchoStretch/kstuff-ng",
+        "desc": "",
+        "stars": 1109,
+        "language": "C"
+      },
+      {
+        "name": "Futureppo/fuck_baidunetdisk",
+        "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "desc": "去你妈的限速，百度网盘不限速下载！",
+        "stars": 955,
+        "language": "Go"
+      },
+      {
+        "name": "wespreadjam/openaeo",
+        "url": "https://github.com/wespreadjam/openaeo",
+        "desc": "",
+        "stars": 912,
+        "language": "Python"
+      },
+      {
+        "name": "MiniMax-AI/MiniMax-M4",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "desc": "",
+        "stars": 901,
+        "language": ""
+      },
+      {
+        "name": "antfu/img-auto-parallax",
+        "url": "https://github.com/antfu/img-auto-parallax",
+        "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "stars": 895,
+        "language": "TypeScript"
       }
     ],
     "hn": [
       {
-        "id": 50749376,
-        "title": "Prelude 9B open European model",
-        "url": "https://openeurollm.eu/blog/prelude-announcement",
-        "hn": "https://news.ycombinator.com/item?id=50749376",
-        "score": 411,
-        "comments": 78
-      },
-      {
-        "id": 50751083,
-        "title": "NixOS 26.11 Released",
-        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-        "hn": "https://news.ycombinator.com/item?id=50751083",
-        "score": 71,
-        "comments": 5
-      },
-      {
-        "id": 50748168,
-        "title": "How Far Behind Are Open-Weight Models?",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-        "hn": "https://news.ycombinator.com/item?id=50748168",
-        "score": 307,
-        "comments": 248
-      },
-      {
-        "id": 50750276,
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "hn": "https://news.ycombinator.com/item?id=50750276",
-        "score": 116,
-        "comments": 22
-      },
-      {
-        "id": 50748433,
-        "title": "Laravel for COBOL",
-        "url": "https://github.com/pihedy/laravel-cobol",
-        "hn": "https://news.ycombinator.com/item?id=50748433",
-        "score": 276,
-        "comments": 96
-      },
-      {
-        "id": 50747624,
-        "title": "Introducing MiniMax M4",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "hn": "https://news.ycombinator.com/item?id=50747624",
-        "score": 296,
-        "comments": 96
-      },
-      {
-        "id": 50749139,
-        "title": "Rex is now available to everyone",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-        "hn": "https://news.ycombinator.com/item?id=50749139",
-        "score": 320,
-        "comments": 131
-      },
-      {
-        "id": 50744609,
-        "title": "Cloudflare will be fully post-quantum in 2027",
-        "url": "https://blog.cloudflare.com/project-quantum-leap/",
-        "hn": "https://news.ycombinator.com/item?id=50744609",
-        "score": 639,
-        "comments": 347
-      },
-      {
-        "id": 50736151,
-        "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-        "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-        "hn": "https://news.ycombinator.com/item?id=50736151",
-        "score": 59,
-        "comments": 41
-      },
-      {
-        "id": 50736311,
-        "title": "Launching S3 Wormhole",
-        "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-        "hn": "https://news.ycombinator.com/item?id=50736311",
-        "score": 104,
+        "id": 50768834,
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "hn": "https://news.ycombinator.com/item?id=50768834",
+        "score": 118,
         "comments": 28
+      },
+      {
+        "id": 50762585,
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "hn": "https://news.ycombinator.com/item?id=50762585",
+        "score": 770,
+        "comments": 545
+      },
+      {
+        "id": 50767789,
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "hn": "https://news.ycombinator.com/item?id=50767789",
+        "score": 108,
+        "comments": 44
+      },
+      {
+        "id": 50764475,
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "hn": "https://news.ycombinator.com/item?id=50764475",
+        "score": 306,
+        "comments": 172
+      },
+      {
+        "id": 50767519,
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "hn": "https://news.ycombinator.com/item?id=50767519",
+        "score": 59,
+        "comments": 10
+      },
+      {
+        "id": 50764235,
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com",
+        "hn": "https://news.ycombinator.com/item?id=50764235",
+        "score": 368,
+        "comments": 270
+      },
+      {
+        "id": 50762368,
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "hn": "https://news.ycombinator.com/item?id=50762368",
+        "score": 414,
+        "comments": 153
+      },
+      {
+        "id": 50764364,
+        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "hn": "https://news.ycombinator.com/item?id=50764364",
+        "score": 208,
+        "comments": 65
+      },
+      {
+        "id": 50764602,
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "hn": "https://news.ycombinator.com/item?id=50764602",
+        "score": 173,
+        "comments": 101
+      },
+      {
+        "id": 50765700,
+        "title": "Measuring model capabilities for pacing the frontier",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "hn": "https://news.ycombinator.com/item?id=50765700",
+        "score": 140,
+        "comments": 68
       }
     ],
     "hf_models": [
       {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "task": "image-text-to-text",
+        "downloads": 33535,
+        "likes": 4309
+      },
+      {
         "id": "Amazon-FMR/Ergo",
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "task": "text-generation",
-        "downloads": 10312,
-        "likes": 1972
+        "downloads": 17772,
+        "likes": 2243
       },
       {
         "id": "baidu/Unlimited-SVG",
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "task": "image-text-to-text",
-        "downloads": 20060,
-        "likes": 1557
+        "downloads": 23118,
+        "likes": 1814
+      },
+      {
+        "id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 3578373,
+        "likes": 1440
       },
       {
         "id": "thinkingmachines/Inkling-2-Mini",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "task": "image-text-to-text",
-        "downloads": 300528,
-        "likes": 4008
+        "downloads": 326255,
+        "likes": 3970
       },
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "task": "text-generation",
-        "downloads": 962541,
-        "likes": 1156
+        "downloads": 1053547,
+        "likes": 1242
       },
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0",
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
         "task": "image-to-image",
-        "downloads": 7870,
-        "likes": 639
-      },
-      {
-        "id": "Lightricks/LTX-2.5",
-        "url": "https://huggingface.co/Lightricks/LTX-2.5",
-        "task": "image-to-video",
-        "downloads": 3030400,
-        "likes": 13915
-      },
-      {
-        "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "task": "text-generation",
-        "downloads": 261617,
-        "likes": 500
+        "downloads": 8980,
+        "likes": 722
       },
       {
         "id": "ibm-granite/granite-docling-v2-2b",
         "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
         "task": "image-text-to-text",
-        "downloads": 6054,
-        "likes": 403
+        "downloads": 9540,
+        "likes": 507
       },
       {
         "id": "google/cellgemma-e4b",
         "url": "https://huggingface.co/google/cellgemma-e4b",
         "task": "text-generation",
-        "downloads": 6108,
-        "likes": 408
+        "downloads": 11348,
+        "likes": 517
       },
       {
-        "id": "SulphurAI/Sulphur-3",
-        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+        "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
         "task": "",
-        "downloads": 1189108,
-        "likes": 1386
+        "downloads": 0,
+        "likes": 376
       }
     ],
     "weibo": [
       {
-        "word": "后会友期 变质",
-        "num": 83113,
+        "word": "沈海高速一隧道发生事故致22死",
+        "num": 5222255,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB%23"
+      },
+      {
+        "word": "4岁男孩被姐姐踢中腹部意外发现肿瘤",
+        "num": 1281857,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23"
+      },
+      {
+        "word": "探访海南热带雨林国家公园",
+        "num": 1028145,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23"
+      },
+      {
+        "word": "唐嫣新剧一个月房贷还八万",
+        "num": 704194,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E5%8F%98%E8%B4%A8%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23"
       },
       {
-        "word": "顾居居晒青稚白小纯夏决数据",
-        "num": 67573,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE%23"
+        "word": "华人厨师遭美未成年围殴身亡",
+        "num": 439860,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23"
       },
       {
-        "word": "法润青春宪在启程",
-        "num": 60856,
+        "word": "歼35A当着全场记者的镜头隐身消失",
+        "num": 422576,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%B6%A6%E9%9D%92%E6%98%A5%E5%AE%AA%E5%9C%A8%E5%90%AF%E7%A8%8B%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BC35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1%23"
       },
       {
-        "word": "红楼梦的小戏骨们就这样暴力长开",
-        "num": 57400,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23"
+        "word": "马思纯戴浴帽吃火锅",
+        "num": 269079,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%88%B4%E6%B5%B4%E5%B8%BD%E5%90%83%E7%81%AB%E9%94%85%23"
       },
       {
-        "word": "爱情公寓AI短片作者向娄艺潇道歉",
-        "num": 52577,
+        "word": "小林制药毒保健品已致数百人死亡",
+        "num": 264037,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23"
       },
       {
-        "word": "中戏演员说600一天没法接",
-        "num": 52193,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5%23"
+        "word": "特斯拉FSD多版本实测体验",
+        "num": 255146,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%A4%9A%E7%89%88%E6%9C%AC%E5%AE%9E%E6%B5%8B%E4%BD%93%E9%AA%8C%23"
       },
       {
-        "word": "Viper与BLG的约定",
-        "num": 51447,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23Viper%E4%B8%8EBLG%E7%9A%84%E7%BA%A6%E5%AE%9A%23"
-      },
-      {
-        "word": "奶茶大战又要来了吗",
-        "num": 45518,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97%23"
-      },
-      {
-        "word": "GTA6被曝涉台错误标识后仍未修改",
-        "num": 45290,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23GTA6%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86%E5%90%8E%E4%BB%8D%E6%9C%AA%E4%BF%AE%E6%94%B9%23"
-      },
-      {
-        "word": "张展硕回应破世界纪录",
-        "num": 41369,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%B1%95%E7%A1%95%E5%9B%9E%E5%BA%94%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%23"
+        "word": "特斯拉FSD入华 智驾对比升温",
+        "num": 254688,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%85%A5%E5%8D%8E%20%E6%99%BA%E9%A9%BE%E5%AF%B9%E6%AF%94%E5%8D%87%E6%B8%A9%23"
       }
     ],
     "onthisday": [
       {
         "year": 2024,
-        "text": "韩国国会投票以190票同意、无人反对通过取消戒严令。",
-        "title": "韩国国会",
-        "url": "https://zh.wikipedia.org/wiki/%E9%9F%A9%E5%9B%BD%E5%9B%BD%E4%BC%9A"
+        "text": "叙利亚救国政府成功占领哈马市。",
+        "title": "2024年敘利亞反對派攻勢",
+        "url": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%95%98%E5%88%A9%E4%BA%9E%E5%8F%8D%E5%B0%8D%E6%B4%BE%E6%94%BB%E5%8B%A2"
       },
       {
         "year": 2024,
-        "text": "著有《窗外》、《还珠格格》等作品的台湾爱情小说作家琼瑶于家中自杀，终年86岁。",
-        "title": "窗外",
-        "url": "https://zh.wikipedia.org/wiki/%E7%AA%97%E5%A4%96"
+        "text": "法国总理米歇尔·巴尼耶在不信任动议被通过后辞职，成为第五共和国在任时间最短的总理。",
+        "title": "米歇爾·巴尼耶",
+        "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%AD%87%E7%88%BE%C2%B7%E5%B7%B4%E5%B0%BC%E8%80%B6"
       },
       {
-        "year": 2021,
-        "text": "印度尼西亚爪哇岛东南部的塞梅鲁火山猛烈喷发，造成至少34人死亡和160多人受伤。",
-        "title": "印度尼西亚",
-        "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A"
+        "year": 2022,
+        "text": "美国劳伦斯利弗莫尔国家实验室国家点火设施的科学家首次实现可控核聚变的能量净正输出。",
+        "title": "國家點火設施",
+        "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E9%BB%9E%E7%81%AB%E8%A8%AD%E6%96%BD"
       },
       {
         "year": 2017,
-        "text": "意大利共和国在成立70年后，正式将《意大利人之歌》制定为国歌。",
-        "title": "意大利",
-        "url": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9"
+        "text": "俄罗斯因在2014年索契冬运会涉嫌使用兴奋剂被国际奥委会取消参与2018年平昌冬运会。",
+        "title": "2014年冬季奥林匹克运动会",
+        "url": "https://zh.wikipedia.org/wiki/2014%E5%B9%B4%E5%86%AC%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
       },
       {
-        "year": 2006,
-        "text": "六名黑人青少年在美国路易斯安那州耶拿袭击了一名白人学生；随后的法庭案件成为美国种族不公的先锋。",
-        "title": "耶拿六人",
-        "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E6%8B%BF%E5%85%AD%E4%BA%BA"
+        "year": 2013,
+        "text": "武装分子袭击位于也门沙那的国防部大楼，造成至少56人死亡、200人受伤。",
+        "title": "2013年沙那恐怖攻擊事件",
+        "url": "https://zh.wikipedia.org/wiki/2013%E5%B9%B4%E6%B2%99%E9%82%A3%E6%81%90%E6%80%96%E6%94%BB%E6%93%8A%E4%BA%8B%E4%BB%B6"
       },
       {
-        "year": 2005,
-        "text": "香港有数以万计市民上街游行争取香港政府特首及立法会普选。",
-        "title": "香港",
-        "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF"
+        "year": 2010,
+        "text": "以色列卡梅尔山森林大火的火势得到基本控制，这场自12月2日开始发生的大火导致了至少42人死亡。",
+        "title": "迦密山",
+        "url": "https://zh.wikipedia.org/wiki/%E8%BF%A6%E5%AF%86%E5%B1%B1"
       }
     ]
   }
