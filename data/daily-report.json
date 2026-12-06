@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sections": {
     "trending": [
       {
         "name": "wrong-nebula/forma",
         "url": "https://github.com/wrong-nebula/forma",
         "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "stars": 7802,
+        "stars": 9795,
         "language": "Rust"
       },
       {
         "name": "mxhm11cr/WSM",
         "url": "https://github.com/mxhm11cr/WSM",
         "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "stars": 3217,
+        "stars": 3743,
         "language": "C++"
+      },
+      {
+        "name": "gamingwithhomie/larp",
+        "url": "https://github.com/gamingwithhomie/larp",
+        "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 2074,
+        "language": "HLSL"
+      },
+      {
+        "name": "openai/mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "desc": "MCP Filesystem Tools",
+        "stars": 1672,
+        "language": "Rust"
       },
       {
         "name": "luka0x12/Lyra",
         "url": "https://github.com/luka0x12/Lyra",
         "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
-        "stars": 1421,
+        "stars": 1642,
         "language": "Python"
       },
       {
         "name": "paipiange/uncensored-nsfw-ai-zh",
         "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
         "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-        "stars": 1218,
+        "stars": 1260,
         "language": "HTML"
-      },
-      {
-        "name": "Wangdev0/ebti",
-        "url": "https://github.com/Wangdev0/ebti",
-        "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-        "stars": 1161,
-        "language": "TypeScript"
       },
       {
         "name": "EchoStretch/kstuff-ng",
         "url": "https://github.com/EchoStretch/kstuff-ng",
         "desc": "",
-        "stars": 1109,
+        "stars": 1169,
         "language": "C"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "stars": 1162,
+        "language": "TypeScript"
       },
       {
         "name": "Futureppo/fuck_baidunetdisk",
         "url": "https://github.com/Futureppo/fuck_baidunetdisk",
         "desc": "去你妈的限速，百度网盘不限速下载！",
-        "stars": 955,
+        "stars": 1140,
         "language": "Go"
       },
       {
-        "name": "wespreadjam/openaeo",
-        "url": "https://github.com/wespreadjam/openaeo",
-        "desc": "",
-        "stars": 912,
+        "name": "seeARMS/keystone",
+        "url": "https://github.com/seeARMS/keystone",
+        "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "stars": 1088,
         "language": "Python"
-      },
-      {
-        "name": "MiniMax-AI/MiniMax-M4",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "desc": "",
-        "stars": 901,
-        "language": ""
-      },
-      {
-        "name": "antfu/img-auto-parallax",
-        "url": "https://github.com/antfu/img-auto-parallax",
-        "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-        "stars": 895,
-        "language": "TypeScript"
       }
     ],
     "hn": [
       {
-        "id": 50768834,
-        "title": "My OpenAI Dot made a discovery without me asking",
-        "url": "https://echo.ls/dots-cwc/",
-        "hn": "https://news.ycombinator.com/item?id=50768834",
-        "score": 118,
-        "comments": 28
+        "id": 50775641,
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "hn": "https://news.ycombinator.com/item?id=50775641",
+        "score": 869,
+        "comments": 641
       },
       {
-        "id": 50762585,
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "url": "https://an.dywa.ng/ecc.html",
-        "hn": "https://news.ycombinator.com/item?id=50762585",
-        "score": 770,
-        "comments": 545
+        "id": 50779419,
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "hn": "https://news.ycombinator.com/item?id=50779419",
+        "score": 49,
+        "comments": 6
       },
       {
-        "id": 50767789,
-        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-        "hn": "https://news.ycombinator.com/item?id=50767789",
-        "score": 108,
-        "comments": 44
+        "id": 50778049,
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "url": "https://www.openbridge.no",
+        "hn": "https://news.ycombinator.com/item?id=50778049",
+        "score": 168,
+        "comments": 31
       },
       {
-        "id": 50764475,
-        "title": "Claude still falls for old jailbreak exploits",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "hn": "https://news.ycombinator.com/item?id=50764475",
-        "score": 306,
-        "comments": 172
+        "id": 50772169,
+        "title": "Your Attention Costs $100k",
+        "url": "https://tornikeo.com/your-attention-costs-100k/",
+        "hn": "https://news.ycombinator.com/item?id=50772169",
+        "score": 1001,
+        "comments": 433
       },
       {
-        "id": 50767519,
-        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-        "hn": "https://news.ycombinator.com/item?id=50767519",
-        "score": 59,
-        "comments": 10
+        "id": 50776787,
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "url": "https://dreamstation.systems/personal/dkimdebian.html",
+        "hn": "https://news.ycombinator.com/item?id=50776787",
+        "score": 169,
+        "comments": 27
       },
       {
-        "id": 50764235,
-        "title": "Into which trinitarian heresy hath ye fallen?",
-        "url": "https://blesswrong.com",
-        "hn": "https://news.ycombinator.com/item?id=50764235",
-        "score": 368,
-        "comments": 270
+        "id": 50772977,
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "hn": "https://news.ycombinator.com/item?id=50772977",
+        "score": 536,
+        "comments": 271
       },
       {
-        "id": 50762368,
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "url": "https://cleanyour.tv",
-        "hn": "https://news.ycombinator.com/item?id=50762368",
-        "score": 414,
-        "comments": 153
+        "id": 50774578,
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "hn": "https://news.ycombinator.com/item?id=50774578",
+        "score": 317,
+        "comments": 115
       },
       {
-        "id": 50764364,
-        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-        "hn": "https://news.ycombinator.com/item?id=50764364",
-        "score": 208,
+        "id": 50777765,
+        "title": "Cryptography rumors are getting more specific",
+        "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+        "hn": "https://news.ycombinator.com/item?id=50777765",
+        "score": 110,
         "comments": 65
       },
       {
-        "id": 50764602,
-        "title": "Our next chapter: Thunderbird Technologies Corporation",
-        "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-        "hn": "https://news.ycombinator.com/item?id=50764602",
-        "score": 173,
-        "comments": 101
+        "id": 50778105,
+        "title": "RSS Still Works",
+        "url": "https://toolbox.rss.here.now/",
+        "hn": "https://news.ycombinator.com/item?id=50778105",
+        "score": 220,
+        "comments": 82
       },
       {
-        "id": 50765700,
-        "title": "Measuring model capabilities for pacing the frontier",
-        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-        "hn": "https://news.ycombinator.com/item?id=50765700",
-        "score": 140,
-        "comments": 68
+        "id": 50777899,
+        "title": "I'm Archiving the GTK Bindings",
+        "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+        "hn": "https://news.ycombinator.com/item?id=50777899",
+        "score": 57,
+        "comments": 33
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 33535,
-        "likes": 4309
+        "downloads": 63617,
+        "likes": 5211
       },
       {
         "id": "Amazon-FMR/Ergo",
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "task": "text-generation",
-        "downloads": 17772,
-        "likes": 2243
-      },
-      {
-        "id": "baidu/Unlimited-SVG",
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "task": "image-text-to-text",
-        "downloads": 23118,
-        "likes": 1814
+        "downloads": 20274,
+        "likes": 2373
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 3578373,
-        "likes": 1440
+        "downloads": 7423061,
+        "likes": 1827
+      },
+      {
+        "id": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "task": "image-text-to-text",
+        "downloads": 24016,
+        "likes": 1942
       },
       {
         "id": "thinkingmachines/Inkling-2-Mini",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "task": "image-text-to-text",
-        "downloads": 326255,
-        "likes": 3970
+        "downloads": 335645,
+        "likes": 4006
       },
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "task": "text-generation",
-        "downloads": 1053547,
-        "likes": 1242
-      },
-      {
-        "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-        "task": "image-to-image",
-        "downloads": 8980,
-        "likes": 722
+        "downloads": 1100607,
+        "likes": 1302
       },
       {
         "id": "ibm-granite/granite-docling-v2-2b",
         "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
         "task": "image-text-to-text",
-        "downloads": 9540,
-        "likes": 507
+        "downloads": 10472,
+        "likes": 560
+      },
+      {
+        "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "task": "image-to-image",
+        "downloads": 9381,
+        "likes": 791
       },
       {
         "id": "google/cellgemma-e4b",
         "url": "https://huggingface.co/google/cellgemma-e4b",
         "task": "text-generation",
-        "downloads": 11348,
-        "likes": 517
+        "downloads": 12619,
+        "likes": 590
       },
       {
-        "id": "poseljacob/Inkling-2-Mini-tweet-v5",
-        "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
-        "task": "",
-        "downloads": 0,
-        "likes": 376
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 472538,
+        "likes": 718
       }
     ],
     "weibo": [
       {
-        "word": "沈海高速一隧道发生事故致22死",
-        "num": 5222255,
+        "word": "Anthropic和OpenAI罕见联合声明",
+        "num": 1059447,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB%23"
+        "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23"
       },
       {
-        "word": "4岁男孩被姐姐踢中腹部意外发现肿瘤",
-        "num": 1281857,
+        "word": "近期多位成功学大师集体坍塌",
+        "num": 785808,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%91%E6%9C%9F%E5%A4%9A%E4%BD%8D%E6%88%90%E5%8A%9F%E5%AD%A6%E5%A4%A7%E5%B8%88%E9%9B%86%E4%BD%93%E5%9D%8D%E5%A1%8C%23"
+      },
+      {
+        "word": "天问二号首次成功开展小行星采样",
+        "num": 624141,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7%23"
       },
       {
-        "word": "探访海南热带雨林国家公园",
-        "num": 1028145,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23"
-      },
-      {
-        "word": "唐嫣新剧一个月房贷还八万",
-        "num": 704194,
+        "word": "张凌赫点头回应田曦薇公主礼",
+        "num": 601971,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%82%B9%E5%A4%B4%E5%9B%9E%E5%BA%94%E7%94%B0%E6%9B%A6%E8%96%87%E5%85%AC%E4%B8%BB%E7%A4%BC%23"
       },
       {
-        "word": "华人厨师遭美未成年围殴身亡",
-        "num": 439860,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23"
-      },
-      {
-        "word": "歼35A当着全场记者的镜头隐身消失",
-        "num": 422576,
+        "word": "跟妈妈同住一个月听见衰老",
+        "num": 600685,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BC35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81%23"
       },
       {
-        "word": "马思纯戴浴帽吃火锅",
-        "num": 269079,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%88%B4%E6%B5%B4%E5%B8%BD%E5%90%83%E7%81%AB%E9%94%85%23"
-      },
-      {
-        "word": "小林制药毒保健品已致数百人死亡",
-        "num": 264037,
+        "word": "沈腾站起来帮成毅解围",
+        "num": 567341,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4%23"
       },
       {
-        "word": "特斯拉FSD多版本实测体验",
-        "num": 255146,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%A4%9A%E7%89%88%E6%9C%AC%E5%AE%9E%E6%B5%8B%E4%BD%93%E9%AA%8C%23"
+        "word": "又有3550枚BTC被激活",
+        "num": 563386,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23"
       },
       {
-        "word": "特斯拉FSD入华 智驾对比升温",
-        "num": 254688,
+        "word": "南天门计划一战机原地垂直起飞",
+        "num": 558104,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E4%B8%80%E6%88%98%E6%9C%BA%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E%23"
+      },
+      {
+        "word": "家里恶臭瘦十几斤竟因楼上私改管道",
+        "num": 553790,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%AE%B6%E9%87%8C%E6%81%B6%E8%87%AD%E7%98%A6%E5%8D%81%E5%87%A0%E6%96%A4%E7%AB%9F%E5%9B%A0%E6%A5%BC%E4%B8%8A%E7%A7%81%E6%94%B9%E7%AE%A1%E9%81%93%23"
+      },
+      {
+        "word": "吴宜泽6比4张安达",
+        "num": 550485,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%85%A5%E5%8D%8E%20%E6%99%BA%E9%A9%BE%E5%AF%B9%E6%AF%94%E5%8D%87%E6%B8%A9%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD6%E6%AF%944%E5%BC%A0%E5%AE%89%E8%BE%BE%23"
       }
     ],
     "onthisday": [
       {
         "year": 2024,
-        "text": "叙利亚救国政府成功占领哈马市。",
+        "text": "叙利亚救国政府成功占领荷姆斯市。",
         "title": "2024年敘利亞反對派攻勢",
         "url": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%95%98%E5%88%A9%E4%BA%9E%E5%8F%8D%E5%B0%8D%E6%B4%BE%E6%94%BB%E5%8B%A2"
       },
       {
-        "year": 2024,
-        "text": "法国总理米歇尔·巴尼耶在不信任动议被通过后辞职，成为第五共和国在任时间最短的总理。",
-        "title": "米歇爾·巴尼耶",
-        "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%AD%87%E7%88%BE%C2%B7%E5%B7%B4%E5%B0%BC%E8%80%B6"
-      },
-      {
-        "year": 2022,
-        "text": "美国劳伦斯利弗莫尔国家实验室国家点火设施的科学家首次实现可控核聚变的能量净正输出。",
-        "title": "國家點火設施",
-        "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E9%BB%9E%E7%81%AB%E8%A8%AD%E6%96%BD"
+        "year": 2021,
+        "text": "缅甸内比都法院裁定前国务资政昂山素季因涉嫌煽动叛乱等罪名判处4年有期徒刑，后减刑至2年。",
+        "title": "缅甸",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BC%85%E7%94%B8"
       },
       {
         "year": 2017,
-        "text": "俄罗斯因在2014年索契冬运会涉嫌使用兴奋剂被国际奥委会取消参与2018年平昌冬运会。",
-        "title": "2014年冬季奥林匹克运动会",
-        "url": "https://zh.wikipedia.org/wiki/2014%E5%B9%B4%E5%86%AC%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
+        "text": "美国总统唐纳德·特朗普宣布承认耶路撒冷为以色列首都。",
+        "title": "美国总统",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
+      },
+      {
+        "year": 2015,
+        "text": "内蒙古额济纳旗与甘肃金塔县的边界纠纷导致额济纳旗一检查站遇袭。",
+        "title": "额济纳旗",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A2%9D%E6%B5%8E%E7%BA%B3%E6%97%97"
       },
       {
         "year": 2013,
-        "text": "武装分子袭击位于也门沙那的国防部大楼，造成至少56人死亡、200人受伤。",
-        "title": "2013年沙那恐怖攻擊事件",
-        "url": "https://zh.wikipedia.org/wiki/2013%E5%B9%B4%E6%B2%99%E9%82%A3%E6%81%90%E6%80%96%E6%94%BB%E6%93%8A%E4%BA%8B%E4%BB%B6"
+        "text": "日本政府通过了《特定秘密保护法》。",
+        "title": "2013年",
+        "url": "https://zh.wikipedia.org/wiki/2013%E5%B9%B4"
       },
       {
-        "year": 2010,
-        "text": "以色列卡梅尔山森林大火的火势得到基本控制，这场自12月2日开始发生的大火导致了至少42人死亡。",
-        "title": "迦密山",
-        "url": "https://zh.wikipedia.org/wiki/%E8%BF%A6%E5%AF%86%E5%B1%B1"
+        "year": 2006,
+        "text": "美国国家航空航天局发布了探勘者号所拍摄的，表明火星表面可能有液态水的照片。",
+        "title": "美国国家航空航天局",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
       }
     ]
   }
