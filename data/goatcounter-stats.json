@@ -1,6 +1,6 @@
 {
   "note": "数据看板「访问统计」，由 GitHub Actions 每日从 GoatCounter API 同步；勿手改。",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "site": "zengzoxiong.goatcounter.com",
   "total_visitors": 82,
   "days": [
@@ -258,6 +258,10 @@
     },
     {
       "date": "2026-12-08",
+      "visitors": 0
+    },
+    {
+      "date": "2026-12-09",
       "visitors": 0
     }
   ]
