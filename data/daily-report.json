@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sections": {
     "trending": [
       {
-        "name": "wrong-nebula/forma",
-        "url": "https://github.com/wrong-nebula/forma",
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
         "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "stars": 11279,
+        "stars": 13093,
         "language": "Rust"
       },
       {
         "name": "larpcity/larp",
         "url": "https://github.com/larpcity/larp",
         "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-        "stars": 5912,
+        "stars": 9904,
         "language": "HLSL"
       },
       {
         "name": "mxhm11cr/WSM",
         "url": "https://github.com/mxhm11cr/WSM",
         "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "stars": 4474,
+        "stars": 5230,
         "language": "C++"
       },
       {
-        "name": "openai/mcpfs",
-        "url": "https://github.com/openai/mcpfs",
-        "desc": "MCP Filesystem Tools",
-        "stars": 2568,
-        "language": "Rust"
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "desc": "Game-Anything: Play Games. Learn Anything",
+        "stars": 2833,
+        "language": "JavaScript"
+      },
+      {
+        "name": "MiniMax-AI/MFlashKV",
+        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "desc": "",
+        "stars": 1900,
+        "language": "C++"
       },
       {
         "name": "luka0x12/Lyra",
         "url": "https://github.com/luka0x12/Lyra",
         "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
-        "stars": 1720,
+        "stars": 1833,
         "language": "Python"
       },
       {
-        "name": "okimesem1983/blender-ai-mcp-addon",
-        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-        "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI a",
-        "stars": 1576,
-        "language": ""
+        "name": "xikhar/pixelcore",
+        "url": "https://github.com/xikhar/pixelcore",
+        "desc": "An Agent Skill for making pixel art games and animations",
+        "stars": 1613,
+        "language": "JavaScript"
       },
       {
-        "name": "paipiange/uncensored-nsfw-ai-zh",
-        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-        "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-        "stars": 1292,
-        "language": "HTML"
-      },
-      {
-        "name": "seeARMS/keystone",
-        "url": "https://github.com/seeARMS/keystone",
-        "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-        "stars": 1203,
-        "language": "Python"
+        "name": "google-deepmind/formal-papers",
+        "url": "https://github.com/google-deepmind/formal-papers",
+        "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+        "stars": 1316,
+        "language": "Lean"
       },
       {
         "name": "MiniMax-AI/MiniMax-M4",
         "url": "https://github.com/MiniMax-AI/MiniMax-M4",
         "desc": "",
-        "stars": 1105,
+        "stars": 1201,
         "language": ""
       },
       {
         "name": "RX-003/g1-multiline-research",
         "url": "https://github.com/RX-003/g1-multiline-research",
         "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-        "stars": 965,
+        "stars": 1117,
         "language": "Python"
       }
     ],
     "hn": [
       {
-        "id": 50784883,
-        "title": "Making open-source models reliable research assistants for mathematicians",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-        "hn": "https://news.ycombinator.com/item?id=50784883",
-        "score": 766,
-        "comments": 287
+        "id": 50803268,
+        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "hn": "https://news.ycombinator.com/item?id=50803268",
+        "score": 184,
+        "comments": 88
       },
       {
-        "id": 50788025,
-        "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-        "url": "https://github.com/matu6968/open-mt7601u-fw",
-        "hn": "https://news.ycombinator.com/item?id=50788025",
-        "score": 83,
-        "comments": 18
+        "id": 50800677,
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "hn": "https://news.ycombinator.com/item?id=50800677",
+        "score": 530,
+        "comments": 121
       },
       {
-        "id": 50785014,
-        "title": "Cracking the cryptogram in a Zürich law firm's window",
-        "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-        "hn": "https://news.ycombinator.com/item?id=50785014",
-        "score": 418,
-        "comments": 68
+        "id": 50798828,
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "hn": "https://news.ycombinator.com/item?id=50798828",
+        "score": 848,
+        "comments": 90
       },
       {
-        "id": 50788058,
-        "title": "Show HN: German Enigma Machine Walkthrough",
-        "url": "https://raemond.com/enigma/",
-        "hn": "https://news.ycombinator.com/item?id=50788058",
-        "score": 71,
-        "comments": 7
+        "id": 50803168,
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "url": "https://mrbruh.com/zoom/",
+        "hn": "https://news.ycombinator.com/item?id=50803168",
+        "score": 127,
+        "comments": 13
       },
       {
-        "id": 50716851,
-        "title": "I randomly started caring about coconut water",
-        "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-        "hn": "https://news.ycombinator.com/item?id=50716851",
-        "score": 306,
-        "comments": 202
+        "id": 50803387,
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
+        "hn": "https://news.ycombinator.com/item?id=50803387",
+        "score": 73,
+        "comments": 10
       },
       {
-        "id": 50787397,
-        "title": "NSA weighing restrictions on AI-powered cryptography work",
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "hn": "https://news.ycombinator.com/item?id=50787397",
-        "score": 89,
-        "comments": 76
+        "id": 50797973,
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "hn": "https://news.ycombinator.com/item?id=50797973",
+        "score": 536,
+        "comments": 475
       },
       {
-        "id": 50783703,
-        "title": "LLM UI smells and how to avoid them",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "hn": "https://news.ycombinator.com/item?id=50783703",
-        "score": 715,
-        "comments": 280
+        "id": 50800830,
+        "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+        "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "hn": "https://news.ycombinator.com/item?id=50800830",
+        "score": 226,
+        "comments": 66
       },
       {
-        "id": 50785772,
-        "title": "How fast can you break an elliptic curve?",
-        "url": "https://ecdlp.live/",
-        "hn": "https://news.ycombinator.com/item?id=50785772",
-        "score": 220,
-        "comments": 64
+        "id": 50767286,
+        "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+        "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+        "hn": "https://news.ycombinator.com/item?id=50767286",
+        "score": 39,
+        "comments": 35
       },
       {
-        "id": 50787332,
-        "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-        "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-        "hn": "https://news.ycombinator.com/item?id=50787332",
-        "score": 426,
-        "comments": 250
+        "id": 50797510,
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "hn": "https://news.ycombinator.com/item?id=50797510",
+        "score": 514,
+        "comments": 289
       },
       {
-        "id": 50736518,
-        "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-        "url": "https://arxiv.org/abs/2612.00568",
-        "hn": "https://news.ycombinator.com/item?id=50736518",
-        "score": 55,
-        "comments": 4
+        "id": 50799662,
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "hn": "https://news.ycombinator.com/item?id=50799662",
+        "score": 328,
+        "comments": 100
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 102783,
-        "likes": 5852
-      },
-      {
-        "id": "Amazon-FMR/Ergo",
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "task": "text-generation",
-        "downloads": 22534,
-        "likes": 2490
+        "downloads": 133411,
+        "likes": 6586
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 11246009,
-        "likes": 2127
+        "downloads": 14430809,
+        "likes": 2525
+      },
+      {
+        "id": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "task": "text-generation",
+        "downloads": 27306,
+        "likes": 2683
       },
       {
         "id": "baidu/Unlimited-SVG",
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "task": "image-text-to-text",
-        "downloads": 25432,
-        "likes": 2491
-      },
-      {
-        "id": "thinkingmachines/Inkling-2-Mini",
-        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "task": "image-text-to-text",
-        "downloads": 350195,
-        "likes": 4026
+        "downloads": 28491,
+        "likes": 2750
       },
       {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "task": "image-text-to-text",
-        "downloads": 1876298,
-        "likes": 1086
+        "downloads": 3389710,
+        "likes": 1486
+      },
+      {
+        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 491350,
+        "likes": 892
       },
       {
         "id": "google/cellgemma-e4b",
         "url": "https://huggingface.co/google/cellgemma-e4b",
         "task": "text-generation",
-        "downloads": 14517,
-        "likes": 632
+        "downloads": 16530,
+        "likes": 720
       },
       {
-        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "task": "text-generation",
-        "downloads": 0,
-        "likes": 538
-      },
-      {
-        "id": "Qwen/Qwen4-35B-A3B-FP8",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "task": "image-text-to-text",
-        "downloads": 62978,
-        "likes": 549
+        "downloads": 368402,
+        "likes": 4612
       },
       {
-        "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "id": "openbmb/MiniCPM5-15B-A2.5B",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
         "task": "text-generation",
-        "downloads": 1163594,
-        "likes": 1327
+        "downloads": 16940,
+        "likes": 994
+      },
+      {
+        "id": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "task": "automatic-speech-recognition",
+        "downloads": 10,
+        "likes": 286
       }
     ],
     "weibo": [
       {
-        "word": "曝后会友期第二季选人",
-        "num": 1594350,
+        "word": "在美华人与黑人矛盾激化",
+        "num": 1701705,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%AC%AC%E4%BA%8C%E5%AD%A3%E9%80%89%E4%BA%BA%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BE%8E%E5%8D%8E%E4%BA%BA%E4%B8%8E%E9%BB%91%E4%BA%BA%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96%23"
       },
       {
-        "word": "12岁男孩踩死华人厨师最多只关18个月",
-        "num": 939409,
+        "word": "哥哥聊天只打字妹妹报警确认其遇害",
+        "num": 1194678,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%2312%E5%B2%81%E7%94%B7%E5%AD%A9%E8%B8%A9%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%9C%80%E5%A4%9A%E5%8F%AA%E5%85%B318%E4%B8%AA%E6%9C%88%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%93%A5%E5%93%A5%E8%81%8A%E5%A4%A9%E5%8F%AA%E6%89%93%E5%AD%97%E5%A6%B9%E5%A6%B9%E6%8A%A5%E8%AD%A6%E7%A1%AE%E8%AE%A4%E5%85%B6%E9%81%87%E5%AE%B3%23"
       },
       {
-        "word": "探访海南热带雨林国家公园",
-        "num": 693114,
+        "word": "前门照相馆",
+        "num": 844805,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%89%8D%E9%97%A8%E7%85%A7%E7%9B%B8%E9%A6%86%23"
       },
       {
-        "word": "逐玉年度剧王争议",
-        "num": 592381,
+        "word": "现在吊水扎针都发展到这个程度了",
+        "num": 794376,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B%E4%BA%89%E8%AE%AE%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%90%8A%E6%B0%B4%E6%89%8E%E9%92%88%E9%83%BD%E5%8F%91%E5%B1%95%E5%88%B0%E8%BF%99%E4%B8%AA%E7%A8%8B%E5%BA%A6%E4%BA%86%23"
       },
       {
-        "word": "大雪",
-        "num": 566836,
-        "label": "沸",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%9B%AA%23"
-      },
-      {
-        "word": "现在就出发",
-        "num": 545710,
+        "word": "纽约地铁又一名亚裔遇袭",
+        "num": 627368,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23"
       },
       {
-        "word": "中小幼学生上下学都要有警察在场",
-        "num": 506391,
+        "word": "谷爱凌ins转发了自己的时尚帖",
+        "num": 449907,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E7%88%B1%E5%87%8Cins%E8%BD%AC%E5%8F%91%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E6%97%B6%E5%B0%9A%E5%B8%96%23"
+      },
+      {
+        "word": "特朗普称凶手简直是禽兽",
+        "num": 385639,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%B0%8F%E5%B9%BC%E5%AD%A6%E7%94%9F%E4%B8%8A%E4%B8%8B%E5%AD%A6%E9%83%BD%E8%A6%81%E6%9C%89%E8%AD%A6%E5%AF%9F%E5%9C%A8%E5%9C%BA%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%87%B6%E6%89%8B%E7%AE%80%E7%9B%B4%E6%98%AF%E7%A6%BD%E5%85%BD%23"
       },
       {
-        "word": "孙颖莎把张本美和打到快哭了",
-        "num": 450855,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8A%8A%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%89%93%E5%88%B0%E5%BF%AB%E5%93%AD%E4%BA%86%23"
-      },
-      {
-        "word": "北京积雪厚到盖住实拍相机",
-        "num": 436543,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E4%BA%AC%E7%A7%AF%E9%9B%AA%E5%8E%9A%E5%88%B0%E7%9B%96%E4%BD%8F%E5%AE%9E%E6%8B%8D%E7%9B%B8%E6%9C%BA%23"
-      },
-      {
-        "word": "字节腾讯等算力饥渴",
-        "num": 402969,
+        "word": "王楚然逗黄景瑜",
+        "num": 367087,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82%E8%85%BE%E8%AE%AF%E7%AD%89%E7%AE%97%E5%8A%9B%E9%A5%A5%E6%B8%B4%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%80%97%E9%BB%84%E6%99%AF%E7%91%9C%23"
+      },
+      {
+        "word": "影视寒冬已经寒到电视剧里了",
+        "num": 349562,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E8%A7%86%E5%AF%92%E5%86%AC%E5%B7%B2%E7%BB%8F%E5%AF%92%E5%88%B0%E7%94%B5%E8%A7%86%E5%89%A7%E9%87%8C%E4%BA%86%23"
+      },
+      {
+        "word": "网友吐槽智驾收费一辆车卖两遍",
+        "num": 342008,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%90%90%E6%A7%BD%E6%99%BA%E9%A9%BE%E6%94%B6%E8%B4%B9%E4%B8%80%E8%BE%86%E8%BD%A6%E5%8D%96%E4%B8%A4%E9%81%8D%23"
       }
     ],
     "onthisday": [
       {
         "year": 2024,
-        "text": "叙利亚反对派武装势力攻陷大马士革，叙利亚阿拉伯共和国政府倒台。",
+        "text": "经过五年重建，在2019年大火中被烧毁的巴黎圣母院重新开放。",
+        "title": "巴黎圣母院大火",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB"
+      },
+      {
+        "year": 2024,
+        "text": "叙利亚反对派攻陷首都大马士革，总统巴沙尔·阿塞德流亡俄罗斯莫斯科，其政权正式垮台。",
         "title": "2024年敘利亞反對派攻勢",
         "url": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%95%98%E5%88%A9%E4%BA%9E%E5%8F%8D%E5%B0%8D%E6%B4%BE%E6%94%BB%E5%8B%A2"
       },
       {
-        "year": 2022,
-        "text": "由极右翼和退伍军人组成的团伙因策划在德国发动政变，冀望恢复德意志帝国未遂而被捕。",
-        "title": "極右派",
-        "url": "https://zh.wikipedia.org/wiki/%E6%A5%B5%E5%8F%B3%E6%B4%BE"
+        "year": 2023,
+        "text": "澳门轻轨的妈阁站开通。",
+        "title": "澳門輕軌",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%96%80%E8%BC%95%E8%BB%8C"
+      },
+      {
+        "year": 2021,
+        "text": "在安格拉·默克尔卸任后，德国联邦议院选举社会民主党领袖奥拉夫·朔尔茨接任新总理。",
+        "title": "安格拉·默克爾",
+        "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%A0%BC%E6%8B%89%C2%B7%E9%BB%98%E5%85%8B%E7%88%BE"
+      },
+      {
+        "year": 2019,
+        "text": "沙特城市乡村事务部宣布，不再强制餐厅设置“家庭”和“男性”两个入口，解除了沙特阿拉伯女性到餐厅就餐只能由“家庭”入口入内的限制。",
+        "title": "沙特阿拉伯",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E7%89%B9%E9%98%BF%E6%8B%89%E4%BC%AF"
       },
       {
         "year": 2015,
-        "text": "日本宇宙航空研究开发机构的太空探测器破晓号在首次尝试失败五年后，进入环绕金星的轨道，研究金星的大气。",
-        "title": "宇宙航空研究開發機構",
-        "url": "https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E8%88%AA%E7%A9%BA%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BC%E6%A9%9F%E6%A7%8B"
-      },
-      {
-        "year": 2007,
-        "text": "韩国河北精神号油轮与驳船碰撞，引起河北精神号漏油事故，成为韩国史上最严重的漏油事件。",
-        "title": "油輪",
-        "url": "https://zh.wikipedia.org/wiki/%E6%B2%B9%E8%BC%AA"
-      },
-      {
-        "year": 2007,
-        "text": "响应当时陈水扁政府去蒋化之转型正义政策，中正纪念堂大中至正之牌匾由中华民国教育部强制拆除。",
-        "title": "陳水扁政府",
-        "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81%E6%94%BF%E5%BA%9C"
-      },
-      {
-        "year": 2002,
-        "text": "伊拉克否认拥有大规模杀伤性武器，总统萨达姆向科威特人民道歉。",
-        "title": "大规模杀伤性武器",
-        "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%9D%80%E4%BC%A4%E6%80%A7%E6%AD%A6%E5%99%A8"
+        "text": "以赫苏斯·托雷亚尔瓦（英语：Jesús Torrealba）为首的民主行动党在2015年委内瑞拉议会选举中，击败执政长达17年的委内瑞拉统一社会主义党。",
+        "title": "2015年委內瑞拉議會選舉",
+        "url": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E5%A7%94%E5%85%A7%E7%91%9E%E6%8B%89%E8%AD%B0%E6%9C%83%E9%81%B8%E8%88%89"
       }
     ]
   }
