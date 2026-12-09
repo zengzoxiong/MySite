@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-09",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -34,8 +34,8 @@
     },
     "Microsoft.PowerShell": {
       "ok": true,
-      "checkedAt": "2026-11-12",
-      "latest": "7.7.0.0"
+      "checkedAt": "2026-12-09",
+      "latest": "7.7.1.0"
     },
     "Microsoft.VisualStudioCode": {
       "ok": true,
@@ -69,8 +69,8 @@
     },
     "Tencent.WeChat.Universal": {
       "ok": true,
-      "checkedAt": "2026-11-28",
-      "latest": "4.2.1.11"
+      "checkedAt": "2026-12-09",
+      "latest": "4.2.1.52"
     },
     "astral-sh.uv": {
       "ok": true,
