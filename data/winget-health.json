@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -54,8 +54,8 @@
     },
     "OpenJS.NodeJS.LTS": {
       "ok": true,
-      "checkedAt": "2026-12-01",
-      "latest": "26.14.0"
+      "checkedAt": "2026-12-10",
+      "latest": "26.15.0"
     },
     "Tencent.QQ.NT": {
       "ok": true,
