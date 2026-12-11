@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": {
     "trending": [
       {
         "name": "larpcity/larp",
         "url": "https://github.com/larpcity/larp",
-        "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-        "stars": 14788,
+        "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "stars": 15805,
         "language": "HLSL"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "desc": "Open an app. You're in iOS.",
+        "stars": 6283,
+        "language": "C++"
       },
       {
         "name": "HKUDS/Game-Anything",
         "url": "https://github.com/HKUDS/Game-Anything",
         "desc": "Game-Anything: Play Games. Learn Anything",
-        "stars": 5335,
+        "stars": 6013,
         "language": "JavaScript"
       },
       {
         "name": "RitOnchain/awesome-claude-trading",
         "url": "https://github.com/RitOnchain/awesome-claude-trading",
         "desc": "Curated list of awesome Claude trading resources.",
-        "stars": 4000,
+        "stars": 4268,
+        "language": "Python"
+      },
+      {
+        "name": "51bodila/quant-trading-math",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 3106,
+        "language": "Python"
+      },
+      {
+        "name": "Covex-Code/covex-neuron",
+        "url": "https://github.com/Covex-Code/covex-neuron",
+        "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+        "stars": 3039,
         "language": "Python"
       },
       {
         "name": "MiniMax-AI/MFlashKV",
         "url": "https://github.com/MiniMax-AI/MFlashKV",
         "desc": "",
-        "stars": 2748,
+        "stars": 2943,
         "language": "C++"
       },
       {
-        "name": "tiann/iDroid",
-        "url": "https://github.com/tiann/iDroid",
-        "desc": "Open an app. You're in iOS.",
-        "stars": 2734,
-        "language": "C++"
-      },
-      {
-        "name": "Covex-Code/covex-neuron",
-        "url": "https://github.com/Covex-Code/covex-neuron",
-        "desc": "",
-        "stars": 2550,
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, p",
+        "stars": 2833,
         "language": "Python"
-      },
-      {
-        "name": "xikhar/pixelcore",
-        "url": "https://github.com/xikhar/pixelcore",
-        "desc": "An Agent Skill for making pixel art games and animations",
-        "stars": 2318,
-        "language": "JavaScript"
       },
       {
         "name": "sai2fast/zword",
         "url": "https://github.com/sai2fast/zword",
         "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-        "stars": 1948,
+        "stars": 2354,
         "language": "Rust"
       },
       {
-        "name": "QwinkleTee/fastsh",
-        "url": "https://github.com/QwinkleTee/fastsh",
-        "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-        "stars": 1756,
-        "language": "Rust"
-      },
-      {
-        "name": "atomsprout/vphone-windows",
-        "url": "https://github.com/atomsprout/vphone-windows",
-        "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-        "stars": 1661,
-        "language": "Swift"
+        "name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Sk",
+        "stars": 2236,
+        "language": "TypeScript"
       }
     ],
     "hn": [
       {
-        "id": 50833569,
-        "title": "Run iOS 27 as an App on Android",
-        "url": "https://github.com/tiann/iDroid",
-        "hn": "https://news.ycombinator.com/item?id=50833569",
-        "score": 191,
-        "comments": 64
+        "id": 50848787,
+        "title": "Is your son an open source AI hacker?",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+        "hn": "https://news.ycombinator.com/item?id=50848787",
+        "score": 414,
+        "comments": 84
       },
       {
-        "id": 50826306,
-        "title": "The internet needs new locks. Don't let NSA pick them",
-        "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-        "hn": "https://news.ycombinator.com/item?id=50826306",
-        "score": 1011,
-        "comments": 401
+        "id": 50836838,
+        "title": "DeepSeek weighs $250B IPO, filing by February",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "hn": "https://news.ycombinator.com/item?id=50836838",
+        "score": 60,
+        "comments": 219
       },
       {
-        "id": 50817238,
-        "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-        "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-        "hn": "https://news.ycombinator.com/item?id=50817238",
-        "score": 38,
-        "comments": 12
+        "id": 50849320,
+        "title": "How to Make Real Pixel Art Games with AI",
+        "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+        "hn": "https://news.ycombinator.com/item?id=50849320",
+        "score": 115,
+        "comments": 54
       },
       {
-        "id": 50807851,
-        "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-        "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-        "hn": "https://news.ycombinator.com/item?id=50807851",
-        "score": 120,
-        "comments": 31
+        "id": 50843712,
+        "title": "GitLab pushes a prompt injection to every instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "hn": "https://news.ycombinator.com/item?id=50843712",
+        "score": 625,
+        "comments": 331
       },
       {
-        "id": 50831882,
-        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-        "hn": "https://news.ycombinator.com/item?id=50831882",
-        "score": 155,
-        "comments": 33
+        "id": 50847550,
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "hn": "https://news.ycombinator.com/item?id=50847550",
+        "score": 200,
+        "comments": 115
       },
       {
-        "id": 50832741,
-        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-        "url": "https://github.com/facebookresearch/universal-brain",
-        "hn": "https://news.ycombinator.com/item?id=50832741",
-        "score": 196,
-        "comments": 118
+        "id": 50842081,
+        "title": "Evangelion UI",
+        "url": "https://www.ff.bio/ui/evangelion",
+        "hn": "https://news.ycombinator.com/item?id=50842081",
+        "score": 707,
+        "comments": 132
       },
       {
-        "id": 50804005,
-        "title": "Toaster – Turns whatever’s playing into live Strudel code",
-        "url": "https://toaster.locust.lol",
-        "hn": "https://news.ycombinator.com/item?id=50804005",
-        "score": 71,
-        "comments": 12
+        "id": 50844197,
+        "title": "Bring back netbooks please",
+        "url": "https://jetgirl.art/bring-back-netbooks-please/",
+        "hn": "https://news.ycombinator.com/item?id=50844197",
+        "score": 407,
+        "comments": 403
       },
       {
-        "id": 50829167,
-        "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-        "url": "https://olo-desktop.com/",
-        "hn": "https://news.ycombinator.com/item?id=50829167",
-        "score": 385,
-        "comments": 187
+        "id": 50847451,
+        "title": "Pretraining data can play a large role in misalignment",
+        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "hn": "https://news.ycombinator.com/item?id=50847451",
+        "score": 170,
+        "comments": 121
       },
       {
-        "id": 50833479,
-        "title": "US draft law that could restrict publication of open weights AI models [pdf]",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "hn": "https://news.ycombinator.com/item?id=50833479",
-        "score": 295,
-        "comments": 180
+        "id": 50820636,
+        "title": "A tale of two production designs: Ramayana and Whalefall",
+        "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+        "hn": "https://news.ycombinator.com/item?id=50820636",
+        "score": 12,
+        "comments": 1
       },
       {
-        "id": 50831338,
-        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-        "hn": "https://news.ycombinator.com/item?id=50831338",
-        "score": 169,
-        "comments": 67
+        "id": 50843521,
+        "title": "Attention really is all you need",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+        "hn": "https://news.ycombinator.com/item?id=50843521",
+        "score": 590,
+        "comments": 199
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 185717,
-        "likes": 7645
+        "downloads": 214555,
+        "likes": 8206
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 19657794,
-        "likes": 3085
+        "downloads": 22053345,
+        "likes": 3292
       },
       {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "task": "image-text-to-text",
-        "downloads": 5282855,
-        "likes": 2169
+        "downloads": 6120465,
+        "likes": 2726
       },
       {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "task": "image-text-to-text",
-        "downloads": 1597387,
-        "likes": 1348
+        "downloads": 2238683,
+        "likes": 1524
       },
       {
         "id": "baidu/Unlimited-SVG",
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "task": "image-text-to-text",
-        "downloads": 33180,
-        "likes": 3015
+        "downloads": 35075,
+        "likes": 3111
       },
       {
-        "id": "Amazon-FMR/Ergo",
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "task": "text-generation",
-        "downloads": 35188,
-        "likes": 2906
-      },
-      {
-        "id": "openbmb/MiniCPM5-15B-A2.5B",
-        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-        "task": "text-generation",
-        "downloads": 28078,
-        "likes": 1192
+        "id": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "task": "image-to-image",
+        "downloads": 1481,
+        "likes": 716
       },
       {
         "id": "CohereLabs/cohere-transcribe-2.0",
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
         "task": "automatic-speech-recognition",
-        "downloads": 10709,
-        "likes": 712
+        "downloads": 15019,
+        "likes": 804
       },
       {
-        "id": "Qwen/Qwen4-35B-A3B-FP8",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-        "task": "image-text-to-text",
-        "downloads": 141511,
-        "likes": 858
+        "id": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "task": "text-generation",
+        "downloads": 39690,
+        "likes": 2992
       },
       {
-        "id": "google/medgemma-2-26B-A4B-it",
-        "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-        "task": "image-text-to-text",
-        "downloads": 9070,
-        "likes": 772
+        "id": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "task": "text-generation",
+        "downloads": 2847,
+        "likes": 667
+      },
+      {
+        "id": "strata-engine/Qwen4-35B-A3B-Strata",
+        "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+        "task": "text-generation",
+        "downloads": 1325352,
+        "likes": 857
       }
     ],
     "weibo": [
       {
-        "word": "山东艺考被曝多名考生睫毛被剪掉",
-        "num": 1120008,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E8%89%BA%E8%80%83%E8%A2%AB%E6%9B%9D%E5%A4%9A%E5%90%8D%E8%80%83%E7%94%9F%E7%9D%AB%E6%AF%9B%E8%A2%AB%E5%89%AA%E6%8E%89%23"
-      },
-      {
-        "word": "扇巴掌老师被辞是否得当学校发声",
-        "num": 789536,
+        "word": "九尾官宣加入DRGTCG",
+        "num": 1149584,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%89%87%E5%B7%B4%E6%8E%8C%E8%80%81%E5%B8%88%E8%A2%AB%E8%BE%9E%E6%98%AF%E5%90%A6%E5%BE%97%E5%BD%93%E5%AD%A6%E6%A0%A1%E5%8F%91%E5%A3%B0%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E5%AE%98%E5%AE%A3%E5%8A%A0%E5%85%A5DRGTCG%23"
       },
       {
-        "word": "高铁将2分钟水下穿长江",
-        "num": 663790,
+        "word": "英伟达芯片改售为租",
+        "num": 860374,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E9%93%81%E5%B0%862%E5%88%86%E9%92%9F%E6%B0%B4%E4%B8%8B%E7%A9%BF%E9%95%BF%E6%B1%9F%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F%23"
       },
       {
-        "word": "厉娜 赛级忍人",
-        "num": 633922,
+        "word": "2026何以中国理想都城",
+        "num": 655189,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%232026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E%23"
+      },
+      {
+        "word": "谷江山发文道歉",
+        "num": 529475,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E8%B5%9B%E7%BA%A7%E5%BF%8D%E4%BA%BA%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E6%B1%9F%E5%B1%B1%E5%8F%91%E6%96%87%E9%81%93%E6%AD%89%23"
       },
       {
-        "word": "美国游客在菲律宾当众割喉大学生",
-        "num": 575584,
+        "word": "DYG官宣钟意加入",
+        "num": 332770,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%B8%B8%E5%AE%A2%E5%9C%A8%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%BD%93%E4%BC%97%E5%89%B2%E5%96%89%E5%A4%A7%E5%AD%A6%E7%94%9F%23"
+        "url": "https://s.weibo.com/weibo?q=%23DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5%23"
       },
       {
-        "word": "马天宇穿王子璇的毛衣",
-        "num": 514500,
+        "word": "奶茶店 苹果糖",
+        "num": 332391,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%A9%BF%E7%8E%8B%E5%AD%90%E7%92%87%E7%9A%84%E6%AF%9B%E8%A1%A3%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B6%E8%8C%B6%E5%BA%97%20%E8%8B%B9%E6%9E%9C%E7%B3%96%23"
       },
       {
-        "word": "云合",
-        "num": 410873,
+        "word": "张萌让青稚把她删了",
+        "num": 332292,
+        "label": "热",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%AE%A9%E9%9D%92%E7%A8%9A%E6%8A%8A%E5%A5%B9%E5%88%A0%E4%BA%86%23"
+      },
+      {
+        "word": "2026和平精英刺激杯大名单",
+        "num": 331539,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%90%88%23"
+        "url": "https://s.weibo.com/weibo?q=%232026%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%E5%A4%A7%E5%90%8D%E5%8D%95%23"
       },
       {
-        "word": "烟台科技学院再通报师生互扇巴掌",
-        "num": 409924,
+        "word": "疾风劲草 网友评年度最佳",
+        "num": 331509,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%96%BE%E9%A3%8E%E5%8A%B2%E8%8D%89%20%E7%BD%91%E5%8F%8B%E8%AF%84%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%23"
+      },
+      {
+        "word": "追踪濒死病猪宰销产业链",
+        "num": 330707,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%E5%86%8D%E9%80%9A%E6%8A%A5%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%23"
-      },
-      {
-        "word": "华为星芒降价",
-        "num": 398568,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA%E6%98%9F%E8%8A%92%E9%99%8D%E4%BB%B7%23"
-      },
-      {
-        "word": "连出国上学也能通勤了",
-        "num": 386303,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%9E%E5%87%BA%E5%9B%BD%E4%B8%8A%E5%AD%A6%E4%B9%9F%E8%83%BD%E9%80%9A%E5%8B%A4%E4%BA%86%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%BD%E8%B8%AA%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E5%AE%B0%E9%94%80%E4%BA%A7%E4%B8%9A%E9%93%BE%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2025,
-        "text": "澳大利亚施行全球首个针对青少年群体的社交媒体禁令。",
-        "title": "網絡安全修正案",
-        "url": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E4%BF%AE%E6%AD%A3%E6%A1%88"
-      },
-      {
         "year": 2022,
-        "text": "摩洛哥创造非洲足球历史，淘汰葡萄牙杀入世界杯半决赛。",
-        "title": "2022年",
-        "url": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
+        "text": "将军澳－蓝田隧道及将军澳跨湾连接路正式通车。",
+        "title": "將軍澳—藍田隧道",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B0%87%E8%BB%8D%E6%BE%B3%E2%80%94%E8%97%8D%E7%94%B0%E9%9A%A7%E9%81%93"
       },
       {
-        "year": 1997,
-        "text": "哈萨克斯坦迁都，阿斯塔纳取代阿拉木图。",
-        "title": "哈萨克斯坦",
-        "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6"
+        "year": 2008,
+        "text": "美国证券经纪人伯纳德·马多夫以证券诈欺的罪名遭到逮捕，并且以让投资者损失500亿美元以上的纪录成为历史上最大规模的庞氏骗局案例。",
+        "title": "证券经纪人",
+        "url": "https://zh.wikipedia.org/wiki/%E8%AF%81%E5%88%B8%E7%BB%8F%E7%BA%AA%E4%BA%BA"
       },
       {
-        "year": 1996,
-        "text": "联合国对伊拉克实施石油换食品计划。",
-        "title": "联合国",
-        "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD"
+        "year": 2006,
+        "text": "墨西哥总统费利佩·卡德隆下令军队及联邦警察进驻米却肯州，墨西哥毒品战争爆发。",
+        "title": "墨西哥总统",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%80%BB%E7%BB%9F"
       },
       {
-        "year": 1996,
-        "text": "南非总统纳尔逊·曼德拉签署新宪法。",
-        "title": "南非总统",
-        "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9D%9E%E6%80%BB%E7%BB%9F"
+        "year": 2005,
+        "text": "澳洲雪梨郊区克罗纳拉爆发的抗议活动，起因是近期针对当地居民的暴力事件，最终演变成一连串种族暴动。",
+        "title": "悉尼",
+        "url": "https://zh.wikipedia.org/wiki/%E6%82%89%E5%B0%BC"
       },
       {
-        "year": 1993,
-        "text": "中华民国海军军官尹清枫被杀害，进而引发军购丑闻。",
-        "title": "中華民國海軍",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%B5%B7%E8%BB%8D"
+        "year": 2002,
+        "text": "联合国大会57/129号决议通国每年5月29日为联合国维持和平人员国际日。",
+        "title": "联合国大会",
+        "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A"
+      },
+      {
+        "year": 2001,
+        "text": "中华人民共和国经过15年的谈判，正式加入世界贸易组织，这是关贸总协定／世贸历史上谈判时间最长的一次。",
+        "title": "中华人民共和国",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
       }
     ]
   }
