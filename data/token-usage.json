@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。CC-Switch 中与 ZCode 库重复的 zcode_session 源不计入。",
  "sources": [
   "ZCode 本地会话库（~/.zcode/cli/db/db.sqlite）",
@@ -2558,10 +2558,90 @@
    "models": [
     {
      "id": "glm-5.4",
-     "inCache": 579072,
-     "inFresh": 127139,
-     "out": 21148,
-     "total": 727359
+     "inCache": 135921408,
+     "inFresh": 4526127,
+     "out": 1366722,
+     "total": 141814257
+    },
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 18280937,
+     "inFresh": 1086606,
+     "out": 227241,
+     "total": 19594784
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "inCache": 4247936,
+     "inFresh": 472627,
+     "out": 9322,
+     "total": 4729885
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 7867665,
+     "inFresh": 278748,
+     "out": 77798,
+     "total": 8224211
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 25021251,
+     "inFresh": 773511,
+     "out": 113631,
+     "total": 25908393
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 2319552,
+     "inFresh": 116516,
+     "out": 7152,
+     "total": 2443220
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "models": []
+  },
+  {
+   "date": "2026-12-10",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 30196279,
+     "inFresh": 3009007,
+     "out": 250108,
+     "total": 33455394
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "models": [
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 365248,
+     "inFresh": 123771,
+     "out": 5455,
+     "total": 494474
+    },
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 0,
+     "inFresh": 329602,
+     "out": 607,
+     "total": 330209
     }
    ]
   }
