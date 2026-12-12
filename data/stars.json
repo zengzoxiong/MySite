@@ -16,7 +16,7 @@
       "url": "https://github.com/zLanqing/codex-claude-academic-skills",
       "desc": "本仓库包含三个面向学术科研人员的Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-toolkit-skil",
       "language": "Python",
-      "stars": 6640,
+      "stars": 6661,
       "starred_at": "2026-11-15"
     },
     {
@@ -25,7 +25,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 162340,
+      "stars": 162767,
       "starred_at": "2026-11-15"
     },
     {
@@ -34,7 +34,7 @@
       "url": "https://github.com/affaan-m/ECC",
       "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
       "language": "JavaScript",
-      "stars": 321052,
+      "stars": 321517,
       "starred_at": "2026-11-15"
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance",
       "desc": "Keep your coding agent up to date with the latest web best practices",
       "language": "",
-      "stars": 30152,
+      "stars": 30277,
       "starred_at": "2026-11-15"
     },
     {
@@ -52,7 +52,7 @@
       "url": "https://github.com/yetone/magpie",
       "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… Whe",
       "language": "Go",
-      "stars": 47797,
+      "stars": 48025,
       "starred_at": "2026-11-09"
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "desc": "符合nature论文学术表达和科研绘图的Skill",
       "language": "Python",
-      "stars": 56905,
+      "stars": 56979,
       "starred_at": "2026-11-06"
     },
     {
@@ -70,7 +70,7 @@
       "url": "https://github.com/zbezj/HEU_KMS_Activator",
       "desc": "",
       "language": "",
-      "stars": 44898,
+      "stars": 44919,
       "starred_at": "2026-11-06"
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://github.com/vercel-labs/skills",
       "desc": "The open agent skills tool - npx skills",
       "language": "TypeScript",
-      "stars": 43188,
+      "stars": 43298,
       "starred_at": "2026-10-18"
     },
     {
@@ -97,7 +97,7 @@
       "url": "https://github.com/obra/superpowers",
       "desc": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 336168,
+      "stars": 336613,
       "starred_at": "2026-10-18"
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://github.com/nexu-io/open-design",
       "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and ",
       "language": "TypeScript",
-      "stars": 111897,
+      "stars": 112009,
       "starred_at": "2026-10-18"
     },
     {
@@ -115,7 +115,7 @@
       "url": "https://github.com/hugohe3/ppt-master",
       "desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio n",
       "language": "Python",
-      "stars": 83895,
+      "stars": 84063,
       "starred_at": "2026-10-18"
     },
     {
@@ -124,7 +124,7 @@
       "url": "https://github.com/claude-office-skills/skills",
       "desc": "A curated collection of practical Claude Skills for real-world office tasks",
       "language": "TypeScript",
-      "stars": 612,
+      "stars": 613,
       "starred_at": "2026-10-18"
     },
     {
@@ -133,7 +133,7 @@
       "url": "https://github.com/anthropics/skills",
       "desc": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 206909,
+      "stars": 207212,
       "starred_at": "2026-10-18"
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://github.com/upstash/context7",
       "desc": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
-      "stars": 66241,
+      "stars": 66274,
       "starred_at": "2026-10-18"
     },
     {
@@ -151,7 +151,7 @@
       "url": "https://github.com/microsoft/playwright-mcp",
       "desc": "Playwright MCP server",
       "language": "TypeScript",
-      "stars": 40894,
+      "stars": 40932,
       "starred_at": "2026-10-18"
     },
     {
@@ -160,7 +160,7 @@
       "url": "https://github.com/microsoft/markitdown",
       "desc": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
-      "stars": 200868,
+      "stars": 201090,
       "starred_at": "2026-10-18"
     },
     {
@@ -169,7 +169,7 @@
       "url": "https://github.com/browser-use/browser-use",
       "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "language": "Python",
-      "stars": 123226,
+      "stars": 123285,
       "starred_at": "2026-10-18"
     },
     {
@@ -178,7 +178,7 @@
       "url": "https://github.com/microsoft/playwright",
       "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
       "language": "TypeScript",
-      "stars": 102312,
+      "stars": 102363,
       "starred_at": "2026-10-18"
     },
     {
@@ -187,7 +187,7 @@
       "url": "https://github.com/HeyPuter/everything",
       "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
-      "stars": 10746,
+      "stars": 10805,
       "starred_at": "2026-10-17"
     },
     {
@@ -196,7 +196,7 @@
       "url": "https://github.com/NandhaKishorM/laya",
       "desc": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router t",
       "language": "Python",
-      "stars": 36301,
+      "stars": 36311,
       "starred_at": "2026-10-15"
     },
     {
@@ -205,7 +205,7 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. ",
       "language": "HTML",
-      "stars": 81437,
+      "stars": 81628,
       "starred_at": "2026-10-15"
     },
     {
@@ -214,7 +214,7 @@
       "url": "https://github.com/morluto/rea",
       "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 496136,
+      "stars": 496967,
       "starred_at": "2026-10-15"
     },
     {
@@ -223,7 +223,7 @@
       "url": "https://github.com/D4Vinci/Scrapling",
       "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ a",
       "language": "Python",
-      "stars": 108992,
+      "stars": 109112,
       "starred_at": "2026-10-09"
     },
     {
@@ -232,7 +232,7 @@
       "url": "https://github.com/CursorTouch/Windows-MCP",
       "desc": "MCP Server for Computer Use in Windows",
       "language": "Python",
-      "stars": 12786,
+      "stars": 12815,
       "starred_at": "2026-10-09"
     },
     {
@@ -241,7 +241,7 @@
       "url": "https://github.com/LAMDA-NeSy/Research-Starter-Kit",
       "desc": "从0开始，掌握做科研、写论文的基本流程。",
       "language": "",
-      "stars": 10936,
+      "stars": 10958,
       "starred_at": "2026-10-06"
     },
     {
@@ -250,7 +250,7 @@
       "url": "https://github.com/Tianyu199509/DeskBox",
       "desc": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
       "language": "C#",
-      "stars": 10726,
+      "stars": 10780,
       "starred_at": "2026-10-01"
     },
     {
@@ -259,7 +259,7 @@
       "url": "https://github.com/PowerShell/PowerShell",
       "desc": "PowerShell for every system!",
       "language": "C#",
-      "stars": 56482,
+      "stars": 56496,
       "starred_at": "2026-10-01"
     },
     {
@@ -268,7 +268,7 @@
       "url": "https://github.com/BeyondDimension/SteamTools",
       "desc": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。",
       "language": "C#",
-      "stars": 28175,
+      "stars": 28209,
       "starred_at": "2026-09-28"
     },
     {
@@ -277,7 +277,7 @@
       "url": "https://github.com/gcc-mirror/gcc",
       "desc": "",
       "language": "C++",
-      "stars": 11405,
+      "stars": 11406,
       "starred_at": "2026-09-28"
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://github.com/mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 344683,
+      "stars": 345262,
       "starred_at": "2026-09-18"
     },
     {
@@ -304,7 +304,7 @@
       "url": "https://github.com/kekingcn/kkFileView",
       "desc": "Universal File Online Preview Project based on Spring-Boot",
       "language": "Java",
-      "stars": 14903,
+      "stars": 14902,
       "starred_at": "2026-09-05"
     },
     {
@@ -313,7 +313,7 @@
       "url": "https://github.com/luolangaga/tubatools",
       "desc": "这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。",
       "language": "C#",
-      "stars": 6934,
+      "stars": 6951,
       "starred_at": "2026-09-05"
     },
     {
@@ -322,7 +322,7 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 208741,
+      "stars": 209798,
       "starred_at": "2026-08-23"
     },
     {
@@ -340,7 +340,7 @@
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "desc": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "TypeScript",
-      "stars": 163727,
+      "stars": 163893,
       "starred_at": "2026-08-06"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://github.com/NickeManarin/ScreenToGif",
       "desc": "🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video.",
       "language": "C#",
-      "stars": 28069,
+      "stars": 28072,
       "starred_at": "2026-08-06"
     },
     {
@@ -358,7 +358,7 @@
       "url": "https://github.com/op7418/Humanizer-zh",
       "desc": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
       "language": "Python",
-      "stars": 24799,
+      "stars": 24837,
       "starred_at": "2026-07-25"
     },
     {
@@ -376,7 +376,7 @@
       "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
       "desc": "This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\"",
       "language": "MATLAB",
-      "stars": 18727,
+      "stars": 18732,
       "starred_at": "2026-07-14"
     },
     {
@@ -385,7 +385,7 @@
       "url": "https://github.com/jgm/pandoc",
       "desc": "Universal markup converter",
       "language": "Haskell",
-      "stars": 47341,
+      "stars": 47334,
       "starred_at": "2026-07-13"
     },
     {
@@ -394,7 +394,7 @@
       "url": "https://github.com/alibaba/page-agent",
       "desc": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
       "language": "TypeScript",
-      "stars": 29807,
+      "stars": 29804,
       "starred_at": "2026-07-12"
     },
     {
@@ -403,7 +403,7 @@
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
       "language": "C",
-      "stars": 49910,
+      "stars": 49937,
       "starred_at": "2026-07-12"
     },
     {
@@ -412,7 +412,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 119496,
+      "stars": 119721,
       "starred_at": "2026-07-12"
     },
     {
@@ -421,7 +421,7 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "desc": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 63332,
+      "stars": 63439,
       "starred_at": "2026-07-11"
     },
     {
@@ -430,7 +430,7 @@
       "url": "https://github.com/jlevy/the-art-of-command-line",
       "desc": "Master the command line, in one page",
       "language": "",
-      "stars": 162941,
+      "stars": 162952,
       "starred_at": "2026-07-08"
     },
     {
@@ -439,7 +439,7 @@
       "url": "https://github.com/k88hudson/git-flight-rules",
       "desc": "Flight rules for git",
       "language": "",
-      "stars": 42565,
+      "stars": 42566,
       "starred_at": "2026-07-08"
     },
     {
@@ -448,7 +448,7 @@
       "url": "https://github.com/ruanyf/weekly",
       "desc": "科技爱好者周刊，每周五发布",
       "language": "",
-      "stars": 109705,
+      "stars": 109786,
       "starred_at": "2026-07-08"
     },
     {
@@ -457,7 +457,7 @@
       "url": "https://github.com/conda-forge/miniforge",
       "desc": "A conda-forge distribution.",
       "language": "Shell",
-      "stars": 10413,
+      "stars": 10414,
       "starred_at": "2026-07-06"
     },
     {
@@ -466,7 +466,7 @@
       "url": "https://github.com/jgraph/drawio-mcp",
       "desc": "",
       "language": "JavaScript",
-      "stars": 5975,
+      "stars": 5979,
       "starred_at": "2026-07-03"
     },
     {
@@ -475,7 +475,7 @@
       "url": "https://github.com/github/awesome-copilot",
       "desc": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
-      "stars": 42028,
+      "stars": 42057,
       "starred_at": "2026-07-03"
     },
     {
@@ -511,7 +511,7 @@
       "url": "https://github.com/ChenChenyaqi/learn-anything",
       "desc": "Learn Anything is an AI-powered recursive learning system — Socratic deep-dives and TDD-style exercises integrated directly into your coding assistant.",
       "language": "TypeScript",
-      "stars": 596,
+      "stars": 597,
       "starred_at": "2026-06-26"
     },
     {
@@ -520,7 +520,7 @@
       "url": "https://github.com/farion1231/cc-switch",
       "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
-      "stars": 160463,
+      "stars": 160641,
       "starred_at": "2026-06-22"
     },
     {
@@ -529,7 +529,7 @@
       "url": "https://github.com/github/github-mcp-server",
       "desc": "GitHub's official MCP Server",
       "language": "Go",
-      "stars": 35140,
+      "stars": 35205,
       "starred_at": "2026-06-22"
     },
     {
@@ -538,7 +538,7 @@
       "url": "https://github.com/pytorch/pytorch",
       "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
-      "stars": 105990,
+      "stars": 105932,
       "starred_at": "2026-06-21"
     },
     {
@@ -547,16 +547,16 @@
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "",
-      "stars": 239995,
+      "stars": 240244,
       "starred_at": "2026-06-18"
     },
     {
       "name": "planning-with-files",
       "full_name": "OthmanAdi/planning-with-files",
       "url": "https://github.com/OthmanAdi/planning-with-files",
-      "desc": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn r",
+      "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was",
       "language": "Shell",
-      "stars": 28489,
+      "stars": 28516,
       "starred_at": "2026-06-16"
     },
     {
@@ -574,7 +574,7 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL",
       "language": "Python",
-      "stars": 51331,
+      "stars": 51376,
       "starred_at": "2026-06-16"
     },
     {
@@ -583,7 +583,7 @@
       "url": "https://github.com/Egonex-AI/Understand-Anything",
       "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude C",
       "language": "TypeScript",
-      "stars": 96156,
+      "stars": 96241,
       "starred_at": "2026-06-16"
     },
     {
@@ -601,7 +601,7 @@
       "url": "https://github.com/datawhalechina/hello-agents",
       "desc": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "language": "Python",
-      "stars": 89724,
+      "stars": 89786,
       "starred_at": "2026-04-11"
     },
     {
@@ -610,7 +610,7 @@
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "desc": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
       "language": "Python",
-      "stars": 194390,
+      "stars": 194597,
       "starred_at": "2026-04-11"
     },
     {
@@ -619,7 +619,7 @@
       "url": "https://github.com/krahets/hello-algo",
       "desc": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
       "language": "Python",
-      "stars": 133261,
+      "stars": 133239,
       "starred_at": "2026-04-11"
     }
   ]
