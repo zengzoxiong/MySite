@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "sections": {
     "trending": [
       {
         "name": "tiann/iDroid",
         "url": "https://github.com/tiann/iDroid",
         "desc": "Open an app. You're in iOS.",
-        "stars": 10592,
+        "stars": 12112,
         "language": "C++"
       },
       {
         "name": "51bodila/all-uncensored-ai",
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, p",
-        "stars": 5961,
+        "stars": 6410,
         "language": "Python"
       },
       {
         "name": "RitOnchain/awesome-claude-trading",
         "url": "https://github.com/RitOnchain/awesome-claude-trading",
         "desc": "Curated list of awesome Claude trading resources.",
-        "stars": 4474,
+        "stars": 4539,
         "language": "Python"
       },
       {
         "name": "51bodila/quant-trading-math",
         "url": "https://github.com/51bodila/quant-trading-math",
         "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-        "stars": 3683,
+        "stars": 3836,
         "language": "Python"
-      },
-      {
-        "name": "QwenLM/Qwen-SVG",
-        "url": "https://github.com/QwenLM/Qwen-SVG",
-        "desc": "",
-        "stars": 2990,
-        "language": ""
-      },
-      {
-        "name": "Misakago/langcore-live2d-studio",
-        "url": "https://github.com/Misakago/langcore-live2d-studio",
-        "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Sk",
-        "stars": 2987,
-        "language": "TypeScript"
       },
       {
         "name": "anshpay/simbox",
         "url": "https://github.com/anshpay/simbox",
         "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS ",
-        "stars": 2967,
+        "stars": 3228,
         "language": "Python"
       },
       {
-        "name": "sai2fast/zword",
-        "url": "https://github.com/sai2fast/zword",
-        "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-        "stars": 2716,
-        "language": "Rust"
+        "name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Sk",
+        "stars": 3173,
+        "language": "TypeScript"
+      },
+      {
+        "name": "QwenLM/Qwen-SVG",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "desc": "",
+        "stars": 3161,
+        "language": ""
       },
       {
         "name": "RitOnchain/awesome-free-ai-apis",
         "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
         "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-        "stars": 2612,
+        "stars": 2782,
+        "language": "Python"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, Py",
+        "stars": 2161,
         "language": "Python"
       },
       {
         "name": "anomalyco/tear",
         "url": "https://github.com/anomalyco/tear",
         "desc": "Deterministic simulation and model-based testing. Verify your code.",
-        "stars": 1686,
+        "stars": 1753,
         "language": "TypeScript"
       }
     ],
     "hn": [
       {
-        "id": 50873078,
-        "title": "Memory safe C and C++, checked at compile time",
-        "url": "https://safe-c-project.github.io/",
-        "hn": "https://news.ycombinator.com/item?id=50873078",
-        "score": 81,
-        "comments": 25
+        "id": 50882876,
+        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+        "url": "https://vurt.org/articles/leaving-canonical/",
+        "hn": "https://news.ycombinator.com/item?id=50882876",
+        "score": 358,
+        "comments": 84
       },
       {
-        "id": 50870018,
-        "title": "I found re-used images in Alzheimer's papers",
-        "url": "https://science.caseyhandmer.com/alzheimers/",
-        "hn": "https://news.ycombinator.com/item?id=50870018",
-        "score": 483,
-        "comments": 223
+        "id": 50880229,
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "hn": "https://news.ycombinator.com/item?id=50880229",
+        "score": 506,
+        "comments": 217
       },
       {
-        "id": 50870672,
-        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-        "url": "https://math.mit.edu/~drew/erh/",
-        "hn": "https://news.ycombinator.com/item?id=50870672",
-        "score": 336,
-        "comments": 174
+        "id": 50843049,
+        "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "hn": "https://news.ycombinator.com/item?id=50843049",
+        "score": 14,
+        "comments": 0
       },
       {
-        "id": 50872883,
-        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "hn": "https://news.ycombinator.com/item?id=50872883",
-        "score": 59,
-        "comments": 3
+        "id": 50880426,
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50880426",
+        "hn": "https://news.ycombinator.com/item?id=50880426",
+        "score": 261,
+        "comments": 844
       },
       {
-        "id": 50867875,
-        "title": "The abc conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "hn": "https://news.ycombinator.com/item?id=50867875",
-        "score": 543,
-        "comments": 512
+        "id": 50839932,
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "hn": "https://news.ycombinator.com/item?id=50839932",
+        "score": 339,
+        "comments": 147
       },
       {
-        "id": 50871717,
-        "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-        "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "hn": "https://news.ycombinator.com/item?id=50871717",
-        "score": 70,
+        "id": 50853857,
+        "title": "An Interactive HDD Simulator",
+        "url": "https://bitrotlab.com/hdd-simulator/",
+        "hn": "https://news.ycombinator.com/item?id=50853857",
+        "score": 35,
+        "comments": 14
+      },
+      {
+        "id": 50851402,
+        "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+        "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "hn": "https://news.ycombinator.com/item?id=50851402",
+        "score": 163,
+        "comments": 85
+      },
+      {
+        "id": 50854572,
+        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+        "url": "https://lasergrid.app/?from=rd-hn2",
+        "hn": "https://news.ycombinator.com/item?id=50854572",
+        "score": 68,
+        "comments": 32
+      },
+      {
+        "id": 50788156,
+        "title": "Slatedb, Etcd in Rust",
+        "url": "https://github.com/slatedb/slatedb",
+        "hn": "https://news.ycombinator.com/item?id=50788156",
+        "score": 49,
         "comments": 10
       },
       {
-        "id": 50871407,
-        "title": "Installing PWA just became way easier",
-        "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "hn": "https://news.ycombinator.com/item?id=50871407",
-        "score": 162,
-        "comments": 58
-      },
-      {
-        "id": 50869171,
-        "title": "Cat Petting Simulator",
-        "url": "https://pet-the-cat.pages.dev/",
-        "hn": "https://news.ycombinator.com/item?id=50869171",
-        "score": 253,
-        "comments": 82
-      },
-      {
-        "id": 50867196,
-        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-        "url": "https://github.com/McFredward/TableTop-Beamer",
-        "hn": "https://news.ycombinator.com/item?id=50867196",
-        "score": 329,
-        "comments": 64
-      },
-      {
-        "id": 50872758,
-        "title": "An Agreement with André, and What's Next",
-        "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-        "hn": "https://news.ycombinator.com/item?id=50872758",
-        "score": 25,
-        "comments": 4
+        "id": 50883499,
+        "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+        "url": "https://colo.to/vtv.html",
+        "hn": "https://news.ycombinator.com/item?id=50883499",
+        "score": 78,
+        "comments": 12
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 269386,
-        "likes": 9005
+        "downloads": 290818,
+        "likes": 9398
       },
       {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "task": "image-text-to-text",
-        "downloads": 3618347,
-        "likes": 1964
+        "downloads": 4099129,
+        "likes": 2118
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 26277564,
-        "likes": 3626
+        "downloads": 28462711,
+        "likes": 3797
       },
       {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "task": "image-text-to-text",
-        "downloads": 8804525,
-        "likes": 3303
+        "downloads": 10046735,
+        "likes": 3515
       },
       {
         "id": "ideogram-ai/Ideogram-4.6-dev",
         "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
         "task": "image-to-image",
-        "downloads": 5285,
-        "likes": 928
+        "downloads": 6432,
+        "likes": 1033
       },
       {
         "id": "CohereLabs/cohere-transcribe-2.0",
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
         "task": "automatic-speech-recognition",
-        "downloads": 23495,
-        "likes": 917
+        "downloads": 26424,
+        "likes": 987
       },
       {
         "id": "Nanbeige/Nanbeige4.3-3B",
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
         "task": "text-generation",
-        "downloads": 8899,
-        "likes": 1212
-      },
-      {
-        "id": "baidu/Unlimited-SVG",
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "task": "image-text-to-text",
-        "downloads": 38963,
-        "likes": 3203
-      },
-      {
-        "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-        "task": "image-to-image",
-        "downloads": 226219,
-        "likes": 743
+        "downloads": 10420,
+        "likes": 1472
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
         "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
         "task": "text-to-audio",
-        "downloads": 1251,
-        "likes": 476
+        "downloads": 3428,
+        "likes": 642
+      },
+      {
+        "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "task": "image-to-image",
+        "downloads": 267159,
+        "likes": 838
+      },
+      {
+        "id": "ukisai/Swift-Qwen4-35B-A3B",
+        "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+        "task": "image-text-to-text",
+        "downloads": 2184,
+        "likes": 442
       }
     ],
     "weibo": [
       {
-        "word": "王楚钦3比4雨果",
-        "num": 1383740,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C%23"
+        "word": "会宁5.8级地震61遇难121伤",
+        "num": 1153950,
+        "label": "沸",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%8761%E9%81%87%E9%9A%BE121%E4%BC%A4%23"
       },
       {
-        "word": "王楚钦懊恼打丢关键球用头撞球桌",
-        "num": 896046,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%87%8A%E6%81%BC%E6%89%93%E4%B8%A2%E5%85%B3%E9%94%AE%E7%90%83%E7%94%A8%E5%A4%B4%E6%92%9E%E7%90%83%E6%A1%8C%23"
-      },
-      {
-        "word": "多项举措推动经济持续向新向优向好",
-        "num": 728314,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8E%A8%E5%8A%A8%E7%BB%8F%E6%B5%8E%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%E5%90%91%E5%A5%BD%23"
-      },
-      {
-        "word": "现在就出发5 金晨王楚然",
-        "num": 712376,
-        "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%915%20%E9%87%91%E6%99%A8%E7%8E%8B%E6%A5%9A%E7%84%B6%23"
-      },
-      {
-        "word": "雨果回应4比3王楚钦",
-        "num": 696058,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%9B%A8%E6%9E%9C%E5%9B%9E%E5%BA%944%E6%AF%943%E7%8E%8B%E6%A5%9A%E9%92%A6%23"
-      },
-      {
-        "word": "国家公祭日南京地铁有1站只过不停",
-        "num": 518079,
+        "word": "文班亚马绝杀超时",
+        "num": 824020,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8F%AD%E4%BA%9A%E9%A9%AC%E7%BB%9D%E6%9D%80%E8%B6%85%E6%97%B6%23"
       },
       {
-        "word": "被家暴13年女子丈夫人前人后两张皮",
-        "num": 493435,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E5%AE%B6%E6%9A%B413%E5%B9%B4%E5%A5%B3%E5%AD%90%E4%B8%88%E5%A4%AB%E4%BA%BA%E5%89%8D%E4%BA%BA%E5%90%8E%E4%B8%A4%E5%BC%A0%E7%9A%AE%23"
-      },
-      {
-        "word": "王楚钦全年WTT赛事仅1冠",
-        "num": 407177,
+        "word": "紧急拨付1.4亿元支持甘肃宁夏救灾",
+        "num": 684676,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%85%A8%E5%B9%B4WTT%E8%B5%9B%E4%BA%8B%E4%BB%851%E5%86%A0%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E6%94%AF%E6%8C%81%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E6%95%91%E7%81%BE%23"
       },
       {
-        "word": "现在就出发5",
-        "num": 405949,
-        "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%915%23"
+        "word": "王楚然现发4发文告别",
+        "num": 464795,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%8E%B0%E5%8F%914%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB%23"
       },
       {
-        "word": "A股调整明起实施",
-        "num": 386267,
+        "word": "孙颖莎晒国乒大合影",
+        "num": 464162,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E8%B0%83%E6%95%B4%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%99%92%E5%9B%BD%E4%B9%92%E5%A4%A7%E5%90%88%E5%BD%B1%23"
+      },
+      {
+        "word": "GPT6.3实测西安宣传片",
+        "num": 461943,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23GPT6.3%E5%AE%9E%E6%B5%8B%E8%A5%BF%E5%AE%89%E5%AE%A3%E4%BC%A0%E7%89%87%23"
+      },
+      {
+        "word": "两京十五日庆功宴",
+        "num": 459460,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%BA%86%E5%8A%9F%E5%AE%B4%23"
+      },
+      {
+        "word": "家长群里一句精神疾病致孩子被迫休学",
+        "num": 455937,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%AE%B6%E9%95%BF%E7%BE%A4%E9%87%8C%E4%B8%80%E5%8F%A5%E7%B2%BE%E7%A5%9E%E7%96%BE%E7%97%85%E8%87%B4%E5%AD%A9%E5%AD%90%E8%A2%AB%E8%BF%AB%E4%BC%91%E5%AD%A6%23"
+      },
+      {
+        "word": "中央经济工作会议如何兼顾增长和就业",
+        "num": 452669,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%A6%82%E4%BD%95%E5%85%BC%E9%A1%BE%E5%A2%9E%E9%95%BF%E5%92%8C%E5%B0%B1%E4%B8%9A%23"
+      },
+      {
+        "word": "特朗普海湖庄园设G20晚宴",
+        "num": 449953,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E8%AE%BEG20%E6%99%9A%E5%AE%B4%23"
       }
     ],
     "onthisday": [
       {
+        "year": 2025,
+        "text": "澳大利亚悉尼邦代海滩的一场哈努卡庆祝活动爆发大规模枪击案，造成14人死亡、25人受伤，两名枪手一人当场死亡，一人被捕。",
+        "title": "悉尼",
+        "url": "https://zh.wikipedia.org/wiki/%E6%82%89%E5%B0%BC"
+      },
+      {
+        "year": 2024,
+        "text": "韩国国会以204票通过尹锡悦弹劾案，尹锡悦成为继朴槿惠后韩国第六共和国第二位被弹劾停权的韩国总统。",
+        "title": "韩国国会",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9F%A9%E5%9B%BD%E5%9B%BD%E4%BC%9A"
+      },
+      {
+        "year": 2020,
+        "text": "韩国国会通过《韩朝关系发展法》修正案，将向朝鲜放飞气球的活动定为刑事罪行，违反者将被处以3年以下有期徒刑或3000万韩元以下罚款。",
+        "title": "韩国国会",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9F%A9%E5%9B%BD%E5%9B%BD%E4%BC%9A"
+      },
+      {
         "year": 2018,
-        "text": "土耳其一列高速火车出轨，导致9死47伤。",
-        "title": "2018年",
-        "url": "https://zh.wikipedia.org/wiki/2018%E5%B9%B4"
+        "text": "葡萄牙里斯本一架电车出轨翻侧，造成至少28人受伤。",
+        "title": "里斯本",
+        "url": "https://zh.wikipedia.org/wiki/%E9%87%8C%E6%96%AF%E6%9C%AC"
       },
       {
-        "year": 2017,
-        "text": "伊斯兰合作组织宣布承认东耶路撒冷为巴勒斯坦国首都。",
-        "title": "东耶路撒冷",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7"
+        "year": 2013,
+        "text": "苏丹人民解放军一支部队发动政变，引发一场旷日持久的内战。",
+        "title": "苏丹人民解放运动",
+        "url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E8%BF%90%E5%8A%A8"
       },
       {
-        "year": 2014,
-        "text": "中国十二届全国人大常委会第七次会议通过决定，以立法形式将12月13日设立为南京大屠杀死难者国家公祭日。",
-        "title": "全国人民代表大会常务委员会",
-        "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A"
-      },
-      {
-        "year": 2011,
-        "text": "一名男子在比利时列日向人群投掷手榴弹和开枪，造成6人死亡，120多人受伤，最后自杀身亡。",
-        "title": "列日",
-        "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%97%A5"
-      },
-      {
-        "year": 2009,
-        "text": "巴基斯坦卡拉奇联合银行发生抢劫案。",
-        "title": "卡拉奇",
-        "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%8B%89%E5%A5%87"
-      },
-      {
-        "year": 2007,
-        "text": "欧盟27个成员国的领导人正式签署了《里斯本条约》以取代旧有的《欧盟宪法》。",
-        "title": "欧洲联盟",
-        "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F"
+        "year": 2012,
+        "text": "康涅狄格州纽敦镇一所小学发生严重枪击事件。据当地警方宣布，目前至少造成28人死亡，其中20名是儿童。",
+        "title": "康乃狄克州",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E4%B9%83%E7%8B%84%E5%85%8B%E5%B7%9E"
       }
     ]
   }
