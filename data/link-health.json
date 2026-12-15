@@ -1,8 +1,8 @@
 {
   "counts": {
     "total": 62,
-    "ok": 56,
-    "suspect": 4,
+    "ok": 57,
+    "suspect": 3,
     "dead": 2
   },
   "results": {
@@ -301,11 +301,11 @@
       "checkedAt": "2026-09-25"
     },
     "https://tool.cccyun.cc": {
-      "status": 0,
-      "reason": "net",
-      "state": "suspect",
+      "status": 200,
+      "reason": "http",
+      "state": "ok",
       "finalUrl": "",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-12-15"
     },
     "https://xdxsb.top/FreeTool": {
       "status": 200,
