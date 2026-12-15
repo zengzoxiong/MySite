@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -9,8 +9,8 @@
     },
     "ClashVergeRev.ClashVergeRev": {
       "ok": true,
-      "checkedAt": "2026-11-03",
-      "latest": "2.5.10"
+      "checkedAt": "2026-12-15",
+      "latest": "2.6.0"
     },
     "Daum.PotPlayer": {
       "ok": true,
