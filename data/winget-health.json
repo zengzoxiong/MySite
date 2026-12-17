@@ -19,8 +19,8 @@
     },
     "DigitalScholar.Zotero": {
       "ok": true,
-      "checkedAt": "2026-12-05",
-      "latest": "10.0.10"
+      "checkedAt": "2026-12-17",
+      "latest": "10.0.11"
     },
     "Inkscape.Inkscape": {
       "ok": true,
@@ -54,8 +54,8 @@
     },
     "OpenJS.NodeJS.LTS": {
       "ok": true,
-      "checkedAt": "2026-12-10",
-      "latest": "26.15.0"
+      "checkedAt": "2026-12-17",
+      "latest": "26.15.1"
     },
     "Tencent.QQ.NT": {
       "ok": true,
@@ -69,13 +69,13 @@
     },
     "Tencent.WeChat.Universal": {
       "ok": true,
-      "checkedAt": "2026-12-14",
-      "latest": "4.2.1.53"
+      "checkedAt": "2026-12-17",
+      "latest": "4.2.1.56"
     },
     "astral-sh.uv": {
       "ok": true,
-      "checkedAt": "2026-12-16",
-      "latest": "0.13.16"
+      "checkedAt": "2026-12-17",
+      "latest": "0.13.17"
     }
   }
 }
