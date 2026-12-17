@@ -1,159 +1,151 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sections": {
     "trending": [
       {
         "name": "walidboulanouar/freefall",
         "url": "https://github.com/walidboulanouar/freefall",
         "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "stars": 18457,
-        "language": "Python"
-      },
-      {
-        "name": "ACE-Music/ACE-Music-V1-Flash",
-        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, Py",
-        "stars": 2941,
+        "stars": 25547,
         "language": "Python"
       },
       {
         "name": "saadkamal/opensky",
         "url": "https://github.com/saadkamal/opensky",
         "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offli",
-        "stars": 2921,
+        "stars": 4731,
         "language": "JavaScript"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, Py",
+        "stars": 3745,
+        "language": "Python"
       },
       {
         "name": "anomalyco/blood",
         "url": "https://github.com/anomalyco/blood",
         "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-        "stars": 2269,
+        "stars": 2383,
         "language": ""
-      },
-      {
-        "name": "petergpt/cpp-3d-styles",
-        "url": "https://github.com/petergpt/cpp-3d-styles",
-        "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-        "stars": 2106,
-        "language": "C++"
       },
       {
         "name": "lostfnm/hotd0g",
         "url": "https://github.com/lostfnm/hotd0g",
         "desc": "",
-        "stars": 2003,
+        "stars": 2303,
         "language": "Objective-C"
       },
       {
         "name": "lymvista/DeskDive",
         "url": "https://github.com/lymvista/DeskDive",
-        "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-        "stars": 1165,
+        "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "stars": 2209,
         "language": "Rust"
       },
       {
-        "name": "51bodila/awesome-chatgpt-trading",
-        "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3",
-        "stars": 1152,
-        "language": "Python"
+        "name": "petergpt/cpp-3d-styles",
+        "url": "https://github.com/petergpt/cpp-3d-styles",
+        "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+        "stars": 2194,
+        "language": "C++"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 1567,
+        "language": "JavaScript"
+      },
+      {
+        "name": "SirilLM/siri-llm",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "stars": 1481,
+        "language": "JavaScript"
       },
       {
         "name": "huami1314/Facet",
         "url": "https://github.com/huami1314/Facet",
         "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-        "stars": 1138,
+        "stars": 1266,
         "language": "Swift"
-      },
-      {
-        "name": "ShintoKosei/Opusetta",
-        "url": "https://github.com/ShintoKosei/Opusetta",
-        "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-        "stars": 1028,
-        "language": "Kotlin"
       }
     ],
     "hn": [
       {
-        "id": 50924202,
-        "title": "The end of Anna's Archive",
-        "url": "https://annas-archive.gl/",
-        "hn": "https://news.ycombinator.com/item?id=50924202",
-        "score": 2223,
-        "comments": 512
+        "id": 50940325,
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "hn": "https://news.ycombinator.com/item?id=50940325",
+        "score": 737,
+        "comments": 212
       },
       {
-        "id": 50927814,
-        "title": "I don't want your goddamn Claude output",
-        "url": "https://news.ycombinator.com/item?id=50927814",
-        "hn": "https://news.ycombinator.com/item?id=50927814",
-        "score": 548,
-        "comments": 226
+        "id": 50942394,
+        "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "hn": "https://news.ycombinator.com/item?id=50942394",
+        "score": 180,
+        "comments": 40
       },
       {
-        "id": 50925154,
-        "title": "Own Your Phone Initiative",
-        "url": "https://www.ownyourphone.org/",
-        "hn": "https://news.ycombinator.com/item?id=50925154",
-        "score": 641,
-        "comments": 214
+        "id": 50936183,
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "hn": "https://news.ycombinator.com/item?id=50936183",
+        "score": 1138,
+        "comments": 318
       },
       {
-        "id": 50927980,
-        "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-        "url": "https://news.ycombinator.com/item?id=50927980",
-        "hn": "https://news.ycombinator.com/item?id=50927980",
-        "score": 87,
-        "comments": 17
+        "id": 50928360,
+        "title": "Google Search now forcing login after 30 results",
+        "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+        "hn": "https://news.ycombinator.com/item?id=50928360",
+        "score": 261,
+        "comments": 156
       },
       {
-        "id": 50924548,
-        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-        "hn": "https://news.ycombinator.com/item?id=50924548",
-        "score": 307,
-        "comments": 89
+        "id": 50936753,
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "hn": "https://news.ycombinator.com/item?id=50936753",
+        "score": 742,
+        "comments": 417
       },
       {
-        "id": 50925298,
-        "title": "Gemini Live 1 and Gemini Live Duplex 1",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "hn": "https://news.ycombinator.com/item?id=50925298",
-        "score": 219,
-        "comments": 90
+        "id": 50939439,
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "hn": "https://news.ycombinator.com/item?id=50939439",
+        "score": 237,
+        "comments": 112
       },
       {
-        "id": 50925121,
-        "title": "Upcoming Critical PHP Security Release",
-        "url": "https://www.php.net/archive/2026.php",
-        "hn": "https://news.ycombinator.com/item?id=50925121",
-        "score": 82,
-        "comments": 47
+        "id": 50938868,
+        "title": "Claude Conjectures",
+        "url": "https://www.anthropic.com/conjectures",
+        "hn": "https://news.ycombinator.com/item?id=50938868",
+        "score": 412,
+        "comments": 236
       },
       {
-        "id": 50923985,
-        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-        "hn": "https://news.ycombinator.com/item?id=50923985",
-        "score": 246,
-        "comments": 73
+        "id": 50924121,
+        "title": "Internet Friends",
+        "url": "https://xkcd.com/3338/",
+        "hn": "https://news.ycombinator.com/item?id=50924121",
+        "score": 1454,
+        "comments": 303
       },
       {
-        "id": 50927560,
-        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-        "url": "https://wisdomtable.ai/",
-        "hn": "https://news.ycombinator.com/item?id=50927560",
-        "score": 67,
-        "comments": 10
-      },
-      {
-        "id": 50927987,
-        "title": "CU scientists discover first new land mammal from the US in 8 decades",
-        "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-        "hn": "https://news.ycombinator.com/item?id=50927987",
-        "score": 21,
-        "comments": 1
+        "id": 50927911,
+        "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+        "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+        "hn": "https://news.ycombinator.com/item?id=50927911",
+        "score": 79,
+        "comments": 77
       }
     ],
     "hf_models": [
@@ -161,171 +153,171 @@
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "task": "image-text-to-text",
-        "downloads": 44508,
-        "likes": 3272
+        "downloads": 66827,
+        "likes": 3573
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 355962,
-        "likes": 10171
-      },
-      {
-        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "task": "image-text-to-text",
-        "downloads": 13017502,
-        "likes": 4037
-      },
-      {
-        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "task": "image-text-to-text",
-        "downloads": 5044120,
-        "likes": 2364
+        "downloads": 378565,
+        "likes": 10406
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
         "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
         "task": "text-to-audio",
-        "downloads": 7849,
-        "likes": 985
+        "downloads": 9008,
+        "likes": 1076
       },
       {
-        "id": "ideogram-ai/Ideogram-4.6-dev",
-        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-        "task": "image-to-image",
-        "downloads": 8624,
-        "likes": 1308
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 13846172,
+        "likes": 4197
+      },
+      {
+        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "task": "image-text-to-text",
+        "downloads": 5480647,
+        "likes": 2452
+      },
+      {
+        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "task": "",
+        "downloads": 0,
+        "likes": 694
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 33426285,
-        "likes": 4141
-      },
-      {
-        "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-        "task": "image-to-image",
-        "downloads": 409761,
-        "likes": 1143
+        "downloads": 34959868,
+        "likes": 4253
       },
       {
         "id": "ukisai/Swift-Qwen4-35B-A3B",
         "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 4901,
-        "likes": 632
+        "downloads": 5602,
+        "likes": 675
       },
       {
-        "id": "Nanbeige/Nanbeige4.3-3B",
-        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-        "task": "text-generation",
-        "downloads": 16770,
-        "likes": 1657
+        "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "task": "image-to-image",
+        "downloads": 431816,
+        "likes": 1235
+      },
+      {
+        "id": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "task": "image-to-image",
+        "downloads": 9175,
+        "likes": 1348
       }
     ],
     "weibo": [
       {
-        "word": "高市早苗被35分钟日美会谈泼冷水",
-        "num": 1100160,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB35%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E6%B3%BC%E5%86%B7%E6%B0%B4%23"
-      },
-      {
-        "word": "民航局回应充电宝新规",
-        "num": 798635,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23"
-      },
-      {
-        "word": "两场峰会中国主张如一",
-        "num": 618909,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23"
-      },
-      {
-        "word": "圆明园出现罕见冰蝴蝶景观",
-        "num": 605894,
+        "word": "官方通报哈尔滨猪肉事件",
+        "num": 611125,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23"
       },
       {
-        "word": "C罗生涯991球",
-        "num": 593559,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23C%E7%BD%97%E7%94%9F%E6%B6%AF991%E7%90%83%23"
+        "word": "后会友期正片删光文王线",
+        "num": 447878,
+        "label": "热",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%AD%A3%E7%89%87%E5%88%A0%E5%85%89%E6%96%87%E7%8E%8B%E7%BA%BF%23"
       },
       {
-        "word": "中国首次迈入极高人类发展水平",
-        "num": 578260,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3%23"
-      },
-      {
-        "word": "复联5 滥用死亡",
-        "num": 559475,
+        "word": "统筹好近中远期发展",
+        "num": 342408,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E8%81%945%20%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BB%9F%E7%AD%B9%E5%A5%BD%E8%BF%91%E4%B8%AD%E8%BF%9C%E6%9C%9F%E5%8F%91%E5%B1%95%23"
       },
       {
-        "word": "甲亢哥弟弟沉迷中式零食吃不停",
-        "num": 551365,
+        "word": "一天三顿热饭把德国女友逼疯了",
+        "num": 161405,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%BC%9F%E5%BC%9F%E6%B2%89%E8%BF%B7%E4%B8%AD%E5%BC%8F%E9%9B%B6%E9%A3%9F%E5%90%83%E4%B8%8D%E5%81%9C%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86%23"
       },
       {
-        "word": "以军误击致联合国维和人员死亡",
-        "num": 522006,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%86%9B%E8%AF%AF%E5%87%BB%E8%87%B4%E8%81%94%E5%90%88%E5%9B%BD%E7%BB%B4%E5%92%8C%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1%23"
-      },
-      {
-        "word": "年度精品国剧",
-        "num": 511773,
+        "word": "智驾免费将成历史",
+        "num": 157599,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E9%A9%BE%E5%85%8D%E8%B4%B9%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23"
+      },
+      {
+        "word": "王大陆",
+        "num": 135963,
+        "label": "热",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%A4%A7%E9%99%86%23"
+      },
+      {
+        "word": "英伟达美股盘前大涨",
+        "num": 106047,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%BE%8E%E8%82%A1%E7%9B%98%E5%89%8D%E5%A4%A7%E6%B6%A8%23"
+      },
+      {
+        "word": "王楚然17年艺考已经是一脸星相",
+        "num": 86881,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B617%E5%B9%B4%E8%89%BA%E8%80%83%E5%B7%B2%E7%BB%8F%E6%98%AF%E4%B8%80%E8%84%B8%E6%98%9F%E7%9B%B8%23"
+      },
+      {
+        "word": "苹果收紧Apple账户限制",
+        "num": 86412,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23"
+      },
+      {
+        "word": "霍震霆卸任港奥委会会长霍启刚接棒",
+        "num": 81906,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E5%8D%B8%E4%BB%BB%E6%B8%AF%E5%A5%A5%E5%A7%94%E4%BC%9A%E4%BC%9A%E9%95%BF%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8E%A5%E6%A3%92%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2019,
-        "text": "中华人民共和国首艘国产航空母舰-山东号服役。",
-        "title": "山东号航空母舰",
-        "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8F%B7%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%88%B0"
+        "year": 2022,
+        "text": "2022年国际足联世界杯在卡塔尔闭幕，阿根廷在决赛正规时间踢至加时赛以3比3赛和后，于点球大战以4比2击败法国赢得冠军，是阿根廷继1986年后第三度于世界杯夺冠。",
+        "title": "2022年國際足協世界盃",
+        "url": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4%E5%9C%8B%E9%9A%9B%E8%B6%B3%E5%8D%94%E4%B8%96%E7%95%8C%E7%9B%83"
       },
       {
-        "year": 2014,
-        "text": "美国和古巴恢复中断近40年的外交关系。",
-        "title": "古巴—美國關係",
-        "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%B7%B4%E2%80%94%E7%BE%8E%E5%9C%8B%E9%97%9C%E4%BF%82"
+        "year": 2019,
+        "text": "香港一辆双层九巴在上水粉岭公路发生严重车祸，造成6死39人受伤。",
+        "title": "2019年",
+        "url": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4"
       },
       {
         "year": 2010,
-        "text": "突尼斯街头摊贩穆罕默德·布瓦吉吉及不满警方骚扰而自焚抗议，进而引发大规模反政府示威，最终迫使总统班·阿里下台。",
-        "title": "穆罕默德·布瓦吉吉",
-        "url": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%C2%B7%E5%B8%83%E7%93%A6%E5%90%89%E5%90%89"
+        "text": "茉莉花革命：原本一系列的抗议活动发展成为突尼斯全国性的示威游行，最终迫使统治23年的宰因·阿比丁·班·阿里政权倒台。",
+        "title": "茉莉花革命",
+        "url": "https://zh.wikipedia.org/wiki/%E8%8C%89%E8%8E%89%E8%8A%B1%E9%9D%A9%E5%91%BD"
       },
       {
-        "year": 2005,
-        "text": "香港世界贸易组织第六次部长级会议场外爆发2005年香港反对世贸游行冲突。",
-        "title": "世界貿易組織第六次部長級會議",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E8%B2%BF%E6%98%93%E7%B5%84%E7%B9%94%E7%AC%AC%E5%85%AD%E6%AC%A1%E9%83%A8%E9%95%B7%E7%B4%9A%E6%9C%83%E8%AD%B0"
+        "year": 2007,
+        "text": "澳门美高梅开幕。",
+        "title": "澳門美高梅",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%96%80%E7%BE%8E%E9%AB%98%E6%A2%85"
       },
       {
-        "year": 1998,
-        "text": "美国、英国针对伊拉克开始发动沙漠之狐行动。",
-        "title": "沙漠之狐行动",
-        "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E6%BC%A0%E4%B9%8B%E7%8B%90%E8%A1%8C%E5%8A%A8"
+        "year": 2002,
+        "text": "香港轻便铁路发生自1988年通车以来首宗出轨事故。",
+        "title": "香港輕鐵",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%BC%95%E9%90%B5"
       },
       {
-        "year": 1997,
-        "text": "Jorn Barger创造了术语网络日志（Weblog）。",
-        "title": "網誌",
-        "url": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E8%AA%8C"
+        "year": 1987,
+        "text": "程式设计师拉里·沃尔宣布其设计出编程语言Perl，并且把第一个版本发行到了comp.sources.misc新闻组之中。",
+        "title": "拉里·沃尔",
+        "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%87%8C%C2%B7%E6%B2%83%E5%B0%94"
       }
     ]
   }
