@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -39,8 +39,8 @@
     },
     "Microsoft.VisualStudioCode": {
       "ok": true,
-      "checkedAt": "2026-12-17",
-      "latest": "1.151.0"
+      "checkedAt": "2026-12-19",
+      "latest": "1.151.1"
     },
     "NetEase.UURemote": {
       "ok": true,
