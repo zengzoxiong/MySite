@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-22",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -19,8 +19,8 @@
     },
     "DigitalScholar.Zotero": {
       "ok": true,
-      "checkedAt": "2026-12-17",
-      "latest": "10.0.11"
+      "checkedAt": "2026-12-22",
+      "latest": "11.0"
     },
     "Inkscape.Inkscape": {
       "ok": true,
@@ -29,8 +29,8 @@
     },
     "Kingsoft.WPSOffice.CN": {
       "ok": true,
-      "checkedAt": "2026-11-11",
-      "latest": "12.1.0.29690"
+      "checkedAt": "2026-12-22",
+      "latest": "12.1.0.30321"
     },
     "Microsoft.PowerShell": {
       "ok": true,
@@ -69,8 +69,8 @@
     },
     "Tencent.WeChat.Universal": {
       "ok": true,
-      "checkedAt": "2026-12-18",
-      "latest": "4.2.1.57"
+      "checkedAt": "2026-12-22",
+      "latest": "4.2.2.8"
     },
     "astral-sh.uv": {
       "ok": true,
