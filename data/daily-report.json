@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sections": {
     "trending": [
       {
         "name": "anthropics/rattle",
         "url": "https://github.com/anthropics/rattle",
         "desc": "",
-        "stars": 29814,
+        "stars": 31488,
         "language": "Rust"
       },
       {
         "name": "the-shop/mitnc",
         "url": "https://github.com/the-shop/mitnc",
         "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "stars": 19658,
+        "stars": 21967,
         "language": ""
       },
       {
         "name": "jonathanmuller/NoModem",
         "url": "https://github.com/jonathanmuller/NoModem",
         "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a ",
-        "stars": 9589,
+        "stars": 10577,
         "language": "C"
-      },
-      {
-        "name": "Bndrwe/bob",
-        "url": "https://github.com/Bndrwe/bob",
-        "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-        "stars": 2827,
-        "language": "Python"
       },
       {
         "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-        "stars": 2686,
+        "stars": 3288,
         "language": "C++"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "stars": 3045,
+        "language": "Python"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "desc": "",
+        "stars": 2675,
+        "language": "Swift"
       },
       {
         "name": "SirilLM/siri-llm",
         "url": "https://github.com/SirilLM/siri-llm",
         "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-        "stars": 2511,
+        "stars": 2623,
         "language": "JavaScript"
       },
       {
         "name": "emberian/swarmholler",
         "url": "https://github.com/emberian/swarmholler",
         "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-        "stars": 2299,
+        "stars": 2429,
         "language": "Python"
       },
       {
         "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
         "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
         "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: ",
-        "stars": 2228,
+        "stars": 2234,
         "language": "Python"
       },
       {
         "name": "khanhduytran0/3uFPSync",
         "url": "https://github.com/khanhduytran0/3uFPSync",
         "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-        "stars": 1967,
-        "language": "Python"
-      },
-      {
-        "name": "TiElixir/blender-anything",
-        "url": "https://github.com/TiElixir/blender-anything",
-        "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-        "stars": 1862,
+        "stars": 2040,
         "language": "Python"
       }
     ],
     "hn": [
       {
-        "id": 50999227,
-        "title": "Opus 5.6 can't write a tokenizer",
-        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "hn": "https://news.ycombinator.com/item?id=50999227",
-        "score": 692,
-        "comments": 231
+        "id": 51012156,
+        "title": "Starship Caught",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "hn": "https://news.ycombinator.com/item?id=51012156",
+        "score": 836,
+        "comments": 474
       },
       {
-        "id": 50995718,
-        "title": "Opus 5.6 and Sonnet 5.6",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "hn": "https://news.ycombinator.com/item?id=50995718",
-        "score": 971,
-        "comments": 1142
+        "id": 51012951,
+        "title": "OpenRouter Introduces \"Verified ZDR\"",
+        "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "hn": "https://news.ycombinator.com/item?id=51012951",
+        "score": 292,
+        "comments": 114
       },
       {
-        "id": 50997088,
-        "title": "Don't cancel your subscriptions, open-source your traces",
-        "url": "https://www.jonat.li/writing/share-your-traces",
-        "hn": "https://news.ycombinator.com/item?id=50997088",
-        "score": 618,
-        "comments": 134
+        "id": 51008586,
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "hn": "https://news.ycombinator.com/item?id=51008586",
+        "score": 1220,
+        "comments": 249
       },
       {
-        "id": 51000311,
-        "title": "Cwaude's Constitution",
-        "url": "https://anthwopic.com/constitution-2026",
-        "hn": "https://news.ycombinator.com/item?id=51000311",
-        "score": 23,
-        "comments": 2
+        "id": 51008888,
+        "title": "Tell HN: Upvote interesting stories on /newest",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "hn": "https://news.ycombinator.com/item?id=51008888",
+        "score": 342,
+        "comments": 39
       },
       {
-        "id": 50996047,
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "url": "https://commontraces.org/",
-        "hn": "https://news.ycombinator.com/item?id=50996047",
-        "score": 425,
-        "comments": 46
+        "id": 51011848,
+        "title": "I do not consent to be governed by AI corporations",
+        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+        "hn": "https://news.ycombinator.com/item?id=51011848",
+        "score": 277,
+        "comments": 85
       },
       {
-        "id": 50999634,
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "hn": "https://news.ycombinator.com/item?id=50999634",
-        "score": 47,
-        "comments": 5
+        "id": 50998293,
+        "title": "New York governor vetoes threat to the open web",
+        "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+        "hn": "https://news.ycombinator.com/item?id=50998293",
+        "score": 235,
+        "comments": 49
       },
       {
-        "id": 50999318,
-        "title": "Apple Container",
-        "url": "https://github.com/apple/container",
-        "hn": "https://news.ycombinator.com/item?id=50999318",
-        "score": 83,
-        "comments": 18
+        "id": 51012173,
+        "title": "Google got Gemini back to the frontier",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "hn": "https://news.ycombinator.com/item?id=51012173",
+        "score": 187,
+        "comments": 65
       },
       {
-        "id": 50993391,
-        "title": "Pi Roam",
-        "url": "https://pi.dev/roam",
-        "hn": "https://news.ycombinator.com/item?id=50993391",
-        "score": 698,
-        "comments": 200
+        "id": 51014479,
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "url": "https://mistral.ai/pricing/",
+        "hn": "https://news.ycombinator.com/item?id=51014479",
+        "score": 69,
+        "comments": 13
       },
       {
-        "id": 50994007,
-        "title": "Google Antigravity on Android and iOS",
-        "url": "https://antigravity.google/blog/antigravity-mobile/",
-        "hn": "https://news.ycombinator.com/item?id=50994007",
-        "score": 376,
-        "comments": 127
+        "id": 51015197,
+        "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+        "url": "https://tellviolet.com/",
+        "hn": "https://news.ycombinator.com/item?id=51015197",
+        "score": 34,
+        "comments": 6
       },
       {
-        "id": 50997263,
-        "title": "macOS Golden Gate 27.3.1 Released",
-        "url": "https://support.apple.com/en-us/150285",
-        "hn": "https://news.ycombinator.com/item?id=50997263",
-        "score": 100,
-        "comments": 61
+        "id": 51006486,
+        "title": "Linux on Apple Silicon M1-M6",
+        "url": "https://aurorasilicon.org/",
+        "hn": "https://news.ycombinator.com/item?id=51006486",
+        "score": 712,
+        "comments": 606
       }
     ],
     "hf_models": [
@@ -161,171 +161,171 @@
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "task": "image-text-to-text",
-        "downloads": 24547,
-        "likes": 2228
-      },
-      {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "task": "image-text-to-text",
-        "downloads": 134345,
-        "likes": 4544
+        "downloads": 29753,
+        "likes": 2390
       },
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "task": "image-text-to-text",
-        "downloads": 24309,
-        "likes": 1327
+        "downloads": 36579,
+        "likes": 1489
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "task": "image-text-to-text",
+        "downloads": 152991,
+        "likes": 4700
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 455790,
-        "likes": 11115
-      },
-      {
-        "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-        "task": "image-text-to-text",
-        "downloads": 6537,
-        "likes": 820
+        "downloads": 475674,
+        "likes": 11289
       },
       {
         "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "task": "text-generation",
-        "downloads": 7907,
-        "likes": 736
+        "downloads": 11344,
+        "likes": 838
+      },
+      {
+        "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "task": "image-text-to-text",
+        "downloads": 7771,
+        "likes": 867
       },
       {
         "id": "apple/FLiTo",
         "url": "https://huggingface.co/apple/FLiTo",
         "task": "image-to-3d",
-        "downloads": 0,
-        "likes": 772
+        "downloads": 68196,
+        "likes": 858
       },
       {
         "id": "LoyalAI/loyal-6gb",
         "url": "https://huggingface.co/LoyalAI/loyal-6gb",
         "task": "text-generation",
-        "downloads": 302373,
-        "likes": 741
+        "downloads": 340642,
+        "likes": 822
       },
       {
         "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 1540448,
-        "likes": 638
+        "downloads": 2018639,
+        "likes": 731
       },
       {
-        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
         "task": "image-text-to-text",
-        "downloads": 16469910,
-        "likes": 4625
+        "downloads": 2160199,
+        "likes": 803
       }
     ],
     "weibo": [
       {
-        "word": "女友癌症去世他逃跑愧疚十年",
-        "num": 1279380,
+        "word": "中国半导体行业协会呼吁反制",
+        "num": 1117502,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6%23"
+      },
+      {
+        "word": "小孩最大的挫折可能来自父母",
+        "num": 831252,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%AD%A9%E6%9C%80%E5%A4%A7%E7%9A%84%E6%8C%AB%E6%8A%98%E5%8F%AF%E8%83%BD%E6%9D%A5%E8%87%AA%E7%88%B6%E6%AF%8D%23"
+      },
+      {
+        "word": "我国邮政快递市场规模持续壮大",
+        "num": 663795,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%82%AE%E6%94%BF%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E8%A7%84%E6%A8%A1%E6%8C%81%E7%BB%AD%E5%A3%AE%E5%A4%A7%23"
+      },
+      {
+        "word": "浏阳烟花厂爆炸57栋工库房连环爆",
+        "num": 478603,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%8F%8B%E7%99%8C%E7%97%87%E5%8E%BB%E4%B8%96%E4%BB%96%E9%80%83%E8%B7%91%E6%84%A7%E7%96%9A%E5%8D%81%E5%B9%B4%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B857%E6%A0%8B%E5%B7%A5%E5%BA%93%E6%88%BF%E8%BF%9E%E7%8E%AF%E7%88%86%23"
       },
       {
-        "word": "耐克终止与杜兰特合作",
-        "num": 1007018,
+        "word": "女子存款少1700元涉事行长已道歉",
+        "num": 336812,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E6%B6%89%E4%BA%8B%E8%A1%8C%E9%95%BF%E5%B7%B2%E9%81%93%E6%AD%89%23"
       },
       {
-        "word": "蛟龙号升级后完成7000米级海试",
-        "num": 940781,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%9B%9F%E9%BE%99%E5%8F%B7%E5%8D%87%E7%BA%A7%E5%90%8E%E5%AE%8C%E6%88%907000%E7%B1%B3%E7%BA%A7%E6%B5%B7%E8%AF%95%23"
+        "word": "王楚然 出圈",
+        "num": 315208,
+        "label": "热",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%20%E5%87%BA%E5%9C%88%23"
       },
       {
-        "word": "冬至",
-        "num": 908754,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E8%87%B3%23"
+        "word": "逼生3胎男子称心疼妻子熬夜上班",
+        "num": 289763,
+        "label": "热",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD%23"
       },
       {
-        "word": "甲亢哥取消东京直播后发中国行内容",
-        "num": 603679,
+        "word": "美国芯片管制遭盟友抵制",
+        "num": 203254,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%8F%96%E6%B6%88%E4%B8%9C%E4%BA%AC%E7%9B%B4%E6%92%AD%E5%90%8E%E5%8F%91%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%86%85%E5%AE%B9%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E9%81%AD%E7%9B%9F%E5%8F%8B%E6%8A%B5%E5%88%B6%23"
       },
       {
-        "word": "女童误饮液体身亡父亲承认过错",
-        "num": 565945,
+        "word": "李乃文成毅走戏两个人吵美了",
+        "num": 189522,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E7%88%B6%E4%BA%B2%E6%89%BF%E8%AE%A4%E8%BF%87%E9%94%99%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B9%83%E6%96%87%E6%88%90%E6%AF%85%E8%B5%B0%E6%88%8F%E4%B8%A4%E4%B8%AA%E4%BA%BA%E5%90%B5%E7%BE%8E%E4%BA%86%23"
       },
       {
-        "word": "DeepSeek将向普通用户收费",
-        "num": 537742,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23"
-      },
-      {
-        "word": "东京楼市崩了",
-        "num": 504141,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E4%BA%AC%E6%A5%BC%E5%B8%82%E5%B4%A9%E4%BA%86%23"
-      },
-      {
-        "word": "贾玲回归录制王牌对王牌",
-        "num": 461911,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E5%9B%9E%E5%BD%92%E5%BD%95%E5%88%B6%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%23"
-      },
-      {
-        "word": "执金钗 嫁金钗",
-        "num": 445678,
-        "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%89%A7%E9%87%91%E9%92%97%20%E5%AB%81%E9%87%91%E9%92%97%23"
+        "word": "追觅年收入400亿怎么就崩了",
+        "num": 172728,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%BD%E8%A7%85%E5%B9%B4%E6%94%B6%E5%85%A5400%E4%BA%BF%E6%80%8E%E4%B9%88%E5%B0%B1%E5%B4%A9%E4%BA%86%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2022,
-        "text": "乌克兰游戏开发商叶若夫·沃洛迪米尔·阿纳托利约维奇（英语：Yezhov Volodymyr Anatoliyovych）在巴赫姆特战役时被杀。俄国富豪弗拉基米尔·布丹诺夫（Vladimir Budanov）被人发现在印度拉雅加达酒店房内猝逝，两日后帕维尔·安托夫（英语：Pavel",
-        "title": "巴赫穆特戰役",
-        "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%B5%AB%E7%A9%86%E7%89%B9%E6%88%B0%E5%BD%B9"
-      },
-      {
-        "year": 2020,
-        "text": "梅特克尔大屠杀（英语：Metekel Massacre）在埃塞俄比亚梅特克尔地区（英语：Metekel Zone）发生，埃塞俄比亚人权委员会（英语：Ethiopian Human Rights Commission）报告有100人死亡。",
-        "title": "埃塞俄比亚",
-        "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%A1%9E%E4%BF%84%E6%AF%94%E4%BA%9A"
-      },
-      {
         "year": 2018,
-        "text": "印度尼西亚喀拉喀托火山喷发引发的海啸造成至少430人死亡、近千人受伤。",
-        "title": "喀拉喀托火山",
-        "url": "https://zh.wikipedia.org/wiki/%E5%96%80%E6%8B%89%E5%96%80%E6%89%98%E7%81%AB%E5%B1%B1"
+        "text": "跨刻赤海峡连接刻赤半岛至塔曼半岛的克里米亚大桥全线通车。",
+        "title": "刻赤海峽",
+        "url": "https://zh.wikipedia.org/wiki/%E5%88%BB%E8%B5%A4%E6%B5%B7%E5%B3%BD"
       },
       {
-        "year": 2017,
-        "text": "联合国安理会针对朝鲜的第2397号决议获得一致通过。",
+        "year": 2016,
+        "text": "联合国安全理事会通过第2334号决议，要求以色列停止改建造及扩建屯垦区、输入以色列屯垦者、没收土地、拆毁房屋，以及驱离巴勒斯坦人民等改变以巴两国领土构成的手段，同时也谴责巴勒斯坦包含恐怖主义、挑衅，及破坏等所有侵害人民的行为。",
         "title": "联合国安全理事会",
         "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A"
       },
       {
-        "year": 2017,
-        "text": "美国唐纳德·特朗普总统签署2017年减税和就业法案。",
-        "title": "唐納·川普",
-        "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E7%B4%8D%C2%B7%E5%B7%9D%E6%99%AE"
+        "year": 2015,
+        "text": "索马里、塔吉克斯坦和文莱政府宣布禁止庆祝圣诞节，违者最高可判处五年监禁。",
+        "title": "索马里",
+        "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E9%A9%AC%E9%87%8C"
       },
       {
-        "year": 2016,
-        "text": "一项研究发现rVSV-ZEBOV疫苗针对埃博拉病毒的有效率为70%至100%，从而使其成为第一种经过验证的针对该疾病的疫苗。",
-        "title": "RVSV-ZEBOV",
-        "url": "https://zh.wikipedia.org/wiki/RVSV-ZEBOV"
+        "year": 2009,
+        "text": "巴基斯坦最高法院命令政府承认海吉拉作为一个独特的性别。",
+        "title": "巴基斯坦最高法院",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2"
+      },
+      {
+        "year": 2007,
+        "text": "尼泊尔王国的临时议会宣布罢黜沙阿王朝国王贾南德拉·比尔·比克拉姆·沙阿并废止240年历史君主政体。",
+        "title": "尼泊爾王國",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B"
+      },
+      {
+        "year": 2005,
+        "text": "联合国安全理事会通过第1737号决议禁止对伊朗进行与浓缩铀有关技术及原料的出入、重水式反应堆及弹道导弹运送等行动，以制裁该国的浓缩铀研究。",
+        "title": "联合国安全理事会",
+        "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A"
       }
     ]
   }
