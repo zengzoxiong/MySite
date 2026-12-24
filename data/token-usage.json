@@ -2808,7 +2808,7 @@
      "total": 6506850
     },
     {
-     "id": "Gemini Helium",
+     "id": "Gemini 4 Helium",
      "inCache": 1169029,
      "inFresh": 1195421,
      "out": 15161,
@@ -2820,7 +2820,7 @@
    "date": "2026-12-21",
    "models": [
     {
-     "id": "Gemini Helium",
+     "id": "Gemini 4 Helium",
      "inCache": 39251654,
      "inFresh": 12388784,
      "out": 317777,
@@ -2846,7 +2846,7 @@
    "date": "2026-12-22",
    "models": [
     {
-     "id": "Gemini Helium",
+     "id": "Gemini 4 Helium",
      "inCache": 18917833,
      "inFresh": 4456569,
      "out": 87591,
@@ -2872,7 +2872,7 @@
    "date": "2026-12-23",
    "models": [
     {
-     "id": "Gemini Helium",
+     "id": "Gemini 4 Helium",
      "inCache": 87484079,
      "inFresh": 5429876,
      "out": 631035,
