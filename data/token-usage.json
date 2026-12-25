@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。CC-Switch 中与 ZCode 库重复的 zcode_session 源不计入。",
  "sources": [
   "ZCode 本地会话库（~/.zcode/cli/db/db.sqlite）",
@@ -2898,18 +2898,51 @@
    "date": "2026-12-24",
    "models": [
     {
-     "id": "glm-5.3-flash",
-     "inCache": 450240,
-     "inFresh": 151963,
-     "out": 1937,
-     "total": 604140
+     "id": "Gemini 4 Neon",
+     "inCache": 34058881,
+     "inFresh": 2239488,
+     "out": 361661,
+     "total": 36660030
     },
     {
+     "id": "Gemini 4 Helium",
+     "inCache": 9939372,
+     "inFresh": 1333244,
+     "out": 77248,
+     "total": 11349864
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 2807872,
+     "inFresh": 162429,
+     "out": 6015,
+     "total": 2976316
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "models": [
+    {
      "id": "Gemini 4 Neon",
-     "inCache": 0,
-     "inFresh": 115651,
-     "out": 1260,
-     "total": 116911
+     "inCache": 80343870,
+     "inFresh": 8926762,
+     "out": 998814,
+     "total": 90269446
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 2196416,
+     "inFresh": 293232,
+     "out": 12286,
+     "total": 2501934
+    },
+    {
+     "id": "Gemini 4 Helium",
+     "inCache": 1306367,
+     "inFresh": 248789,
+     "out": 12172,
+     "total": 1567328
     }
    ]
   }
