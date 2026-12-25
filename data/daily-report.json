@@ -1,331 +1,331 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sections": {
     "trending": [
       {
         "name": "the-shop/mitnc",
         "url": "https://github.com/the-shop/mitnc",
         "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "stars": 24083,
+        "stars": 24690,
         "language": ""
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 4793,
+        "language": "Go"
       },
       {
         "name": "21ar/open-ui",
         "url": "https://github.com/21ar/open-ui",
         "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-        "stars": 4219,
-        "language": "Python"
-      },
-      {
-        "name": "Bndrwe/bob",
-        "url": "https://github.com/Bndrwe/bob",
-        "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-        "stars": 3828,
+        "stars": 4609,
         "language": "Python"
       },
       {
         "name": "PycKamil/skyfall",
         "url": "https://github.com/PycKamil/skyfall",
         "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-        "stars": 2644,
+        "stars": 2917,
         "language": "Swift"
       },
       {
-        "name": "Taichu-AI/ZDTaichu5.1-4B",
-        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-        "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-        "stars": 2518,
-        "language": "Python"
-      },
-      {
-        "name": "khanhduytran0/3uFPSync",
-        "url": "https://github.com/khanhduytran0/3uFPSync",
-        "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-        "stars": 2155,
-        "language": "Python"
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 2616,
+        "language": "Rust"
       },
       {
         "name": "cvhris144/uncensored-ai-photo-video-generators",
         "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
         "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-        "stars": 2016,
+        "stars": 2560,
         "language": ""
+      },
+      {
+        "name": "khanhduytran0/3uFPSync",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "stars": 2180,
+        "language": "Python"
       },
       {
         "name": "Sudhendra/pretrain-index",
         "url": "https://github.com/Sudhendra/pretrain-index",
         "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stars": 1796,
+        "stars": 1809,
         "language": "TypeScript"
-      },
-      {
-        "name": "vunokfertoas/codex-jailbreak",
-        "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-        "stars": 1555,
-        "language": "Python"
       },
       {
         "name": "RitOnchain/opentick",
         "url": "https://github.com/RitOnchain/opentick",
         "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-        "stars": 1532,
+        "stars": 1625,
         "language": "HTML"
+      },
+      {
+        "name": "vunokfertoas/codex-jailbreak",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak",
+        "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+        "stars": 1577,
+        "language": "Python"
       }
     ],
     "hn": [
       {
-        "id": 51027595,
-        "title": "Open-source AI backers are organizing for a Washington fight",
-        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "hn": "https://news.ycombinator.com/item?id=51027595",
-        "score": 824,
-        "comments": 296
+        "id": 51052051,
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "hn": "https://news.ycombinator.com/item?id=51052051",
+        "score": 574,
+        "comments": 181
       },
       {
-        "id": 50991550,
-        "title": "Getting Started with Open Models",
-        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "hn": "https://news.ycombinator.com/item?id=50991550",
-        "score": 532,
-        "comments": 65
+        "id": 51054657,
+        "title": "IEEE Commemorates 150 Years of the Telephone",
+        "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "hn": "https://news.ycombinator.com/item?id=51054657",
+        "score": 12,
+        "comments": 0
       },
       {
-        "id": 51041924,
-        "title": "Backdoor in upstream anacron since Dec 2025",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "hn": "https://news.ycombinator.com/item?id=51041924",
-        "score": 198,
-        "comments": 37
+        "id": 51053272,
+        "title": "I Built a Ruby Compiler",
+        "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "hn": "https://news.ycombinator.com/item?id=51053272",
+        "score": 71,
+        "comments": 50
       },
       {
-        "id": 51043148,
-        "title": "A full 0-click AirDrop chain from a TLS bug",
-        "url": "https://calif.io/research/airdrop",
-        "hn": "https://news.ycombinator.com/item?id=51043148",
-        "score": 65,
-        "comments": 6
+        "id": 51050669,
+        "title": "Inference Cooperative",
+        "url": "https://docs.inference.coop/",
+        "hn": "https://news.ycombinator.com/item?id=51050669",
+        "score": 260,
+        "comments": 95
       },
       {
-        "id": 51039008,
-        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "hn": "https://news.ycombinator.com/item?id=51039008",
-        "score": 381,
-        "comments": 182
+        "id": 51052363,
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "hn": "https://news.ycombinator.com/item?id=51052363",
+        "score": 85,
+        "comments": 1
       },
       {
-        "id": 51042528,
-        "title": "Roc is sans-io",
-        "url": "https://arjunbajaj.com/roc-is-sans-io/",
-        "hn": "https://news.ycombinator.com/item?id=51042528",
-        "score": 66,
-        "comments": 14
+        "id": 51053147,
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51053147",
+        "hn": "https://news.ycombinator.com/item?id=51053147",
+        "score": 63,
+        "comments": 130
       },
       {
-        "id": 51040075,
-        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-        "hn": "https://news.ycombinator.com/item?id=51040075",
-        "score": 168,
-        "comments": 69
+        "id": 51053511,
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "url": "https://github.com/daedlock/hyperbox",
+        "hn": "https://news.ycombinator.com/item?id=51053511",
+        "score": 80,
+        "comments": 23
       },
       {
-        "id": 51036098,
-        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "hn": "https://news.ycombinator.com/item?id=51036098",
-        "score": 615,
-        "comments": 978
+        "id": 51051998,
+        "title": "World's largest telescope dome perform its first half-turn",
+        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "hn": "https://news.ycombinator.com/item?id=51051998",
+        "score": 50,
+        "comments": 7
       },
       {
-        "id": 51043687,
-        "title": "Ombrine – a web browser written from scratch in Go",
-        "url": "https://github.com/ombrine/ombrine",
-        "hn": "https://news.ycombinator.com/item?id=51043687",
-        "score": 13,
-        "comments": 13
+        "id": 51049767,
+        "title": "Post-Millennium Problem 1",
+        "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+        "hn": "https://news.ycombinator.com/item?id=51049767",
+        "score": 75,
+        "comments": 26
       },
       {
-        "id": 51030842,
-        "title": "The hard problem of consciousness doesn't correlate with anything",
-        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "hn": "https://news.ycombinator.com/item?id=51030842",
-        "score": 139,
-        "comments": 227
+        "id": 51054158,
+        "title": "End of an Era",
+        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "hn": "https://news.ycombinator.com/item?id=51054158",
+        "score": 29,
+        "comments": 4
       }
     ],
     "hf_models": [
       {
-        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "task": "image-text-to-text",
-        "downloads": 38728,
-        "likes": 2679
-      },
-      {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "task": "image-text-to-text",
-        "downloads": 54301,
-        "likes": 1782
+        "downloads": 64525,
+        "likes": 1923
       },
       {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "task": "image-text-to-text",
-        "downloads": 195267,
-        "likes": 4999
-      },
-      {
-        "id": "Qwen/Qwen4-35B-A3B",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "task": "image-text-to-text",
-        "downloads": 516189,
-        "likes": 11612
+        "downloads": 47052,
+        "likes": 2777
       },
       {
         "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "task": "text-generation",
-        "downloads": 16410,
-        "likes": 1018
+        "downloads": 18818,
+        "likes": 1091
       },
       {
         "id": "zai-org/GLM-5.4",
         "url": "https://huggingface.co/zai-org/GLM-5.4",
         "task": "text-generation",
-        "downloads": 4275,
-        "likes": 770
+        "downloads": 9103,
+        "likes": 856
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "task": "image-text-to-text",
+        "downloads": 210061,
+        "likes": 5098
+      },
+      {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "task": "image-text-to-text",
+        "downloads": 536454,
+        "likes": 11719
       },
       {
         "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "task": "image-text-to-text",
-        "downloads": 2784389,
-        "likes": 901
-      },
-      {
-        "id": "apple/FLiTo",
-        "url": "https://huggingface.co/apple/FLiTo",
-        "task": "image-to-3d",
-        "downloads": 83371,
-        "likes": 987
+        "downloads": 3129709,
+        "likes": 959
       },
       {
         "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
         "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
         "task": "image-text-to-text",
-        "downloads": 3311434,
-        "likes": 1015
+        "downloads": 3696798,
+        "likes": 1099
       },
       {
-        "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-        "task": "image-text-to-text",
-        "downloads": 9847,
-        "likes": 964
+        "id": "apple/FLiTo",
+        "url": "https://huggingface.co/apple/FLiTo",
+        "task": "image-to-3d",
+        "downloads": 91089,
+        "likes": 1023
+      },
+      {
+        "id": "FermionResearch/Neutrino-2",
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "task": "text-generation",
+        "downloads": 5666,
+        "likes": 423
       }
     ],
     "weibo": [
       {
-        "word": "卫健局介入15岁少年做CT摔落后身亡",
-        "num": 907550,
+        "word": "后会友期节目组太傲慢了",
+        "num": 841933,
         "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23"
       },
       {
-        "word": "和父母同住免费的才是最贵的",
-        "num": 677274,
+        "word": "人民日报评上海打车新规",
+        "num": 618382,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%92%8C%E7%88%B6%E6%AF%8D%E5%90%8C%E4%BD%8F%E5%85%8D%E8%B4%B9%E7%9A%84%E6%89%8D%E6%98%AF%E6%9C%80%E8%B4%B5%E7%9A%84%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23"
       },
       {
-        "word": "2026年这些纪录被刷新",
-        "num": 528274,
+        "word": "我是家乡代言人",
+        "num": 471609,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA%23"
       },
       {
-        "word": "王楚然星光大赏邀请函就是午餐肉",
-        "num": 451159,
+        "word": "罗文姬女士85岁仍是韩剧一线",
+        "num": 205578,
+        "label": "热",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BD%97%E6%96%87%E5%A7%AC%E5%A5%B3%E5%A3%AB85%E5%B2%81%E4%BB%8D%E6%98%AF%E9%9F%A9%E5%89%A7%E4%B8%80%E7%BA%BF%23"
+      },
+      {
+        "word": "泸州地震",
+        "num": 100939,
         "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%82%80%E8%AF%B7%E5%87%BD%E5%B0%B1%E6%98%AF%E5%8D%88%E9%A4%90%E8%82%89%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87%23"
       },
       {
-        "word": "PEL补偿方案",
-        "num": 440762,
+        "word": "厉娜 想和好",
+        "num": 100828,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E6%83%B3%E5%92%8C%E5%A5%BD%23"
       },
       {
-        "word": "易立竞 青稚",
-        "num": 246597,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%AB%8B%E7%AB%9E%20%E9%9D%92%E7%A8%9A%23"
-      },
-      {
-        "word": "村支书婚内出轨起诉抚养3非婚生子女",
-        "num": 245571,
+        "word": "麦当劳回应河南餐厅暂停营业",
+        "num": 100377,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E5%A9%9A%E5%86%85%E5%87%BA%E8%BD%A8%E8%B5%B7%E8%AF%89%E6%8A%9A%E5%85%BB3%E9%9D%9E%E5%A9%9A%E7%94%9F%E5%AD%90%E5%A5%B3%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23"
       },
       {
-        "word": "儿子一句吃吧妈妈让人泪崩",
-        "num": 245070,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%84%BF%E5%AD%90%E4%B8%80%E5%8F%A5%E5%90%83%E5%90%A7%E5%A6%88%E5%A6%88%E8%AE%A9%E4%BA%BA%E6%B3%AA%E5%B4%A9%23"
-      },
-      {
-        "word": "杜兰特晒亚当斯被法尔锁喉照",
-        "num": 242911,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%9C%E5%85%B0%E7%89%B9%E6%99%92%E4%BA%9A%E5%BD%93%E6%96%AF%E8%A2%AB%E6%B3%95%E5%B0%94%E9%94%81%E5%96%89%E7%85%A7%23"
-      },
-      {
-        "word": "后会友期大结局提前",
-        "num": 242200,
+        "word": "22岁离世女生是经管优秀毕业生",
+        "num": 91818,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E6%8F%90%E5%89%8D%23"
+        "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E7%A6%BB%E4%B8%96%E5%A5%B3%E7%94%9F%E6%98%AF%E7%BB%8F%E7%AE%A1%E4%BC%98%E7%A7%80%E6%AF%95%E4%B8%9A%E7%94%9F%23"
+      },
+      {
+        "word": "一部部剧带火一座座城",
+        "num": 91549,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E9%83%A8%E9%83%A8%E5%89%A7%E5%B8%A6%E7%81%AB%E4%B8%80%E5%BA%A7%E5%BA%A7%E5%9F%8E%23"
+      },
+      {
+        "word": "马斯克称2027年AI超越人类",
+        "num": 91248,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B02027%E5%B9%B4AI%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2024,
-        "text": "阿塞拜疆航空一架巴航工业E190客机在哈萨克曼吉斯套州阿克套坠毁，造成至少38人死亡、29人受伤。",
-        "title": "阿塞拜疆航空",
-        "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A1%9E%E6%8B%9C%E7%96%86%E8%88%AA%E7%A9%BA"
+        "year": 2025,
+        "text": "以色列与索马里兰建立外交关系，成为首个承认该国的联合国会员国。",
+        "title": "索马里兰",
+        "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E9%A9%AC%E9%87%8C%E5%85%B0"
       },
       {
-        "year": 2021,
-        "text": "美国国家航空航天局和欧洲空间局的詹姆斯·韦伯太空望远镜自法属圭亚那太空中心发射升空。",
-        "title": "美国国家航空航天局",
-        "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
+        "year": 2022,
+        "text": "中华人民共和国国家卫生健康委员会发布公告，将严重特殊传染性肺炎在中国大陆之名称由“新型冠状病毒肺炎”更名为“新型冠状病毒感染”，并解除对其采取之甲类传染病预防、控制措施。",
+        "title": "2019冠状病毒病",
+        "url": "https://zh.wikipedia.org/wiki/2019%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E7%97%85"
       },
       {
-        "year": 2014,
-        "text": "台湾的桃园县升格为直辖市，新都市名订定为桃园市。",
-        "title": "桃園縣",
-        "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E7%B8%A3"
+        "year": 2019,
+        "text": "呼吸与重症医学科医生张继先上报不明原因肺炎，人类首次发现严重特殊传染性肺炎。",
+        "title": "张继先",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E7%BB%A7%E5%85%88"
       },
       {
-        "year": 2010,
-        "text": "台湾的台北县、台中县市、台南县市及高雄县市升格为直辖市，新都市名订定为新北市、台中市、台南市、高雄市。",
-        "title": "臺灣",
-        "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3"
+        "year": 2019,
+        "text": "日环食，该日食从沙特阿拉伯东部省北部在日出时最先看到此次日环食，随后月球伪本影向东南移动，划过阿拉伯半岛、阿拉伯海、印度南部、斯里兰卡北部、孟加拉湾后，在印尼苏门答腊岛和巴东岛之间的海峡达到最大食分。此后伪本影将转向东北移动，穿过马来群岛进入太平洋，在日落前不久覆盖关岛和北马里亚",
+        "title": "沙特阿拉伯",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E7%89%B9%E9%98%BF%E6%8B%89%E4%BC%AF"
       },
       {
-        "year": 2009,
-        "text": "一场大火烧毁了朗福德19世纪的圣梅尔主教座堂，它被认为是爱尔兰中部地区的“旗舰大教堂”。",
-        "title": "朗福德",
-        "url": "https://zh.wikipedia.org/wiki/%E6%9C%97%E7%A6%8F%E5%BE%B7"
+        "year": 2006,
+        "text": "台湾恒春发生里氏7.0级地震，造成2人死亡，42人受伤。",
+        "title": "恆春鎮",
+        "url": "https://zh.wikipedia.org/wiki/%E6%81%86%E6%98%A5%E9%8E%AE"
       },
       {
-        "year": 2005,
-        "text": "日本山形县东田川郡的一列JR东日本羽越本线特急电车发生出轨事故，造成5人死亡，33人受伤。",
-        "title": "山形县",
-        "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%8E%BF"
+        "year": 2004,
+        "text": "印度尼西亚苏门答腊外海发生MW 9.1大地震，造成超过22.9万人死亡。",
+        "title": "蘇門答臘島",
+        "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E9%96%80%E7%AD%94%E8%87%98%E5%B3%B6"
       }
     ]
   }
