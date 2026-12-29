@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-29",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -49,8 +49,8 @@
     },
     "Obsidian.Obsidian": {
       "ok": true,
-      "checkedAt": "2026-11-13",
-      "latest": "1.15.1"
+      "checkedAt": "2026-12-29",
+      "latest": "1.16.2"
     },
     "OpenJS.NodeJS.LTS": {
       "ok": true,
