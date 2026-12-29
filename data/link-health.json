@@ -1,8 +1,8 @@
 {
   "counts": {
     "total": 62,
-    "ok": 57,
-    "suspect": 3,
+    "ok": 56,
+    "suspect": 4,
     "dead": 2
   },
   "results": {
@@ -434,11 +434,11 @@
       "checkedAt": "2026-12-01"
     },
     "https://www.jztheme.com/": {
-      "status": 200,
-      "reason": "http",
-      "state": "ok",
+      "status": 0,
+      "reason": "net",
+      "state": "suspect",
       "finalUrl": "",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-29"
     }
   }
 }
