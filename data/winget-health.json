@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -69,8 +69,8 @@
     },
     "Tencent.WeChat.Universal": {
       "ok": true,
-      "checkedAt": "2026-12-24",
-      "latest": "4.2.2.13"
+      "checkedAt": "2026-12-30",
+      "latest": "4.2.2.16"
     },
     "astral-sh.uv": {
       "ok": true,
