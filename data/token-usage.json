@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。CC-Switch 中与 ZCode 库重复的 zcode_session 源不计入。",
  "sources": [
   "ZCode 本地会话库（~/.zcode/cli/db/db.sqlite）",
@@ -2962,18 +2962,117 @@
    "date": "2026-12-27",
    "models": [
     {
-     "id": "Gemini 4 Neon",
-     "inCache": 731737,
-     "inFresh": 131853,
-     "out": 2983,
-     "total": 866573
+     "id": "glm-5.4",
+     "inCache": 89922560,
+     "inFresh": 3123638,
+     "out": 573233,
+     "total": 93619431
     },
     {
-     "id": "glm-5.4",
-     "inCache": 419712,
-     "inFresh": 189459,
-     "out": 2505,
-     "total": 611676
+     "id": "Gemini 4 Neon",
+     "inCache": 41977507,
+     "inFresh": 3820198,
+     "out": 513716,
+     "total": 46311421
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 0,
+     "inFresh": 169826,
+     "out": 900,
+     "total": 170726
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 121119998,
+     "inFresh": 5272681,
+     "out": 878352,
+     "total": 127271031
+    },
+    {
+     "id": "Claude Sonnet5.5",
+     "inCache": 334929,
+     "inFresh": 314446,
+     "out": 2282,
+     "total": 651657
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 163174526,
+     "inFresh": 6235765,
+     "out": 1342546,
+     "total": 170752837
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "inCache": 34912384,
+     "inFresh": 2030225,
+     "out": 149625,
+     "total": 37092234
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 12242752,
+     "inFresh": 596999,
+     "out": 62587,
+     "total": 12902338
+    },
+    {
+     "id": "Hy4",
+     "inCache": 9188480,
+     "inFresh": 325071,
+     "out": 70844,
+     "total": 9584395
+    },
+    {
+     "id": "Claude Sonnet5.5",
+     "inCache": 7743008,
+     "inFresh": 528460,
+     "out": 41574,
+     "total": 8313042
+    },
+    {
+     "id": "Hy4.1 flash",
+     "inCache": 236800,
+     "inFresh": 59279,
+     "out": 3132,
+     "total": 299211
+    },
+    {
+     "id": "Gemini 4 Helium",
+     "inCache": 0,
+     "inFresh": 33256,
+     "out": 92,
+     "total": 33348
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "models": [
+    {
+     "id": "Hy4",
+     "inCache": 1374208,
+     "inFresh": 183356,
+     "out": 6664,
+     "total": 1564228
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 859520,
+     "inFresh": 92862,
+     "out": 22727,
+     "total": 975109
     }
    ]
   }
