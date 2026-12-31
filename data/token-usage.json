@@ -3061,18 +3061,39 @@
    "date": "2026-12-30",
    "models": [
     {
+     "id": "Gemini 4 Neon",
+     "inCache": 64050612,
+     "inFresh": 3510590,
+     "out": 798879,
+     "total": 68360081
+    },
+    {
+     "id": "kimi-k3.2-flash",
+     "inCache": 8224768,
+     "inFresh": 587973,
+     "out": 87372,
+     "total": 8900113
+    },
+    {
      "id": "Hy4",
-     "inCache": 1374208,
-     "inFresh": 183356,
-     "out": 6664,
-     "total": 1564228
+     "inCache": 4327424,
+     "inFresh": 375765,
+     "out": 41777,
+     "total": 4744966
     },
     {
      "id": "glm-5.3-flash",
-     "inCache": 859520,
-     "inFresh": 92862,
-     "out": 22727,
-     "total": 975109
+     "inCache": 2622016,
+     "inFresh": 198870,
+     "out": 32119,
+     "total": 2853005
+    },
+    {
+     "id": "deepseek-v4-pro",
+     "inCache": 0,
+     "inFresh": 1586,
+     "out": 52,
+     "total": 1638
     }
    ]
   }
