@@ -1,11 +1,11 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "packages": {
     "7zip.7zip": {
       "ok": true,
-      "checkedAt": "2026-11-07",
-      "latest": "26.06"
+      "checkedAt": "2026-12-31",
+      "latest": "26.07"
     },
     "ClashVergeRev.ClashVergeRev": {
       "ok": true,
@@ -64,8 +64,8 @@
     },
     "Tencent.TencentMeeting": {
       "ok": true,
-      "checkedAt": "2026-12-11",
-      "latest": "3.50.0.441"
+      "checkedAt": "2026-12-31",
+      "latest": "3.51.1.404"
     },
     "Tencent.WeChat.Universal": {
       "ok": true,
