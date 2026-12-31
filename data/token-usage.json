@@ -1,8 +1,7 @@
 {
  "updated": "2026-12-31",
- "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并，当前同步口径：ZCode 本地会话库（仅计 completed，去渠道前缀并统一小写）与 CC-Switch 本地数据库（按 request_id 去重，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh；Gemini/Claude 系列统一采用可读模型名）。CC-Switch 中与 ZCode 库重复的 zcode_session 源不计入。",
+ "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并；2026-12-31 起当前同步口径：仅读取 CC-Switch 本地数据库，按其中全部成功请求汇总，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh，Gemini/Claude/Hy/Kimi/Step 系列统一采用可读模型名。",
  "sources": [
-  "ZCode 本地会话库（~/.zcode/cli/db/db.sqlite）",
   "CC-Switch 本地数据库（~/.cc-switch/cc-switch.db）",
   "历史基线导出（Qoder / DeepSeek / MiMo / ZCode / CCSwitch，截止 2026-10-06）"
  ],
@@ -3087,6 +3086,13 @@
      "inFresh": 198870,
      "out": 32119,
      "total": 2853005
+    },
+    {
+     "id": "Step 5",
+     "inCache": 118784,
+     "inFresh": 29444,
+     "out": 601,
+     "total": 148829
     },
     {
      "id": "deepseek-v4-pro",
