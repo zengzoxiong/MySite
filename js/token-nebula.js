@@ -7,6 +7,7 @@ const VENDORS = [
     { key: 'glm',      name: '智谱 GLM',         dark: '#7b8cff', light: '#4f62e8' },
     { key: 'mimo',     name: '小米 MiMo',        dark: '#ff9450', light: '#ea6a1e' },
     { key: 'deepseek', name: 'DeepSeek',         dark: '#3fb2ff', light: '#0284c7' },
+    { key: 'step',    name: '阶跃星辰',           dark: '#a78bfa', light: '#7c3aed' },
     { key: 'hy',       name: '腾讯混元',          dark: '#4d7fff', light: '#1d4ed8' },
     { key: 'kimi',     name: 'Kimi',              dark: '#fbbf24', light: '#d97706' },
     { key: 'gpt',      name: 'OpenAI GPT',       dark: '#3ad6a0', light: '#059669' },
