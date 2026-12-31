@@ -1,159 +1,159 @@
 {
   "note": "数据看板「每日日报」数据，由 GitHub Actions 每日同步；勿手改。",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sections": {
     "trending": [
-      {
-        "name": "fursonek/smooth",
-        "url": "https://github.com/fursonek/smooth",
-        "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-        "stars": 12042,
-        "language": "Rust"
-      },
-      {
-        "name": "yetone/alma",
-        "url": "https://github.com/yetone/alma",
-        "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "stars": 8041,
-        "language": "Go"
-      },
       {
         "name": "anomalyco/bloodshot",
         "url": "https://github.com/anomalyco/bloodshot",
         "desc": "A code-first film studio written in Blood",
-        "stars": 6868,
+        "stars": 7720,
         "language": "C"
       },
       {
         "name": "context-dot-dev/blood-browser",
         "url": "https://github.com/context-dot-dev/blood-browser",
         "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 4954,
+        "stars": 5530,
         "language": "JavaScript"
-      },
-      {
-        "name": "everettjf/PocketNT",
-        "url": "https://github.com/everettjf/PocketNT",
-        "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-        "stars": 2420,
-        "language": "C++"
       },
       {
         "name": "zhinea/tinydroid",
         "url": "https://github.com/zhinea/tinydroid",
         "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-        "stars": 2283,
-        "language": "C"
+        "stars": 3647,
+        "language": "Rust"
       },
       {
-        "name": "andrew-babo/gflow4ai",
-        "url": "https://github.com/andrew-babo/gflow4ai",
-        "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F",
-        "stars": 2069,
-        "language": "TypeScript"
+        "name": "everettjf/PocketNT",
+        "url": "https://github.com/everettjf/PocketNT",
+        "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "stars": 3352,
+        "language": "C++"
+      },
+      {
+        "name": "NarYuki/Droidmony",
+        "url": "https://github.com/NarYuki/Droidmony",
+        "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "stars": 2673,
+        "language": "Kotlin"
+      },
+      {
+        "name": "constantterm/gln",
+        "url": "https://github.com/constantterm/gln",
+        "desc": "",
+        "stars": 2483,
+        "language": "Lean"
       },
       {
         "name": "rysana-os/ftlc",
         "url": "https://github.com/rysana-os/ftlc",
         "desc": "FTLC is a C and C++ compiler",
-        "stars": 2052,
+        "stars": 2145,
         "language": "C++"
       },
       {
-        "name": "canaone-ca/canada-one",
-        "url": "https://github.com/canaone-ca/canada-one",
-        "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-        "stars": 1955,
-        "language": "JavaScript"
+        "name": "andrew-babo/gflow4ai",
+        "url": "https://github.com/andrew-babo/gflow4ai",
+        "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F",
+        "stars": 2124,
+        "language": "TypeScript"
+      },
+      {
+        "name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "stars": 1872,
+        "language": "Python"
       },
       {
         "name": "brocketdesign/cat-cursor",
         "url": "https://github.com/brocketdesign/cat-cursor",
         "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-        "stars": 1642,
+        "stars": 1739,
         "language": "Swift"
       }
     ],
     "hn": [
       {
-        "id": 51109070,
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "hn": "https://news.ycombinator.com/item?id=51109070",
-        "score": 662,
-        "comments": 239
+        "id": 51125724,
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "hn": "https://news.ycombinator.com/item?id=51125724",
+        "score": 191,
+        "comments": 64
       },
       {
-        "id": 51111927,
-        "title": "Happy 17th Birthday to Krebsonsecurity.com",
-        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-        "hn": "https://news.ycombinator.com/item?id=51111927",
-        "score": 72,
-        "comments": 1
+        "id": 51120999,
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "hn": "https://news.ycombinator.com/item?id=51120999",
+        "score": 866,
+        "comments": 440
       },
       {
-        "id": 51109767,
-        "title": "Ask HN: Best short but information dense books?",
-        "url": "https://news.ycombinator.com/item?id=51109767",
-        "hn": "https://news.ycombinator.com/item?id=51109767",
-        "score": 254,
-        "comments": 208
+        "id": 51120884,
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/",
+        "hn": "https://news.ycombinator.com/item?id=51120884",
+        "score": 680,
+        "comments": 145
       },
       {
-        "id": 51104011,
-        "title": "Unauthorized exfiltration from a testing environment",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "hn": "https://news.ycombinator.com/item?id=51104011",
-        "score": 1506,
-        "comments": 746
+        "id": 51125003,
+        "title": "Cryptography's Main-Character-Syndrome Problem",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "hn": "https://news.ycombinator.com/item?id=51125003",
+        "score": 107,
+        "comments": 41
       },
       {
-        "id": 51110905,
-        "title": "Why is everyone making the same game?",
-        "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-        "hn": "https://news.ycombinator.com/item?id=51110905",
-        "score": 231,
-        "comments": 149
+        "id": 51125212,
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "hn": "https://news.ycombinator.com/item?id=51125212",
+        "score": 80,
+        "comments": 18
       },
       {
-        "id": 51106419,
-        "title": "Europe's Electricity, Live",
-        "url": "https://380kv.eu/",
-        "hn": "https://news.ycombinator.com/item?id=51106419",
-        "score": 567,
-        "comments": 236
+        "id": 51125868,
+        "title": "How to install Anubis on SteamOS",
+        "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+        "hn": "https://news.ycombinator.com/item?id=51125868",
+        "score": 32,
+        "comments": 12
       },
       {
-        "id": 51106581,
-        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-        "hn": "https://news.ycombinator.com/item?id=51106581",
-        "score": 137,
-        "comments": 13
+        "id": 51121362,
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
+        "hn": "https://news.ycombinator.com/item?id=51121362",
+        "score": 292,
+        "comments": 177
       },
       {
-        "id": 51100388,
-        "title": "Building a joyful and extensive font-testing machine",
-        "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-        "hn": "https://news.ycombinator.com/item?id=51100388",
-        "score": 19,
-        "comments": 2
+        "id": 51123718,
+        "title": "RSS is the best social media network/platform/protocol, here's why",
+        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+        "hn": "https://news.ycombinator.com/item?id=51123718",
+        "score": 286,
+        "comments": 109
       },
       {
-        "id": 51098506,
-        "title": "A £6 radar motion sensor that detects people through a closed door",
-        "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-        "hn": "https://news.ycombinator.com/item?id=51098506",
-        "score": 63,
-        "comments": 9
+        "id": 51120843,
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "hn": "https://news.ycombinator.com/item?id=51120843",
+        "score": 369,
+        "comments": 120
       },
       {
-        "id": 51109304,
-        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-        "hn": "https://news.ycombinator.com/item?id=51109304",
-        "score": 146,
-        "comments": 23
+        "id": 51125566,
+        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+        "url": "https://arxiv.org/abs/2612.40127",
+        "hn": "https://news.ycombinator.com/item?id=51125566",
+        "score": 82,
+        "comments": 24
       }
     ],
     "hf_models": [
@@ -162,170 +162,170 @@
         "url": "https://huggingface.co/TelegramMessenger/TinyASR",
         "task": "automatic-speech-recognition",
         "downloads": 0,
-        "likes": 1951
-      },
-      {
-        "id": "zai-org/GLM-5.4",
-        "url": "https://huggingface.co/zai-org/GLM-5.4",
-        "task": "text-generation",
-        "downloads": 19682,
-        "likes": 1331
+        "likes": 3076
       },
       {
         "id": "FermionResearch/Neutrino-2",
         "url": "https://huggingface.co/FermionResearch/Neutrino-2",
         "task": "text-generation",
-        "downloads": 17366,
-        "likes": 1016
+        "downloads": 19361,
+        "likes": 1167
       },
       {
-        "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-        "task": "image-text-to-text",
-        "downloads": 99263,
-        "likes": 2404
+        "id": "openbmb/MiniCPM-o-5_5",
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "task": "any-to-any",
+        "downloads": 702,
+        "likes": 728
+      },
+      {
+        "id": "zai-org/GLM-5.4",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "task": "text-generation",
+        "downloads": 23342,
+        "likes": 1425
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "downloads": 600651,
-        "likes": 12309
+        "downloads": 620206,
+        "likes": 12489
       },
       {
-        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "id": "meta-models/Muse-Glimmer-1.5-30B",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "task": "image-text-to-text",
-        "downloads": 57587,
-        "likes": 3176
+        "downloads": 106653,
+        "likes": 2531
+      },
+      {
+        "id": "sand-ai/MAGI-2",
+        "url": "https://huggingface.co/sand-ai/MAGI-2",
+        "task": "text-to-video",
+        "downloads": 1113,
+        "likes": 623
       },
       {
         "id": "neuphonic/neutts-mini-1",
         "url": "https://huggingface.co/neuphonic/neutts-mini-1",
         "task": "text-to-speech",
-        "downloads": 14764,
-        "likes": 768
+        "downloads": 19390,
+        "likes": 916
       },
       {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "task": "image-text-to-text",
-        "downloads": 256332,
-        "likes": 5560
+        "downloads": 60383,
+        "likes": 3256
       },
       {
         "id": "tencent/Hy4.1-flash",
         "url": "https://huggingface.co/tencent/Hy4.1-flash",
         "task": "image-text-to-text",
-        "downloads": 9351,
-        "likes": 681
-      },
-      {
-        "id": "inclusionAI/Ling-3.3-flash",
-        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-        "task": "image-text-to-text",
-        "downloads": 5308,
-        "likes": 591
+        "downloads": 10681,
+        "likes": 737
       }
     ],
     "weibo": [
       {
-        "word": "浓眉勇士",
-        "num": 1154732,
+        "word": "这种后背痛不是肩周炎是心梗",
+        "num": 1119727,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23"
       },
       {
-        "word": "内娱拍不出的上位感AI短剧给了",
-        "num": 841148,
-        "label": "热",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23"
-      },
-      {
-        "word": "一组数据感知中国经济发展活力",
-        "num": 691026,
+        "word": "金价700多专柜1000多的原因",
+        "num": 815672,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23"
       },
       {
-        "word": "上班的尽头是佛系摸鱼",
-        "num": 686062,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E7%8F%AD%E7%9A%84%E5%B0%BD%E5%A4%B4%E6%98%AF%E4%BD%9B%E7%B3%BB%E6%91%B8%E9%B1%BC%23"
-      },
-      {
-        "word": "文科生从月薪6k到年包35万",
-        "num": 591186,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%A7%91%E7%94%9F%E4%BB%8E%E6%9C%88%E8%96%AA6k%E5%88%B0%E5%B9%B4%E5%8C%8535%E4%B8%87%23"
-      },
-      {
-        "word": "后会友期回门宴开始录制",
-        "num": 554198,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6%23"
-      },
-      {
-        "word": "格林明年或重返勇士",
-        "num": 275268,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB%23"
-      },
-      {
-        "word": "160只个股跌入1元区",
-        "num": 240283,
-        "label": "新",
-        "url": "https://s.weibo.com/weibo?q=%23160%E5%8F%AA%E4%B8%AA%E8%82%A1%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA%23"
-      },
-      {
-        "word": "王天辰郭晓婷吻戏激烈",
-        "num": 240044,
+        "word": "节前市场供应丰富消费持续升温",
+        "num": 656354,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E8%8A%82%E5%89%8D%E5%B8%82%E5%9C%BA%E4%BE%9B%E5%BA%94%E4%B8%B0%E5%AF%8C%E6%B6%88%E8%B4%B9%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9%23"
       },
       {
-        "word": "鲁比奥因古巴军事行动被传唤",
-        "num": 239892,
+        "word": "策划小米SU7对撞测试博主获刑",
+        "num": 581132,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91%23"
+      },
+      {
+        "word": "科技巨头承认破坏性扫描纸质书训练AI",
+        "num": 432227,
         "label": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9B%A0%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%A2%AB%E4%BC%A0%E5%94%A4%23"
+        "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23"
+      },
+      {
+        "word": "医生谈小羊蹄美甲健康风险",
+        "num": 420198,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E7%94%9F%E8%B0%88%E5%B0%8F%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E5%81%A5%E5%BA%B7%E9%A3%8E%E9%99%A9%23"
+      },
+      {
+        "word": "反诈老陈回应辞职后投资接连亏损",
+        "num": 343122,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E5%9B%9E%E5%BA%94%E8%BE%9E%E8%81%8C%E5%90%8E%E6%8A%95%E8%B5%84%E6%8E%A5%E8%BF%9E%E4%BA%8F%E6%8D%9F%23"
+      },
+      {
+        "word": "孙子不顾反对抱起弥留奶奶",
+        "num": 340029,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%AD%90%E4%B8%8D%E9%A1%BE%E5%8F%8D%E5%AF%B9%E6%8A%B1%E8%B5%B7%E5%BC%A5%E7%95%99%E5%A5%B6%E5%A5%B6%23"
+      },
+      {
+        "word": "现在就出发",
+        "num": 337174,
+        "label": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%23"
+      },
+      {
+        "word": "两京对比带火朱亚文朱瞻基",
+        "num": 330666,
+        "label": "新",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%AF%B9%E6%AF%94%E5%B8%A6%E7%81%AB%E6%9C%B1%E4%BA%9A%E6%96%87%E6%9C%B1%E7%9E%BB%E5%9F%BA%23"
       }
     ],
     "onthisday": [
       {
-        "year": 2020,
-        "text": "也门南部亚丁省亚丁国际机场发生大规模爆炸和枪击事件大规模爆炸和枪击事件，造成至少26人死亡及50人受伤。",
-        "title": "亞丁省",
-        "url": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E4%B8%81%E7%9C%81"
+        "year": 2025,
+        "text": "北方邮政正式停止丹麦的信件收取和派递服务，包裹则维持寄送，结束该公司于丹麦逾400年的派信历史。",
+        "title": "北方郵政",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%96%B9%E9%83%B5%E6%94%BF"
+      },
+      {
+        "year": 2021,
+        "text": "马来西亚全面关闭3G网络服务。",
+        "title": "3G",
+        "url": "https://zh.wikipedia.org/wiki/3G"
       },
       {
         "year": 2018,
-        "text": "《跨太平洋伙伴全面进展协定》（CPTPP）正式生效。",
-        "title": "跨太平洋夥伴全面進展協定",
-        "url": "https://zh.wikipedia.org/wiki/%E8%B7%A8%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%A4%A5%E4%BC%B4%E5%85%A8%E9%9D%A2%E9%80%B2%E5%B1%95%E5%8D%94%E5%AE%9A"
+        "text": "美国总统唐纳德·特朗普正式签署2018年亚洲再保证倡议法。",
+        "title": "美国总统",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
       },
       {
         "year": 2018,
-        "text": "日本海发生5.0级地震，震源深度380千米。",
-        "title": "日本海",
-        "url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B5%B7"
+        "text": "台湾省政府走入历史，行政组织及业务移交中华民国国家发展委员会接续办理。",
+        "title": "臺灣省政府",
+        "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%94%BF%E5%BA%9C"
       },
       {
         "year": 2018,
-        "text": "印尼苏门答腊南部发生5.9级地震，震源深度140千米。",
-        "title": "蘇門答臘島",
-        "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E9%96%80%E7%AD%94%E8%87%98%E5%B3%B6"
+        "text": "福建省政府走入历史，行政组织及业务移交行政院金马联合服务中心接续办理。",
+        "title": "福建省政府",
+        "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E7%9C%81%E6%94%BF%E5%BA%9C"
       },
       {
-        "year": 2016,
-        "text": "印尼松巴哇岛地区附近发生6级地震。",
-        "title": "松巴哇島",
-        "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%B7%B4%E5%93%87%E5%B3%B6"
-      },
-      {
-        "year": 2013,
-        "text": "台湾国道收费站被撤销，国道计程收费全面开始。",
-        "title": "中華民國國道",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E9%81%93"
+        "year": 2018,
+        "text": "台湾省咨议会走入历史，行政组织及业务移交国家发展委员会档案管理局接续办理。",
+        "title": "臺灣省諮議會",
+        "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E8%AB%AE%E8%AD%B0%E6%9C%83"
       }
     ]
   }
