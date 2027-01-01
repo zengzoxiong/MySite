@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/microsoft/winget-pkgs",
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "packages": {
     "7zip.7zip": {
       "ok": true,
@@ -19,8 +19,8 @@
     },
     "DigitalScholar.Zotero": {
       "ok": true,
-      "checkedAt": "2026-12-22",
-      "latest": "11.0"
+      "checkedAt": "2027-01-01",
+      "latest": "11.0.1"
     },
     "Inkscape.Inkscape": {
       "ok": true,
