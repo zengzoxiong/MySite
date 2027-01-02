@@ -9,7 +9,7 @@ const VENDORS = [
     { key: 'deepseek', name: 'DeepSeek',         dark: '#3fb2ff', light: '#0284c7' },
     { key: 'step',    name: '阶跃星辰',           dark: '#a78bfa', light: '#7c3aed' },
     { key: 'hy',       name: '腾讯混元',          dark: '#4d7fff', light: '#1d4ed8' },
-    { key: 'kimi',     name: '月之暗面',          dark: '#fbbf24', light: '#d97706' },
+    { key: 'kimi',     name: '月之暗面 Kimi',    dark: '#fbbf24', light: '#d97706' },
     { key: 'minimax',  name: 'MiniMax',           dark: '#f472b6', light: '#db2777' },
     { key: 'gpt',      name: 'OpenAI GPT',       dark: '#3ad6a0', light: '#059669' },
     { key: 'qwen',     name: '通义 Qwen',        dark: '#c08cff', light: '#7c3aed' },
