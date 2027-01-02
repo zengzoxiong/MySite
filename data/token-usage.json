@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-31",
- "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并；2026-12-31 起当前同步口径：仅读取 CC-Switch 本地数据库，按其中全部成功请求汇总，semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh，Gemini/Claude/Hy/Kimi/Step 系列统一采用可读模型名。",
+ "updated": "2027-01-02",
+ "note": "API Token 用量统计（模型×天聚合，按北京时间归日）。早期历史数据来自桌面导出合并；当前同步口径：读取 CC-Switch 本地数据库全部成功请求，并单独计入其中尚未镜像的 Pi no-session 用量；semantics=1 按 input−cache_read 计 inFresh，semantics=2 按 input 计 inFresh，Gemini/Claude/Hy/Kimi/Step 系列统一采用可读模型名。",
  "sources": [
   "CC-Switch 本地数据库（~/.cc-switch/cc-switch.db）",
+  "Magpie 本地 Pi no-session 用量（仅计入 CC-Switch 尚未镜像的请求）",
   "历史基线导出（Qoder / DeepSeek / MiMo / ZCode / CCSwitch，截止 2026-10-06）"
  ],
  "days": [
@@ -3112,6 +3113,121 @@
      "inFresh": 222621,
      "out": 40084,
      "total": 9844721
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 45869438,
+     "inFresh": 1150902,
+     "out": 360825,
+     "total": 47381165
+    },
+    {
+     "id": "Hy4",
+     "inCache": 29439808,
+     "inFresh": 1736930,
+     "out": 265368,
+     "total": 31442106
+    },
+    {
+     "id": "Step 5",
+     "inCache": 10272704,
+     "inFresh": 835780,
+     "out": 134517,
+     "total": 11243001
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "models": [
+    {
+     "id": "Gemini 4 Neon",
+     "inCache": 228790699,
+     "inFresh": 7610593,
+     "out": 1981370,
+     "total": 238382662
+    },
+    {
+     "id": "Step 5",
+     "inCache": 122784064,
+     "inFresh": 3437883,
+     "out": 517034,
+     "total": 126738981
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "inCache": 50691584,
+     "inFresh": 514056,
+     "out": 165285,
+     "total": 51370925
+    },
+    {
+     "id": "MiniMax M4",
+     "inCache": 33816832,
+     "inFresh": 1220909,
+     "out": 342656,
+     "total": 35380397
+    },
+    {
+     "id": "MiniMax M3.1 Flash",
+     "inCache": 22478976,
+     "inFresh": 554372,
+     "out": 287835,
+     "total": 23321183
+    },
+    {
+     "id": "Hy4",
+     "inCache": 16025280,
+     "inFresh": 455618,
+     "out": 65935,
+     "total": 16546833
+    },
+    {
+     "id": "Hy4.1 flash",
+     "inCache": 14310848,
+     "inFresh": 377567,
+     "out": 41995,
+     "total": 14730410
+    },
+    {
+     "id": "Kimi K3.2 Flash",
+     "inCache": 12662016,
+     "inFresh": 616327,
+     "out": 210462,
+     "total": 13488805
+    },
+    {
+     "id": "glm-5.3-flash",
+     "inCache": 10102720,
+     "inFresh": 510836,
+     "out": 125007,
+     "total": 10738563
+    },
+    {
+     "id": "Gemini 4 Helium",
+     "inCache": 6163484,
+     "inFresh": 557045,
+     "out": 87673,
+     "total": 6808202
+    },
+    {
+     "id": "Kimi K3.1 Pro",
+     "inCache": 4743936,
+     "inFresh": 326164,
+     "out": 68059,
+     "total": 5138159
+    },
+    {
+     "id": "Claude Opus5.5",
+     "inCache": 11600,
+     "inFresh": 531360,
+     "out": 275,
+     "total": 543235
     }
    ]
   }
